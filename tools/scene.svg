@@ -21,7 +21,7 @@
     <g id="leaves"></g>
     <g id="berries"></g>
     <!-- wren, side view, facing right, tail cocked -->
-    <g id="wren" transform="translate(700,286)" style="animation:hop 6s ease-in-out infinite;transform-box:fill-box">
+    <g transform="translate(700,286)"><g id="wren" style="animation:hop 6s ease-in-out infinite">
       <ellipse cx="6" cy="2" rx="60" ry="8" fill="#000" opacity=".18"/>
       <path d="M-46 -40 L-88 -112 L-70 -116 L-30 -52Z" fill="#7d4e2b"/>
       <path d="M-80 -104 l14 -2 M-74 -92 l14 -2 M-67 -80 l14 -2 M-60 -68 l14 -2" stroke="#4a2c17" stroke-width="3"/>
@@ -34,5 +34,5 @@
       <circle cx="47" cy="-63" r="4.5" fill="#191717"/><circle cx="48.5" cy="-64.5" r="1.5" fill="#fff"/>
       <path d="M62 -60 L82 -56 L62 -52Z" fill="#e2b04a"/>
       <path d="M-6 -4 L-10 4 M8 -4 L12 4" stroke="#4a2c17" stroke-width="3.5" stroke-linecap="round"/>
-    </g>
+    </g></g>
   </svg>
