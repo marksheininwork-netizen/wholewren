@@ -15,7 +15,20 @@ logos=('<figure style="background:#1f3a2b"><img src="assets/logo/wholewren-wordm
  '<figure style="background:#fff"><img src="assets/logo/wholewren-mark.svg" alt="Wholewren wren mark" style="height:96px"><figcaption style="color:#4b5a50">Wren mark, for icons</figcaption></figure>')
 pages['brand.html']=page('brand.html','Wholewren brand','Wholewren colours, type and logo files.',hero('Brand','Colours, type and logo files for Wholewren.','Interim logo until the final files arrive')+f'<section class="band"><div class="wrap"><h2>Logo</h2><p class="note" style="margin-top:8px">Interim text wordmark. The final logo files will replace these.</p><div class="logos">{logos}</div></div></section><section class="band" style="background:var(--panel)"><div class="wrap"><h2>Colours</h2><div class="swatches">{sw}</div></div></section><section class="band"><div class="wrap"><h2>Type</h2><div class="typo">{typo}</div></div></section>',head='<meta name="robots" content="noindex">',cta=False)
 N=200
+import random
+LW="lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa qui officia deserunt mollit anim id est laborum".split()
+def sent(R,a=8,b=16):
+    w=[R.choice(LW) for _ in range(R.randint(a,b))];return ' '.join(w).capitalize()+'.'
+def para(R): return ' '.join(sent(R) for _ in range(R.randint(3,5)))
+def head(R): return ' '.join(R.choice(LW) for _ in range(R.randint(2,4))).capitalize()
+TITLES={}
 for i in range(1,N+1):
-    pages[f'p/page-{i:03d}.html']=page(f'p/page-{i:03d}.html',f'Wholewren page {i:03d}','Blank page.',f'<header class="band page-hero"><div class="wrap"><span class="ph">Blank page</span><h1>Page {i:03d}</h1></div></header><section class="band blank"><p>This page is blank for now.</p></section>',pre='../',head='<meta name="robots" content="noindex">',cta=False)
-pages['p/index.html']=page('p/index.html','Wholewren blank pages','Blank pages.',f'<header class="band page-hero"><div class="wrap"><h1>Blank pages</h1><p class="lede">{N} pages reserved for later. Hidden from search and the menu.</p></div></header><section class="band"><div class="wrap"><ul class="plist">'+''.join(f'<li><a href="page-{i:03d}.html">Page {i:03d}</a></li>' for i in range(1,N+1))+'</ul></div></section>',pre='../',head='<meta name="robots" content="noindex">',cta=False)
+    R=random.Random(i)
+    t=head(R);TITLES[i]=t
+    secs=''.join(f'<h2 style="font-size:28px;margin-top:36px">{head(R)}</h2><p>{para(R)}</p><p>{para(R)}</p>' for _ in range(3))
+    prev=f'<a href="page-{i-1:03d}.html">Previous page</a>' if i>1 else ''
+    nxt=f'<a href="page-{i+1:03d}.html">Next page</a>' if i<N else ''
+    body=f'<header class="band page-hero"><div class="wrap"><span class="ph">Filler text</span><h1>{t}</h1><p class="lede">{sent(R)}</p></div></header><section class="band"><div class="wrap prose"><p>{para(R)}</p>{secs}<p class="pager"><a href="index.html">All pages</a>{prev}{nxt}</p></div></section>'
+    pages[f'p/page-{i:03d}.html']=page(f'p/page-{i:03d}.html',f'{t} | Wholewren',sent(R,6,10),body,pre='../')
+pages['p/index.html']=page('p/index.html','All pages | Wholewren','Every page on the Wholewren website.',f'<header class="band page-hero"><div class="wrap"><span class="ph">Filler titles</span><h1>All pages</h1><p class="lede">{N} pages, in order.</p></div></header><section class="band"><div class="wrap"><ol class="plist">'+''.join(f'<li><a href="page-{i:03d}.html">{TITLES[i]}</a></li>' for i in range(1,N+1))+'</ol></div></section>',pre='../')
 os.makedirs(out+'/p',exist_ok=True)

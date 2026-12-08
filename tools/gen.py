@@ -24,7 +24,7 @@ open(out+'/assets/style.css','w').write(css.split('*/',1)[0]+'*/'+css.split('*/'
 scene=open('scene.svg').read()
 TEL='<span class="num">+1 (917) 930-5128</span>'
 BIRD='<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="11" cy="14" rx="8" ry="6" fill="#c98a55"/><circle cx="17" cy="9" r="4.5" fill="#c98a55"/><path d="M4 13 L1 5 L6 11Z" fill="#9a6236"/><path d="M21 9 L24 10 L21 11Z" fill="#ffd166"/><circle cx="18" cy="8.4" r="1" fill="#17241c"/></svg>'
-NAV=[('index.html','Home'),('about.html','About'),('services.html','Services'),('contact.html','Contact')]
+NAV=[('index.html','Home'),('about.html','About'),('services.html','Services'),('p/index.html','Pages'),('contact.html','Contact')]
 ICONS=['<circle cx="22" cy="22" r="18" fill="#d33a4f"/><circle cx="16" cy="16" r="5" fill="#f07b8a"/>',
 '<path d="M4 34 C14 10 30 10 40 34Z" fill="#3f6b4c"/><path d="M22 6 L22 34" stroke="#9a6236" stroke-width="3"/>',
 '<path d="M6 30 C16 14 30 12 40 8 C34 22 22 32 6 30Z" fill="#9a6236"/><circle cx="34" cy="12" r="3" fill="#ffd166"/>']

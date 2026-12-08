@@ -1,4 +1,3 @@
 User-agent: *
-Disallow: /p/
 Disallow: /brand.html
 Sitemap: https://wholewren.com/sitemap.xml
