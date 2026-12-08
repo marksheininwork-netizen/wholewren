@@ -13,7 +13,18 @@
   const copy=document.getElementById('copy');
   if(copy)copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('+1 (917) 930-5128');copy.textContent='Copied'}catch(e){copy.textContent='+1 (917) 930-5128'}setTimeout(()=>copy.textContent='Copy number',2200)});
   const f=document.getElementById('f'),ok=document.getElementById('ok');
-  if(f)f.addEventListener('submit',e=>{e.preventDefault();const miss=['n','c','m'].filter(id=>!document.getElementById(id).value.trim());ok.style.display='block';
+  if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();const miss=['n','c','m'].filter(id=>!v(id));ok.style.display='block';
     if(miss.length){ok.textContent='Please fill in every field.';document.getElementById(miss[0]).focus();return}
-    ok.textContent='Thanks, '+document.getElementById('n').value.trim()+'. This form does not send yet, so please call +1 (917) 930-5128 or email support@wholewren.com.'});
+    const sv=document.getElementById('s')?document.getElementById('s').value:'';
+    const body='Name: '+v('n')+'\nContact: '+v('c')+'\nService: '+sv+'\n\n'+v('m');
+    location.href='mailto:support@wholewren.com?subject='+encodeURIComponent('Enquiry from '+v('n'))+'&body='+encodeURIComponent(body);
+    ok.textContent='Your email app should open with the message ready to send. If it does not, email support@wholewren.com or call +1 (917) 930-5128.'});
+  const ck=document.getElementById('cookie');
+  const get=()=>{try{return localStorage.getItem('ww-cookie')}catch(e){return 'x'}};
+  if(ck){
+    if(!get())ck.hidden=false;
+    ck.addEventListener('click',e=>{const b=e.target.closest('[data-cookie]');if(!b)return;try{localStorage.setItem('ww-cookie',b.dataset.cookie)}catch(err){}ck.hidden=true});
+    document.querySelectorAll('[data-cookie-open]').forEach(b=>b.addEventListener('click',()=>{ck.hidden=false;ck.querySelector('button').focus()}));
+  }
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.menu[open]').forEach(d=>d.open=false)});
 }

@@ -1,13 +1,19 @@
 # Wholewren website
 
-Static site served by GitHub Pages from the `main` branch root.
+Static site for https://wholewren.com, served by GitHub Pages (deployed by `.github/workflows/pages.yml` on every push to `main`).
 
-- Pages: `index.html`, `about.html`, `services.html`, `contact.html`, `faq.html`, `privacy.html`, `terms.html`, `404.html`
-- `brand.html`: colours, type and interim logo files (not in search)
-- `p/page-001.html` to `p/page-200.html`: filler-text pages (lorem ipsum), listed at `p/` and linked as "Pages" in the menu
-- Styles: `assets/style.css`; script: `assets/site.js`
-- Logo files in `assets/logo/` (interim wordmark until final logos arrive)
-- Text marked "Placeholder" is waiting on real copy.
+## Pages (200)
+- Core: home, about, how it works, pricing, contact, FAQ, careers, site map, brand, 404
+- Legal: privacy, terms, cookies, how we use AI, acceptable use, accessibility
+- `services/` (16), `industries/` (24), `guides/` (40), `glossary/` (94), `careers/` (6)
 
-## Regenerating pages
-Pages are generated: `cd tools && python3 gen.py ..` rebuilds every HTML file. Edit `tools/gen.py` / `tools/extra.py` for shared changes, or edit a page directly for a one-off.
+## Editing
+All HTML is generated. Edit the data or templates in `tools/`, then run:
+
+    cd tools && python3 site.py ..
+
+- `tools/data_services.py`, `data_more.py` (industries, careers), `data_guides.py`, `data_glossary.py`: content
+- `tools/site.py`: page templates; `tools/pages_static.py`: about, pricing, contact, FAQ, legal, brand
+- `tools/base.css`, `extra_css.txt`, `site.css`: combined into `assets/style.css`
+- `assets/site.js`: hero illustration, cookie banner, contact form (opens email), copy button
+- Logo files: `assets/logo/` (interim wordmark until final logos arrive)

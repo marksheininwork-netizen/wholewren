@@ -25,8 +25,8 @@ p{margin:0}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-nav{position:sticky;top:0;z-index:5;background:var(--moss);color:#fff;padding:12px max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav.top{position:sticky;top:0;z-index:5;background:var(--moss);color:#fff;padding:12px max(5vw,16px)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .mark{font-size:26px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px}
 .mark svg{width:22px;height:22px}
 .links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;align-items:center}
