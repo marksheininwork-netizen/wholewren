@@ -69,7 +69,7 @@ nav.top>.wrap>.tel{flex:none}
 .closing p{color:var(--soft);margin-top:6px}
 select{font:16px/1.4 Inter,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid light-dark(#b9c6bc,#3c5144);background:var(--bg);color:var(--ink);width:100%}
 footer{padding-top:48px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:32px;align-items:start}
+footer .fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:32px;align-items:start}
 .fgrid h3{font-size:16px;color:#fff;margin-bottom:12px}
 .fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .fgrid a,.linkbtn{color:#dbe7dd;text-decoration:none}
@@ -81,7 +81,7 @@ footer{padding-top:48px}
 .cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin-left:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 12px 40px rgba(0,0,0,.25);z-index:30}
 .cookie h2{font-size:20px}
 .cookie p{margin:8px 0 14px;font-size:15px;color:var(--soft)}
-@media(max-width:1020px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fbrand{grid-column:1/-1}}
+@media(max-width:1020px){footer .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fbrand{grid-column:1/-1}}
 @media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.incs,.gl{grid-template-columns:minmax(0,1fr)}.legal .toc{position:static}}
 @media(max-width:600px){.az{top:60px}}
 @media(prefers-reduced-motion:reduce){.card.link{transition:none}.card.link:hover{transform:none}}
@@ -95,4 +95,6 @@ footer{padding-top:48px}
 .steps ol{grid-template-columns:repeat(4,minmax(0,1fr))}
 .list+.chips{margin-top:20px}
 @media(max-width:1020px){.steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.steps ol{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.steps ol{grid-template-columns:minmax(0,1fr)}footer .fgrid{grid-template-columns:minmax(0,1fr)}}
+.page-hero .lede{margin-top:14px}
+footer .fbase{display:block}
