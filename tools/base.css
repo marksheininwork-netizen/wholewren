@@ -1,24 +1,24 @@
 
-/* VOICE occasion, a small business landing page: warm, calm, plain-spoken
-   IDEA a field guide plate for the wren: hedgerow, branch, one small bird
-   PICTURE layered hedgerow scene with a wren on a hawthorn branch, full width under the hero copy
-   COLOUR moss #1f3a2b dominant, wren brown #9a6236 support, hawthorn berry #d33a4f accent, white below
-   TYPE Familjen Grotesk 700 display + Inter text
-   LAYOUT laptop: nav, hero copy across the top with call button, scene band beneath; phone: stacked title, scene, buttons */
+/* VOICE warm, plain-spoken small business
+   IDEA the Wholewren brand book: ink and rust bands, cream panels, the winged w
+   PICTURE the wren on a berry branch at dusk, in the brand's earth tones
+   COLOUR ink #191717, wren rust #A05635, ember #D9875F, cream #FAF5EC, bark #6B3520
+   TYPE Poppins display + Inter text
+   LAYOUT sticky ink header with the reversed wordmark, full-width bands */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#101a14);
---ink:light-dark(#17241c,#eef2ec);
---soft:light-dark(#4b5a50,#b6c2b9);
---moss:#1f3a2b;--moss2:#2c5039;--moss3:#3f6b4c;
---brown:#9a6236;--brown2:#6d4224;--berry:#d33a4f;
---panel:light-dark(#f3f6f1,#17241c);
---line:light-dark(#dde5de,#2a3a30);
---ph:light-dark(#fff4d6,#3a3016);--phink:light-dark(#6b5310,#f2dc9c)}
+--bg:light-dark(#ffffff,#191717);
+--ink:light-dark(#191717,#FAF5EC);
+--soft:light-dark(#6E6763,#B8AFA8);
+--moss:#191717;--moss2:#2b2624;--moss3:#A05635;
+--brown:#A05635;--brown2:#6B3520;--berry:#A05635;
+--panel:light-dark(#FAF5EC,#211E1D);
+--line:light-dark(#E7DED3,#3A3532);
+--ph:light-dark(#F3E8D6,#3a2a20);--phink:light-dark(#6B3520,#F0C8A8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.mark{font-family:"Familjen Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1,h2,h3,.mark{font-family:Poppins,Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
 h2{font-size:clamp(30px,4vw,42px);text-wrap:balance}
 h3{font-size:21px}
 p{margin:0}
@@ -33,19 +33,19 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .links a{text-decoration:none;opacity:.85;font-weight:500}
 .links a:hover{opacity:1;text-decoration:underline}
 .tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--berry);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
-.tel:hover{background:#b92c40}
-.tel:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+.tel:hover{background:#6B3520}
+.tel:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #D9875F;outline-offset:2px}
 .hero{background:var(--moss);color:#fff;padding-top:clamp(36px,5vw,72px);padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .hero h1{font-size:clamp(44px,7vw,84px);font-weight:700}
-.hero .lede{font-size:18px;max-width:34em;color:#dbe7dd}
+.hero .lede{font-size:18px;max-width:34em;color:#E9DFD3}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:2px solid #fff;color:#fff;font-weight:600;text-decoration:none;background:transparent;font-size:16px;cursor:pointer;font-family:inherit}
 .btn:hover{background:rgba(255,255,255,.12)}
 .num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .scene{display:block;width:100%;height:clamp(240px,34vw,440px);margin-top:28px}
 .ph{display:inline-block;font-size:13px;font-weight:600;background:var(--ph);color:var(--phink);border-radius:6px;padding:2px 8px;margin-bottom:10px}
-.hero .ph{background:#3a5a45;color:#f2e6b8}
+.hero .ph{background:#3a2f2a;color:#D9875F}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px;align-items:start}
 .about p+p{margin-top:14px}
 .about .txt{font-size:17px;color:var(--soft);max-width:62ch}
@@ -56,22 +56,22 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .steps{background:var(--brown2);color:#fff}
 .steps ol{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .steps li{border-top:2px solid rgba(255,255,255,.35);padding-top:16px}
-.steps li b{display:block;font-family:"Familjen Grotesk",sans-serif;font-size:21px;margin-bottom:6px}
+.steps li b{display:block;font-family:Poppins,sans-serif;font-size:21px;margin-bottom:6px}
 .steps li span{color:#f1e2d4}
-.steps .ph{background:#8a5a3a;color:#fbe9c8}
+.steps .ph{background:#8a4a2c;color:#fbe9c8}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 64px;align-items:start}
 .callbox{margin-top:22px;background:var(--moss);color:#fff;border-radius:16px;padding:24px}
-.callbox .big{font-family:"Familjen Grotesk",sans-serif;font-size:clamp(28px,3.6vw,40px);font-weight:700;display:block;margin:4px 0 14px;text-decoration:none;white-space:nowrap}
+.callbox .big{font-family:Poppins,sans-serif;font-size:clamp(28px,3.6vw,40px);font-weight:700;display:block;margin:4px 0 14px;text-decoration:none;white-space:nowrap}
 .callbox .row{display:flex;gap:10px;flex-wrap:wrap}
 form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
 label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,textarea{font:16px/1.4 Inter,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid light-dark(#b9c6bc,#3c5144);background:var(--bg);color:var(--ink);width:100%}
+input,textarea{font:16px/1.4 Inter,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid light-dark(#CFC4B8,#4a423e);background:var(--bg);color:var(--ink);width:100%}
 textarea{min-height:120px;resize:vertical}
 form .send{justify-self:start;background:var(--moss3);border-color:var(--moss3)}
 form .send:hover{background:var(--moss2)}
 .note{font-size:14px;color:var(--soft)}
-#ok{display:none;background:light-dark(#e4f1e7,#1d3326);border-radius:10px;padding:12px 14px;font-weight:500}
-footer{background:var(--moss);color:#dbe7dd;padding:28px max(5vw,16px)}
+#ok{display:none;background:light-dark(#F3E8D6,#2b2624);border-radius:10px;padding:12px 14px;font-weight:500}
+footer{background:var(--moss);color:#E9DFD3;padding:28px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer .mark{color:#fff;font-size:22px}
 footer a{color:#fff}

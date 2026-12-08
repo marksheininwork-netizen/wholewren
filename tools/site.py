@@ -10,12 +10,12 @@ UPDATED = '8 December 2026'
 TELH = 'tel:+19179305128'
 TEL = '<span class="num">+1 (917) 930-5128</span>'
 EMAIL = 'support@wholewren.com'
-BIRD = '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="11" cy="14" rx="8" ry="6" fill="#c98a55"/><circle cx="17" cy="9" r="4.5" fill="#c98a55"/><path d="M4 13 L1 5 L6 11Z" fill="#9a6236"/><path d="M21 9 L24 10 L21 11Z" fill="#ffd166"/><circle cx="18" cy="8.4" r="1" fill="#17241c"/></svg>'
+BIRD = '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="11" cy="14" rx="8" ry="6" fill="#D9875F"/><circle cx="17" cy="9" r="4.5" fill="#D9875F"/><path d="M4 13 L1 5 L6 11Z" fill="#A05635"/><path d="M21 9 L24 10 L21 11Z" fill="#D9875F"/><circle cx="18" cy="8.4" r="1" fill="#191717"/></svg>'
 FAV = "data:image/svg+xml," + BIRD.replace('"', "'").replace('#', '%23').replace(" aria-hidden='true'", '').replace('<svg', "<svg xmlns='http://www.w3.org/2000/svg'")
-ICONS = ['<circle cx="22" cy="22" r="18" fill="#d33a4f"/><circle cx="16" cy="16" r="5" fill="#f07b8a"/>',
-         '<path d="M4 34 C14 10 30 10 40 34Z" fill="#3f6b4c"/><path d="M22 6 L22 34" stroke="#9a6236" stroke-width="3"/>',
-         '<path d="M6 30 C16 14 30 12 40 8 C34 22 22 32 6 30Z" fill="#9a6236"/><circle cx="34" cy="12" r="3" fill="#ffd166"/>',
-         '<rect x="6" y="8" width="32" height="28" rx="6" fill="#1f3a2b"/><circle cx="22" cy="22" r="7" fill="#ffd166"/>']
+ICONS = ['<circle cx="22" cy="22" r="18" fill="#A05635"/><circle cx="16" cy="16" r="5" fill="#D9875F"/>',
+         '<path d="M4 34 C14 10 30 10 40 34Z" fill="#A05635"/><path d="M22 6 L22 34" stroke="#6B3520" stroke-width="3"/>',
+         '<path d="M6 30 C16 14 30 12 40 8 C34 22 22 32 6 30Z" fill="#A05635"/><circle cx="34" cy="12" r="3" fill="#D9875F"/>',
+         '<rect x="6" y="8" width="32" height="28" rx="6" fill="#191717"/><circle cx="22" cy="22" r="7" fill="#D9875F"/>']
 def icon(i): return f'<svg class="ic" viewBox="0 0 44 44" aria-hidden="true">{ICONS[i % 4]}</svg>'
 def slugify(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 E = html.escape
@@ -29,7 +29,7 @@ def footer():
     svc = ''.join(f'<li><a href="/services/{s["slug"]}.html">{s["name"]}</a></li>' for s in SERVICES[:9])
     return f'''<footer>
   <div class="wrap fgrid">
-    <div class="fbrand"><span class="mark">{BIRD}Wholewren</span><p>Digital marketing, websites and AI tools for businesses, done for you.</p><p><a href="{TELH}">{TEL}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+    <div class="fbrand"><img class="flogo" src="/assets/brand/logos/wholewren-wordmark-reversed.svg" alt="Wholewren" width="174" height="32"><p>Digital marketing, websites and AI tools for businesses, done for you.</p><p><a href="{TELH}">{TEL}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
     <div><h3>Services</h3><ul>{svc}<li><a href="/services.html">All services</a></li></ul></div>
     <div><h3>Company</h3><ul><li><a href="/about.html">About</a></li><li><a href="/how-it-works.html">How it works</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/industries.html">Industries</a></li><li><a href="/careers.html">Careers</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
     <div><h3>Resources</h3><ul><li><a href="/guides.html">Guides</a></li><li><a href="/glossary.html">Glossary</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div>
@@ -65,15 +65,21 @@ def page(path, title, desc, body, cta=True, noindex=False, crumbs=None):
 <meta property="og:description" content="{E(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="icon" href="{FAV}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#A05635">
+<meta property="og:image" content="https://wholewren.com/assets/brand/logos/wholewren-og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav class="top" aria-label="Main">
   <div class="wrap">
-    <a class="mark" href="/" aria-label="Wholewren home">{BIRD}Wholewren</a>
+    <a class="mark logo" href="/" aria-label="Wholewren home"><img src="/assets/brand/logos/wholewren-wordmark-reversed.svg" alt="Wholewren" width="163" height="30"></a>
     <div class="links">{links}</div>
     <a class="tel" href="{TELH}">{TEL}</a>
     <details class="menu"><summary>Menu</summary><div class="menu-panel">{links}<a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a></div></details>

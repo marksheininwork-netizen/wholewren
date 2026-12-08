@@ -16,4 +16,5 @@ All HTML is generated. Edit the data or templates in `tools/`, then run:
 - `tools/site.py`: page templates; `tools/pages_static.py`: about, pricing, contact, FAQ, legal, brand
 - `tools/base.css`, `extra_css.txt`, `site.css`: combined into `assets/style.css`
 - `assets/site.js`: hero illustration, cookie banner, contact form (opens email), copy button
-- Logo files: `assets/logo/` (interim wordmark until final logos arrive)
+- Logos: `assets/brand/logos/` (from the Wholewren brand identity); favicons and `site.webmanifest` at the root
+- Brand colours: ink #191717, rust #A05635, ember #D9875F, bark #6B3520, clay #EBD9C8, cream #FAF5EC; fonts Poppins + Inter

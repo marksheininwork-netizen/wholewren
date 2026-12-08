@@ -36,7 +36,7 @@ opts = ''.join(f'<option>{s["name"]}</option>' for s in SERVICES)
 pages['contact.html'] = page('contact.html', 'Contact | Wholewren', 'Contact Wholewren: call +1 (917) 930-5128 or email support@wholewren.com.', hero('Contact Wholewren', 'The quickest way to reach us is by phone.') + f'''
 <section class="band contact"><div class="wrap">
   <div>
-    <div class="callbox" style="margin-top:0"><span style="color:#dbe7dd">Call or text</span><a class="big num" href="{TELH}">+1 (917) 930-5128</a><div class="row"><a class="tel" href="{TELH}">Call now</a><button class="btn" id="copy" type="button">Copy number</button></div></div>
+    <div class="callbox" style="margin-top:0"><span style="color:#E9DFD3">Call or text</span><a class="big num" href="{TELH}">+1 (917) 930-5128</a><div class="row"><a class="tel" href="{TELH}">Call now</a><button class="btn" id="copy" type="button">Copy number</button></div></div>
     <p class="note" style="margin-top:16px;font-size:16px">Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
   <form id="f" novalidate>
@@ -112,16 +112,16 @@ legal('accessibility.html', 'Accessibility statement', 'Wholewren\'s commitment 
 ], 'How we make this website usable for everyone.')
 
 # Brand
-COL = [('Moss','#1f3a2b','Main colour: header, hero, footer'),('Moss light','#3f6b4c','Buttons and leaves'),('Wren brown','#9a6236','Support colour'),('Bark','#6d4224','How it works band'),('Berry','#d33a4f','Call buttons, the one accent'),('Sunlight','#ffd166','Focus ring, beak'),('Ink','#17241c','Body text'),('Paper','#ffffff','Page background')]
+COL = [('Ink','#191717','Header, footer, main text'),('Wren rust','#A05635','Logo, buttons, the main accent'),('Ember','#D9875F','Accent on dark backgrounds'),('Bark','#6B3520','Deep accent, hover states'),('Clay','#EBD9C8','Soft fills'),('Cream','#FAF5EC','Panels and light backgrounds'),('Stone','#6E6763','Secondary text'),('White','#FFFFFF','Page background')]
 sw = ''.join(f'<div class="sw"><i style="background:{h}"></i><div><b>{n}</b><code>{h}</code><br><span class="note">{u}</span></div></div>' for n, h, u in COL)
-typo = ('<div><small>Display, Familjen Grotesk 700, 64px</small><span style="font:700 clamp(40px,6vw,64px)/1.05 Familjen Grotesk,sans-serif;letter-spacing:-.02em">Wholewren</span></div>'
- '<div><small>Heading, Familjen Grotesk 700, 42px</small><span style="font:700 clamp(28px,4vw,42px)/1.1 Familjen Grotesk,sans-serif;letter-spacing:-.02em">What we offer</span></div>'
- '<div><small>Subheading, Familjen Grotesk 700, 21px</small><span style="font:700 21px/1.2 Familjen Grotesk,sans-serif">Service one</span></div>'
- '<div><small>Body, Inter 400, 16 to 17px</small><span>A short paragraph set in Inter reads clearly at every size, on phones and laptops.</span></div>')
-logos = ('<figure style="background:#1f3a2b"><img src="/assets/logo/wholewren-wordmark-light.svg" alt="Wholewren wordmark, light"><figcaption style="color:#dbe7dd">Wordmark on moss</figcaption></figure>'
- '<figure style="background:#fff"><img src="/assets/logo/wholewren-wordmark.svg" alt="Wholewren wordmark"><figcaption style="color:#4b5a50">Wordmark on white</figcaption></figure>'
- '<figure style="background:#fff"><img src="/assets/logo/wholewren-mark.svg" alt="Wholewren wren mark" style="height:96px"><figcaption style="color:#4b5a50">Wren mark, for icons</figcaption></figure>')
-pages['brand.html'] = page('brand.html', 'Brand | Wholewren', 'Wholewren colours, type and logo files.', hero('Brand', 'Colours, type and logo files for Wholewren.', 'Interim logo until the final files arrive') + f'<section class="band"><div class="wrap"><h2>Logo</h2><div class="logos">{logos}</div></div></section><section class="band" style="background:var(--panel)"><div class="wrap"><h2>Colours</h2><div class="swatches">{sw}</div></div></section><section class="band"><div class="wrap"><h2>Type</h2><div class="typo">{typo}</div></div></section>', noindex=True, cta=False)
+typo = ('<div><small>Display, Poppins 700</small><span style="font:700 clamp(40px,6vw,64px)/1.05 Poppins,sans-serif;letter-spacing:-.01em">Wholewren</span></div>'
+ '<div><small>Heading, Poppins 700</small><span style="font:700 clamp(28px,4vw,42px)/1.1 Poppins,sans-serif;letter-spacing:-.01em">What we do</span></div>'
+ '<div><small>Subheading, Poppins 600</small><span style="font:600 21px/1.2 Poppins,sans-serif">AI receptionist</span></div>'
+ '<div><small>Body, Inter 400</small><span>A short paragraph set in Inter reads clearly at every size, on phones and laptops.</span></div>')
+L='/assets/brand/logos/'
+LOGOS=[('wholewren-wordmark.svg','#fff','Primary wordmark','#6E6763'),('wholewren-wordmark-reversed.svg','#191717','Reversed wordmark','#E9DFD3'),('wholewren-icon.svg','#fff','Winged w icon','#6E6763'),('wholewren-circle-rust.svg','#FAF5EC','Circle badge, rust','#6E6763'),('wholewren-circle-ink.svg','#FAF5EC','Circle badge, ink','#6E6763'),('wholewren-circle-cream.svg','#EBD9C8','Circle badge, cream','#6E6763'),('wholewren-circle-ink-cream.svg','#FAF5EC','Circle badge, ink and cream','#6E6763'),('wholewren-app-icon-rounded.svg','#fff','App icon','#6E6763'),('wholewren-app-icon-ink.svg','#fff','App icon, ink','#6E6763')]
+logos=''.join(f'<figure style="background:{bg}"><img src="{L}{f}" alt="{n}" class="{"wide" if "wordmark" in f else "sq"}"><figcaption style="color:{c}">{n}<br><a href="{L}{f}" style="color:inherit">Download SVG</a></figcaption></figure>' for f,bg,n,c in LOGOS)
+pages['brand.html'] = page('brand.html', 'Brand | Wholewren', 'Wholewren logos, colours and type.', hero('Brand', 'The Wholewren logo, colours and type, for anyone making something with our name on it.') + f'<section class="band"><div class="wrap"><h2>Logo</h2><div class="logos">{logos}</div><p class="note" style="margin-top:16px">Link preview image: <a href="{L}wholewren-og-image.png">wholewren-og-image.png</a></p></div></section><section class="band" style="background:var(--panel)"><div class="wrap"><h2>Colours</h2><div class="swatches">{sw}</div></div></section><section class="band"><div class="wrap"><h2>Type</h2><div class="typo">{typo}</div></div></section>', noindex=True, cta=False)
 
 # 404
 pages['404.html'] = page('404.html', 'Page not found | Wholewren', 'Page not found.', hero('Page not found', 'That page does not exist or has moved.') + f'<section class="band"><div class="wrap"><div class="row"><a class="tel" href="/">Go to the home page</a><a class="btn ghost" href="/sitemap.html">See every page</a></div></div></section>', noindex=True)
