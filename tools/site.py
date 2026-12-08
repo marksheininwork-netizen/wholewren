@@ -151,7 +151,7 @@ for n, s in enumerate(SERVICES):
 <section class="band" style="background:var(--panel)"><div class="wrap"><h2>What's included</h2><div class="incs">{inc}</div></div></section>
 {steps_band()}
 <section class="band"><div class="wrap split"><div><h2>Good for</h2></div><div class="chips">{gf}</div></div></section>
-<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Questions about {s["name"].lower()}</h2></div>{faq_block(s["faqs"])}</div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Common questions</h2></div>{faq_block(s["faqs"])}</div></section>
 {learn}
 <section class="band"><div class="wrap"><h2>Related services</h2>{rel}</div></section>'''
     pages[f'services/{s["slug"]}.html'] = page(f'services/{s["slug"]}.html', f'{s["name"]} | Wholewren', s['short'], body, crumbs=[('/services.html', 'Services'), (f'/services/{s["slug"]}.html', s['name'])])
