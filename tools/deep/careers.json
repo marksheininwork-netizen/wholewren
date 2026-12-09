@@ -1,0 +1,200 @@
+{
+ "ai-content-producer": {
+  "about": [
+   "As an AI content producer at Wholewren, you plan and make social videos, images and posts for small business clients. You use AI tools to move quickly and try more ideas, then use your own judgement to decide what is good enough to show a client. The work covers many kinds of businesses, from cafes and salons to clinics and online stores, so no two weeks feel quite the same.",
+   "We see AI as a way to make more and try more, not a way to skip care. Every piece you produce is checked for accuracy, spelling, brand fit and anything that looks wrong before it reaches a client, and nothing is published without the client's approval. You work closely with editors, social media managers and client success, and your notes on what performs well help shape each client's next month."
+  ],
+  "week": [
+   "Turning client briefs and notes into content ideas and monthly plans",
+   "Producing videos and graphics with AI and editing tools",
+   "Checking every piece for facts, spelling and brand fit",
+   "Revising drafts based on client and team feedback",
+   "Updating notes on what is working for each account"
+  ],
+  "first90": [
+   "Month one: learn our process, approval steps and quality checks, and help on a few client accounts.",
+   "Months one to two: produce content for your first accounts with support and regular feedback.",
+   "Months two to three: take the lead on monthly plans for a small set of clients.",
+   "By the end of month three: share what you have learned about what performs and suggest improvements to how we work."
+  ],
+  "faqs": [
+   [
+    "Do I need to be an expert in AI tools?",
+    "No. Curiosity and a willingness to learn matter more. You should be comfortable with common editing and design tools, and we will help you learn the AI tools we use."
+   ],
+   [
+    "What should my portfolio show?",
+    "Social content you have made, ideally for real accounts or projects. We look for clear ideas, good editing and attention to detail more than polish alone."
+   ],
+   [
+    "What are the pay, hours and location?",
+    "We discuss pay, hours, location and other details in the first conversation, so we can talk about what works for both sides."
+   ]
+  ]
+ },
+ "video-editor": {
+  "about": [
+   "As a short-form video editor at Wholewren, you turn raw clips, photos and AI-generated footage into vertical videos that are clear, quick and well captioned. Most of our clients are small businesses, so footage is often filmed on a phone in a busy kitchen, salon or workshop. Your job is to find the story, cut it tightly and make it easy to follow with or without sound.",
+   "You work with content producers who plan and script each batch, and with client success managers who gather feedback. Pacing, hooks and readable captions matter more to us than flashy effects. Every video goes through a quality check and the client's approval before anything is posted, so taking feedback well and turning changes round quickly is a big part of the role."
+  ],
+  "week": [
+   "Cutting raw and AI-generated footage into short videos",
+   "Adding captions, music and on-screen text",
+   "Making versions sized for each platform",
+   "Working through feedback rounds and revisions",
+   "Keeping project files and versions organised"
+  ],
+  "first90": [
+   "Month one: learn our editing style, caption standards, file structure and approval process.",
+   "Months one to two: edit batches for a few client accounts with feedback from the team.",
+   "Months two to three: look after a regular set of accounts and help shape their video style.",
+   "By the end of month three: suggest templates or shortcuts that save time without lowering quality."
+  ],
+  "faqs": [
+   [
+    "Which editing software do you use?",
+    "We use several common editing tools. Experience with any professional or mobile editor is welcome, and we will help you get comfortable with our setup."
+   ],
+   [
+    "Will I be filming as well as editing?",
+    "The role is focused on editing. Footage usually comes from clients, content producers or AI tools, so your time goes on the edit itself."
+   ],
+   [
+    "What about pay, hours and location?",
+    "These are discussed in the first conversation, along with any other questions you have about how the role would work for you."
+   ]
+  ]
+ },
+ "web-developer": {
+  "about": [
+   "As a web developer at Wholewren, you build fast, accessible websites for small businesses. You work from designs and content plans, set up forms, booking, analytics and search basics, and test every page on real phones before it goes live. Many of our clients are owning a proper website for the first time, so a clean, simple build they can update matters as much as how it looks.",
+   "AI helps us draft code and content faster, and we put the time it saves into performance, accessibility and careful testing. You work alongside designers, writers and client success managers, and you help maintain client sites on care plans after launch. Clear written communication is important, because you will often explain technical choices to people who are not technical."
+  ],
+  "week": [
+   "Building pages from designs and content plans",
+   "Setting up forms, booking and analytics",
+   "Testing on real phones and fixing accessibility issues",
+   "Updating and maintaining client sites on care plans",
+   "Writing short notes so clients and the team understand changes"
+  ],
+  "first90": [
+   "Month one: learn our build standards, tools and launch checklist, and fix issues on existing sites.",
+   "Months one to two: build pages and features on client projects, with reviews from the team.",
+   "Months two to three: take ownership of smaller site builds from start to launch.",
+   "By the end of month three: help improve our templates, testing process or performance checks."
+  ],
+  "faqs": [
+   [
+    "Which platforms will I work on?",
+    "We build on a mix of website platforms and static sites, depending on each client's needs. Experience with at least one is helpful, and you will learn the others as you go."
+   ],
+   [
+    "How important is accessibility?",
+    "Very. We check contrast, headings, keyboard use and readable text on every site, and we expect you to care about people using phones and assistive technology."
+   ],
+   [
+    "What are the pay, hours and location?",
+    "We cover pay, hours, location and other details in the first conversation."
+   ]
+  ]
+ },
+ "social-media-manager": {
+  "about": [
+   "As a social media manager at Wholewren, you run content calendars and community for several client accounts. You plan each month with clients, write captions in their voice, schedule posts and keep an eye on comments and messages. Our clients range from local shops to clinics and nonprofits, so you need to switch tone easily and know when something needs a human answer.",
+   "You work with content producers and editors who make the videos and graphics, and with client success managers who keep projects moving. Clients approve each month before anything is posted, and you report back in plain language on what worked and what to try next. Good judgement about tone and timing is at the heart of this role, especially when something sensitive comes up."
+  ],
+  "week": [
+   "Planning or adjusting monthly calendars with clients",
+   "Writing captions in each client's voice",
+   "Scheduling approved posts across accounts",
+   "Watching comments and messages and flagging anything sensitive",
+   "Preparing short, plain-language summaries of what worked"
+  ],
+  "first90": [
+   "Month one: learn our calendar process, approval steps and reporting format, and support existing accounts.",
+   "Months one to two: take on a few accounts with guidance, writing captions and scheduling posts.",
+   "Months two to three: run monthly planning for your own set of clients.",
+   "By the end of month three: suggest improvements to how we plan, report or handle community replies."
+  ],
+  "faqs": [
+   [
+    "How many accounts would I manage?",
+    "That depends on the size and needs of each client. We discuss it in the first conversation, along with pay, hours and location."
+   ],
+   [
+    "Do I need to make the visuals too?",
+    "No. Our content producers and editors make most visuals. Basic design skills help for small changes, but writing and planning are the core of this role."
+   ],
+   [
+    "How do you handle sensitive comments?",
+    "We have clear steps for flagging comments and passing them to clients. You learn these in your first month, and difficult situations are always shared with the client and the team."
+   ]
+  ]
+ },
+ "client-success-manager": {
+  "about": [
+   "As a client success manager at Wholewren, you are the main point of contact for our clients. You run onboarding calls, gather what we need to start, keep clients updated on progress and make sure feedback reaches the right people. Many of our clients are busy owners with little spare time, so calm, clear communication and simple next steps make a real difference.",
+   "You work closely with everyone who makes the work, from content producers and editors to web developers and automation specialists. Part of the job is spotting problems early, such as missing information, slow approvals or a change in a client's plans, and solving them before they cause delays. You also collect feedback and suggest improvements, so we keep getting better for the small businesses we serve."
+  ],
+  "week": [
+   "Running onboarding calls and gathering information",
+   "Sending clients progress updates and approval requests",
+   "Checking projects are on track and clearing delays",
+   "Passing feedback to the team and following up on changes",
+   "Noting ideas to improve each client's service"
+  ],
+  "first90": [
+   "Month one: learn our services, onboarding process and tools, and join calls with experienced colleagues.",
+   "Months one to two: lead onboarding for new clients with support, and look after a small set of accounts.",
+   "Months two to three: manage your own client list and their regular check-ins.",
+   "By the end of month three: share patterns you have noticed and suggest changes to our onboarding or updates."
+  ],
+  "faqs": [
+   [
+    "Do I need to know how to make content or websites?",
+    "No. You need to understand what we offer and how projects work, which you learn in your first month. The specialists handle the making."
+   ],
+   [
+    "What kinds of clients will I work with?",
+    "Small and growing businesses across many industries, including shops, clinics, trades and nonprofits."
+   ],
+   [
+    "What are the pay, hours and location?",
+    "We discuss pay, hours, location and other details in the first conversation."
+   ]
+  ]
+ },
+ "automation-specialist": {
+  "about": [
+   "As an automation and AI specialist at Wholewren, you design and build the workflows, AI assistants and AI receptionists that take routine admin off our clients' hands. You start by mapping how work moves through a business, find the steps worth automating and then build them with care. The aim is always to save the client time while keeping them in control.",
+   "AI assistants and receptionists need clear limits. You set them up to work only from information the client approves, hand over to a person when needed and avoid giving professional advice in sensitive industries. You test thoroughly before anything goes live, document what you build so others can support it, and monitor it afterwards so problems are caught early."
+  ],
+  "week": [
+   "Mapping client processes and spotting what to automate",
+   "Building and testing workflows with automation tools",
+   "Configuring AI assistants and voice agents with clear limits",
+   "Reviewing conversations and fixing issues",
+   "Writing documentation for clients and the team"
+  ],
+  "first90": [
+   "Month one: learn our standard builds, testing checklist and documentation style, and review live setups.",
+   "Months one to two: build and test automations and assistants for client projects, with reviews.",
+   "Months two to three: lead smaller projects from process mapping to launch.",
+   "By the end of month three: help improve our templates, test scenarios or monitoring."
+  ],
+  "faqs": [
+   [
+    "Which automation tools do you use?",
+    "We use several common automation platforms and connect to APIs where needed. Experience with any of them is useful, and you will learn our preferred setups."
+   ],
+   [
+    "How do you make sure AI assistants behave safely?",
+    "We limit them to approved information, set clear rules for when to hand over to a person, test with realistic and difficult questions, and review conversations after launch."
+   ],
+   [
+    "What are the pay, hours and location?",
+    "These are discussed in the first conversation, along with any questions you have about the role."
+   ]
+  ]
+ }
+}

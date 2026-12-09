@@ -21,6 +21,13 @@ def slugify(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 E = html.escape
 SV = {s['slug']: s for s in SERVICES}
 IN = {i[0]: i for i in INDUSTRIES}
+import json
+def _deep(n):
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'deep', n + '.json')
+    return json.load(open(p)) if os.path.exists(p) else {}
+DG, DGL, DIN, DCA = _deep('guides'), _deep('glossary'), _deep('industries'), _deep('careers')
+def paras(ps): return ''.join(f'<p>{E(p)}</p>' for p in ps)
+def ul(items, cls='list big'): return f'<ul class="{cls}">' + ''.join(f'<li>{E(x)}</li>' for x in items) + '</ul>'
 
 NAV = [('/services.html', 'Services'), ('/industries.html', 'Industries'), ('/guides.html', 'Guides'), ('/about.html', 'About'), ('/careers.html', 'Careers'), ('/contact.html', 'Contact')]
 pages = {}
@@ -170,6 +177,17 @@ for slug, name, pains, helps, svcs in INDUSTRIES:
 <section class="band"><div class="wrap split"><div><h2>What usually gets in the way</h2></div><ul class="list big">{pl}</ul></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap"><h2>Where we help</h2>{cards([(f"/services/{x}.html", SV[x]["name"], SV[x]["short"]) for x in svcs])}</div></section>
 {steps_band()}'''
+    d = DIN.get(slug)
+    if d:
+        plan = ''.join(f'<li><h3>{E(p["h"])}</h3><p>{E(p["p"])}</p><p class="note"><a href="/services/{p["service"]}.html">About our {SV[p["service"]]["name"].lower()} service</a></p></li>' for p in d['plan'])
+        body = hero(f'Wholewren for {name.lower()}', helps, 'Industries') + f'''
+<section class="band"><div class="wrap split"><div><h2>The day-to-day</h2></div><div class="prose">{paras(d["overview"])}</div></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>What usually gets in the way</h2></div><ul class="list big">{pl}</ul></div></section>
+<section class="band"><div class="wrap split"><div><h2>What we would set up</h2></div><ol class="howto deep">{plan}</ol></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Your first month</h2></div>{ul(d["month"])}</div></section>
+<section class="band"><div class="wrap"><h2>Services that fit</h2>{cards([(f"/services/{x}.html", SV[x]["name"], SV[x]["short"]) for x in svcs])}</div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Questions</h2></div>{faq_block(d["faqs"])}</div></section>
+{steps_band()}'''
     pages[f'industries/{slug}.html'] = page(f'industries/{slug}.html', f'{name} | Wholewren', f'Marketing, websites and AI tools for {name.lower()}. ' + helps, body, crumbs=[('/industries.html', 'Industries'), (f'/industries/{slug}.html', name)])
 
 # ---------- Guides ----------
@@ -181,6 +199,18 @@ for n, (slug, title, summ, steps, svc) in enumerate(GUIDES):
 <section class="band"><div class="wrap split"><div><p class="note">Updated {UPDATED}</p></div><div><ol class="howto">{st}</ol>
 <div class="aside"><h3>Want this done for you?</h3><p>This is part of our <a href="/services/{svc}.html">{SV[svc]["name"].lower()}</a> service.</p></div>
 <p class="pager"><a href="/guides.html">All guides</a><a href="/guides/{nxt[0]}.html">Next: {nxt[1]}</a></p></div></div></section>'''
+    d = DG.get(slug)
+    if d:
+        secs = ''.join(f'<li><h2>{E(x["h"])}</h2>{paras(x["p"])}</li>' for x in d['sections'])
+        body = hero(title, summ, 'Guide') + f'''
+<section class="band"><div class="wrap split"><div><p class="note">Updated {UPDATED}</p><nav class="toc" aria-label="In this guide"><p class="kicker2">In this guide</p><ol class="list">{"".join(f"<li>{E(x['h'])}</li>" for x in d["sections"])}<li>Common mistakes</li><li>Checklist</li><li>Questions</li></ol></nav></div><div>
+<div class="prose">{paras(d["intro"])}</div>
+<ol class="howto deep" style="margin-top:36px">{secs}</ol>
+<h2 style="margin-top:48px">Common mistakes</h2>{ul(d["mistakes"])}
+<h2 style="margin-top:48px">Checklist</h2><ul class="check">{"".join(f"<li>{E(x)}</li>" for x in d["checklist"])}</ul>
+<h2 style="margin-top:48px">Questions</h2>{faq_block(d["faqs"])}
+<div class="aside"><h3>Want this done for you?</h3><p>This is part of our <a href="/services/{svc}.html">{SV[svc]["name"].lower()}</a> service.</p></div>
+<p class="pager"><a href="/guides.html">All guides</a><a href="/guides/{nxt[0]}.html">Next: {nxt[1]}</a></p></div></div></section>'''
     pages[f'guides/{slug}.html'] = page(f'guides/{slug}.html', f'{title} | Wholewren', summ, body, crumbs=[('/guides.html', 'Guides'), (f'/guides/{slug}.html', title)])
 
 # ---------- Glossary ----------
@@ -189,13 +219,21 @@ for t, d, s in GLOSSARY: letters.setdefault(t[0].upper(), []).append((t, d, s))
 az = ''.join(f'<a href="#l-{L}">{L}</a>' for L in sorted(letters))
 lists = ''.join(f'<h2 id="l-{L}" class="grp">{L}</h2><dl class="gl">' + ''.join(f'<div><dt><a href="/glossary/{slugify(t)}.html">{E(t)}</a></dt><dd>{E(d)}</dd></div>' for t, d, s in letters[L]) + '</dl>' for L in sorted(letters))
 pages['glossary.html'] = page('glossary.html', 'Glossary | Wholewren', 'Plain-English definitions of marketing, website, email and AI terms.', hero('Glossary', f'{len(GLOSSARY)} marketing, website, email and AI terms in plain English.') + f'<section class="band"><div class="wrap"><nav class="az" aria-label="Letters">{az}</nav>{lists}</div></section>', crumbs=[('/glossary.html', 'Glossary')])
-for n, (t, d, s) in enumerate(GLOSSARY):
+for n, (t, dd, s) in enumerate(GLOSSARY):
+    d = dd
     near = [GLOSSARY[(n + k) % len(GLOSSARY)] for k in (-2, -1, 1, 2)]
     same = [g for g in GLOSSARY if g[2] == s and g[0] != t][:4]
     rel = ''.join(f'<a class="chip" href="/glossary/{slugify(g[0])}.html">{E(g[0])}</a>' for g in (same + [x for x in near if x not in same])[:6])
     body = hero(E(t), E(d), 'Glossary') + f'''
 <section class="band"><div class="wrap split"><div><h2>Where it comes up</h2></div><div><p class="prose">You'll come across this in our <a href="/services/{s}.html">{SV[s]["name"].lower()}</a> work.</p><h3 style="margin-top:28px">Related terms</h3><div class="chips">{rel}</div><p class="pager"><a href="/glossary.html">All terms</a></p></div></div></section>'''
-    pages[f'glossary/{slugify(t)}.html'] = page(f'glossary/{slugify(t)}.html', f'{t}: meaning | Wholewren glossary', d, body, crumbs=[('/glossary.html', 'Glossary'), (f'/glossary/{slugify(t)}.html', E(t))])
+    d = DGL.get(t)
+    if d:
+        body = hero(E(t), E(dd), 'Glossary') + f'''
+<section class="band"><div class="wrap split"><div><h2>What it means</h2></div><div class="prose">{paras(d["explain"])}</div></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>An example</h2></div><div class="prose"><p>{E(d["example"])}</p></div></div></section>
+<section class="band"><div class="wrap split"><div><h2>Why it matters</h2></div><div class="prose"><p>{E(d["why"])}</p><h3 style="margin-top:28px">Tips</h3>{ul(d["tips"])}</div></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Where it comes up</h2></div><div><p class="prose">You'll come across this in our <a href="/services/{s}.html">{SV[s]["name"].lower()}</a> work.</p><h3 style="margin-top:28px">Related terms</h3><div class="chips">{rel}</div><p class="pager"><a href="/glossary.html">All terms</a></p></div></div></section>'''
+    pages[f'glossary/{slugify(t)}.html'] = page(f'glossary/{slugify(t)}.html', f'{t}: meaning | Wholewren glossary', dd, body, crumbs=[('/glossary.html', 'Glossary'), (f'/glossary/{slugify(t)}.html', E(t))])
 
 # ---------- Careers ----------
 pages['careers.html'] = page('careers.html', 'Careers | Wholewren', 'Work at Wholewren: content, video, web, social media, client success and automation roles.', hero('Careers', 'We are building a small team of people who make good work with AI tools and care about the details.') + f'''
@@ -206,6 +244,16 @@ for slug, title, summ, do, helps in CAREERS:
     body = hero(title, summ, 'Careers', f'<div class="cta"><a class="tel" href="mailto:{EMAIL}?subject=Application: {title}">Apply by email</a></div>') + f'''
 <section class="band"><div class="wrap split"><div><h2>What you'd do</h2></div><ul class="list big">{"".join(f"<li>{x}</li>" for x in do)}</ul></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>What helps</h2></div><ul class="list big">{"".join(f"<li>{x}</li>" for x in helps)}</ul></div></section>
+<section class="band"><div class="wrap split"><div><h2>How to apply</h2></div><div class="prose"><p>Email <a href="mailto:{EMAIL}?subject=Application: {title}">{EMAIL}</a> with the subject "Application: {title}". Include a few lines about you and links to your work. Location, hours and pay are discussed in the first conversation.</p><p class="pager"><a href="/careers.html">All roles</a></p></div></div></section>'''
+    d = DCA.get(slug)
+    if d:
+        body = hero(title, summ, 'Careers', f'<div class="cta"><a class="tel" href="mailto:{EMAIL}?subject=Application: {title}">Apply by email</a></div>') + f'''
+<section class="band"><div class="wrap split"><div><h2>About the role</h2></div><div class="prose">{paras(d["about"])}</div></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>What you'd do</h2></div><ul class="list big">{"".join(f"<li>{x}</li>" for x in do)}</ul></div></section>
+<section class="band"><div class="wrap split"><div><h2>A typical week</h2></div>{ul(d["week"])}</div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Your first 90 days</h2></div>{ul(d["first90"])}</div></section>
+<section class="band"><div class="wrap split"><div><h2>What helps</h2></div><ul class="list big">{"".join(f"<li>{x}</li>" for x in helps)}</ul></div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Questions</h2></div>{faq_block(d["faqs"])}</div></section>
 <section class="band"><div class="wrap split"><div><h2>How to apply</h2></div><div class="prose"><p>Email <a href="mailto:{EMAIL}?subject=Application: {title}">{EMAIL}</a> with the subject "Application: {title}". Include a few lines about you and links to your work. Location, hours and pay are discussed in the first conversation.</p><p class="pager"><a href="/careers.html">All roles</a></p></div></div></section>'''
     pages[f'careers/{slug}.html'] = page(f'careers/{slug}.html', f'{title} | Careers at Wholewren', summ, body, cta=False, crumbs=[('/careers.html', 'Careers'), (f'/careers/{slug}.html', title)])
 

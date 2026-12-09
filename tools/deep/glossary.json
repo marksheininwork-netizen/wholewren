@@ -1,0 +1,1224 @@
+{
+ "A/B test": {
+  "explain": [
+   "An A/B test compares two versions of the same thing, such as an ad, an email subject line or a web page, to see which gets better results. Each version is shown to a similar group of people over the same period, and you measure one agreed outcome, such as clicks, sign-ups or bookings.",
+   "The golden rule is to change one thing at a time, so you know what made the difference. Small audiences can give misleading results, so a test needs enough people and enough days before you pick a winner. Many ad and email tools have testing built in, though each splits audiences in its own way."
+  ],
+  "example": "A dog groomer runs two Facebook ads with the same photo. One says 'Book a groom this week' and the other says 'Gentle grooming for nervous dogs'. After two weeks the second brings in more booking enquiries for the same spend, so the groomer keeps that message and tests a new photo next.",
+  "why": "Small businesses rarely have money to spend on guesswork. Testing replaces opinions with evidence from your own customers, and the lessons often carry over to your website, emails and printed material. Small gains add up over time.",
+  "tips": [
+   "Decide what success means, such as bookings or clicks, before you start.",
+   "Change only one element per test, like the headline, image or button.",
+   "Let the test cover a full week so quiet and busy days both count."
+  ]
+ },
+ "Accessibility": {
+  "explain": [
+   "Accessibility means building websites, documents and posts so that everyone can use them, including people who are blind or have low vision, are deaf, have limited movement or process information differently. It covers things like readable text, strong colour contrast, captions on video and pages that work with a keyboard alone.",
+   "Many people rely on assistive technology, such as screen readers that read a page aloud or software that enlarges the screen. The most widely used standard is the Web Content Accessibility Guidelines, known as WCAG. Legal requirements differ between countries and types of business, so it is worth checking what applies to you."
+  ],
+  "example": "A physiotherapy clinic finds its booking form cannot be completed without a mouse, and its pale grey text is hard to read. After a fix, the form works with the keyboard, every field has a clear label and the text is darker. Patients using screen readers can now book on their own.",
+  "why": "A site that some people cannot use turns away customers, often without you ever knowing. Accessible pages also tend to be clearer for everyone, including people on small phones or in bright sunlight, and they can help search engines understand your content.",
+  "tips": [
+   "Try using your website with only the Tab and Enter keys.",
+   "Add captions to videos and descriptions to meaningful images.",
+   "Check your text and background colours with a free contrast checker."
+  ]
+ },
+ "Alt text": {
+  "explain": [
+   "Alt text, short for alternative text, is a brief written description attached to an image on a website. Screen readers read it aloud to people who cannot see the image, and it appears in place of the picture if the image fails to load. Search engines also use it to understand what an image shows.",
+   "Good alt text describes what matters about the image in context, in a sentence or less. It does not need to start with 'image of'. Purely decorative images, such as background patterns, should have empty alt text so screen readers skip them. Most website builders and social platforms have a field for it."
+  ],
+  "example": "A florist's website shows a bouquet photo with the file name IMG_2041. With alt text, a screen reader instead says 'Hand-tied bouquet of white roses and eucalyptus in brown paper'. A visitor who cannot see the photo now knows exactly what the florist is offering.",
+  "why": "Alt text makes your products and services understandable to customers who use screen readers, and it is part of meeting common accessibility standards. It also gives search engines extra context, which can help your images appear in image search results.",
+  "tips": [
+   "Describe what the image shows and why it is there, in plain words.",
+   "Leave alt text empty for decorative images rather than writing filler.",
+   "Avoid stuffing keywords into alt text, as it makes it harder to listen to."
+  ]
+ },
+ "AI agent": {
+  "explain": [
+   "An AI agent is an AI system that can carry out a series of steps on its own to reach a goal you give it. Instead of only answering a question, it might search for information, read a document, fill in a form, update a spreadsheet or send a draft for approval.",
+   "Agents work by combining a language model with access to tools, such as your email, calendar or customer records. How much they can do depends on the permissions you give them. They can make mistakes, so sensible setups limit what an agent may do alone and ask a person to approve anything important."
+  ],
+  "example": "A small accountancy firm sets up an agent to handle new enquiry emails. It reads each message, checks the client list, drafts a reply with the right document checklist and adds a task to the team's board. A staff member reviews each draft before it is sent.",
+  "why": "Agents can take over repetitive multi-step tasks that simple automations cannot handle, because they cope with messages that are worded differently each time. Used carefully, they free up hours each week. Used carelessly, they can send wrong information in your name.",
+  "tips": [
+   "Start with one narrow task and give the agent only the access it needs.",
+   "Require human approval before anything is sent to customers or paid.",
+   "Review the agent's logs regularly to catch errors early."
+  ]
+ },
+ "AI assistant": {
+  "explain": [
+   "An AI assistant is software that holds a conversation, usually through a chat window, and answers questions in natural language. It is built on a language model and, for a business, is set up with your own information, such as services, opening hours, prices and policies, so its answers are specific to you.",
+   "A well set-up assistant knows its limits. It answers what it has been given, says when it does not know and hands the conversation to a person when needed. It can sit on your website or on messaging channels, depending on the platform you use."
+  ],
+  "example": "A boutique hotel adds an assistant to its website. Late at night, a guest asks whether dogs are allowed and whether there is parking nearby. The assistant answers from the hotel's own policies, then offers to pass the guest's details to reception for a room booking in the morning.",
+  "why": "Customers often have simple questions outside your working hours, and many will go elsewhere if they cannot get an answer quickly. An assistant answers those questions straight away, collects enquiries and gives you more time for the conversations that need a human.",
+  "tips": [
+   "Give the assistant clear, up-to-date information about your business.",
+   "Set a simple way for customers to reach a real person.",
+   "Read a sample of conversations each month to spot gaps."
+  ]
+ },
+ "AI receptionist": {
+  "explain": [
+   "An AI receptionist is an automated voice system that answers your business phone. It greets callers by your business name, responds to common questions such as opening hours or prices, takes messages and, if connected to your calendar, can book or move appointments.",
+   "It uses speech recognition to understand callers and a synthetic voice to reply. Good setups can forward urgent or complex calls to a person and send you a summary of each call. Rules on recording calls and telling callers they are speaking with an automated system vary by country, so check what applies where you work."
+  ],
+  "example": "A plumber is under a sink when the phone rings for the fourth time in an hour. The AI receptionist answers, notes the caller's address and problem, books a slot for the next morning and texts the plumber a summary. A caller with a burst pipe is forwarded straight to the plumber's mobile.",
+  "why": "Many callers will not leave a voicemail and simply ring the next business. An AI receptionist means every call is answered, even when you are busy or closed, so fewer enquiries are lost and you can return calls with full details in hand.",
+  "tips": [
+   "Write a short list of the questions callers ask most often.",
+   "Decide which calls should always reach a person straight away.",
+   "Listen to a few recorded calls each week in the early days."
+  ]
+ },
+ "AI voiceover": {
+  "explain": [
+   "An AI voiceover is narration produced by text-to-speech software rather than recorded by a person. You supply a script, choose a voice, and the tool generates the audio. Modern voices can sound natural, with adjustable speed, tone and emphasis, and many tools support several languages and accents.",
+   "Quality varies between tools and voices, and unusual names or local place names are sometimes mispronounced. Some tools can copy a real person's voice, which should only be done with that person's clear permission. Some platforms ask creators to label realistic AI-generated content, so check the current rules for each one."
+  ],
+  "example": "A garden centre makes a short video on planting spring bulbs from a series of photos. Instead of recording audio in a noisy shop, the team writes a script and uses a warm, calm AI voice. They fix the pronunciation of one plant name and post the video the same afternoon.",
+  "why": "Recording clean audio takes time, a quiet room and confidence on the microphone. AI voiceover lets a small business produce clear narrated videos quickly and update them easily, though a real voice can feel more personal for some brands.",
+  "tips": [
+   "Listen to the whole voiceover before publishing to catch odd pronunciations.",
+   "Choose one voice and stick with it so your videos sound consistent.",
+   "Never clone someone's voice without their written permission."
+  ]
+ },
+ "API": {
+  "explain": [
+   "API stands for application programming interface. It is a set of rules that lets one piece of software ask another for information or tell it to do something. When your booking system sends details to your accounting software, or your website form adds a contact to your email list, an API is often doing the work.",
+   "You rarely see an API directly. Automation tools such as Zapier or Make use APIs behind the scenes, so you can connect apps without writing code. What you can do depends on what each app's API allows, and some features are only available on certain plans."
+  ],
+  "example": "A yoga studio uses one app for class bookings and another for its newsletter. Through the booking app's API, an automation adds every new student to the newsletter list with the class they booked. The owner no longer copies names across by hand at the end of each week.",
+  "why": "APIs are what make it possible for your tools to work together. Without them, staff end up copying the same details between systems, which takes time and leads to mistakes. Knowing whether an app has an API helps you choose tools that will fit together.",
+  "tips": [
+   "Check whether a new app offers an API or ready-made integrations before buying.",
+   "Keep API keys private, as they work like passwords.",
+   "Note which automations rely on which apps, so changes do not break them."
+  ]
+ },
+ "Aspect ratio": {
+  "explain": [
+   "Aspect ratio describes the shape of an image or video as width compared with height. A 16:9 video is wide, like a television screen. A 9:16 video is tall, the shape used for Reels, TikTok and YouTube Shorts. A 1:1 image is square, and 4:5 is a slightly tall shape often used in social feeds.",
+   "Each platform and placement prefers certain shapes, and these preferences change from time to time. If you upload the wrong shape, the platform may crop your content, add black bars or show it smaller. Ad platforms usually list the exact sizes they accept for each placement."
+  ],
+  "example": "A café films a landscape video of latte art and posts it as a Reel. The sides are cut off and the cup is half missing. They refilm it holding the phone upright, at 9:16, with the cup in the centre, and the next video fills the screen properly.",
+  "why": "Content in the right shape looks deliberate and takes up more of the screen, which helps it get noticed. Planning the shape before filming or designing saves time, because cropping afterwards can cut off text, faces or products.",
+  "tips": [
+   "Decide where a piece will be posted before you film or design it.",
+   "Keep important text and faces away from the edges, where apps add buttons.",
+   "Check each platform's current size guidance, as it changes over time."
+  ]
+ },
+ "Autoresponder": {
+  "explain": [
+   "An autoresponder is an email that sends itself when something specific happens. Common triggers include someone joining your mailing list, filling in a contact form, buying something or reaching a birthday or anniversary. The message is written once and then goes out automatically to each person at the right moment.",
+   "Autoresponders can be a single email or a short series spread over days or weeks, sometimes called a sequence or automation. Most email platforms include them, though the triggers and number of steps available depend on the platform and plan. Out-of-office replies are a simpler cousin of the same idea."
+  ],
+  "example": "A pottery studio sets up a welcome autoresponder. When someone signs up on the website, they immediately receive a friendly email with the class timetable and what to wear. Three days later, a second email shares photos of students' first pieces and a link to book a taster session.",
+  "why": "People are most interested just after they sign up or get in touch. An autoresponder makes sure they hear from you at that moment, every time, without you having to remember. It also gives every new contact the same useful start.",
+  "tips": [
+   "Send the first email immediately, while interest is high.",
+   "Read your autoresponders every few months to check details are still correct.",
+   "Give each email one clear purpose and one clear next step."
+  ]
+ },
+ "B-roll": {
+  "explain": [
+   "B-roll is supporting footage shown over narration or an interview to illustrate what is being said. The main footage, such as a person talking to camera, is sometimes called A-roll. B-roll might be close-ups of hands at work, the shop front, products being packed or customers enjoying a service.",
+   "It can be filmed specially, taken from existing photos and clips, or sourced from licensed stock libraries. Good B-roll matches what is being said at that moment, so viewers see what they hear. Short clips of a few seconds each, cut together, help keep a video feeling lively."
+  ],
+  "example": "A bike repair shop owner records a minute-long tip about checking tyre pressure. While the owner talks, the video cuts to close-ups of a pump gauge, a thumb pressing a tyre and a finished bike leaving the workshop. The tip is easier to follow and more interesting to watch.",
+  "why": "Viewers scroll away quickly if nothing changes on screen. B-roll keeps a video moving, shows your work instead of just describing it and can hide awkward cuts in your talking footage. Building a small library of clips makes future videos faster to produce.",
+  "tips": [
+   "Film a few seconds of everyday work whenever you have a spare moment.",
+   "Shoot steady clips from different angles, close and wide.",
+   "Check licences carefully before using stock footage in ads."
+  ]
+ },
+ "Backlink": {
+  "explain": [
+   "A backlink is a link from another website to yours. Search engines such as Google treat links as one of many signals about which pages are useful and trustworthy. A link from a respected, relevant site generally counts for more than many links from unrelated or low-quality sites.",
+   "Some links carry a label, such as nofollow or sponsored, that tells search engines not to pass ranking value through them. Buying links or swapping them in bulk breaks Google's spam policies and can harm your visibility. Exactly how much backlinks affect ranking is not published and changes over time."
+  ],
+  "example": "A family-run bakery writes a helpful guide to baking for people with nut allergies. A local parenting blog links to it in an article about safe birthday parties. The bakery gets visitors from that link, and its guide becomes easier for search engines to find.",
+  "why": "For a small business, a handful of genuine links from local press, suppliers, partners and community sites can help your website appear for searches in your area. Those links also bring visitors directly, which is valuable whatever happens to search rankings.",
+  "tips": [
+   "Create genuinely useful pages that other sites would want to reference.",
+   "Ask partners, suppliers and local organisations to link to you where it makes sense.",
+   "Ignore offers to sell you large numbers of links."
+  ]
+ },
+ "Bounce rate (email)": {
+  "explain": [
+   "Email bounce rate is the share of messages that could not be delivered. A hard bounce is permanent, usually because the address does not exist or the domain is wrong. A soft bounce is temporary, perhaps because the inbox is full or the receiving server is busy.",
+   "Email platforms show bounce rate after each send and usually stop sending to addresses that hard bounce. Each platform handles soft bounces differently, often retrying a few times before marking the address as inactive. This is a different measure from bounce rate on a website, which is about visitors leaving."
+  ],
+  "example": "A wine shop imports an old spreadsheet of customer emails collected over many years. After the first newsletter, a noticeable share bounce because many addresses are outdated or mistyped. The platform removes the hard bounces automatically, and the shop starts confirming new addresses at sign-up.",
+  "why": "A high bounce rate tells email providers that your list may be poorly kept, which can push your future emails towards spam folders. Keeping bounces low protects your reputation as a sender and means your messages reach the people who actually want them.",
+  "tips": [
+   "Remove hard-bounced addresses and never re-add them.",
+   "Use double opt-in or address checks to catch typos at sign-up.",
+   "Avoid sending to old lists that have not been emailed in a long time."
+  ]
+ },
+ "Bounce rate (web)": {
+  "explain": [
+   "On a website, bounce rate traditionally means the share of visits where someone views a single page and leaves without doing anything else. A visitor who lands on your homepage and closes the tab counts as a bounce. A visitor who clicks through to your services page does not.",
+   "Definitions now vary. Google Analytics 4 treats a bounce as a visit that was not engaged, meaning it lasted under ten seconds, viewed only one page and triggered no key event. Other analytics tools use the older definition. A bounce is not always bad: someone who finds your phone number and calls you may never click again."
+  ],
+  "example": "A driving school notices a high bounce rate on its prices page. Looking closer, it sees many visitors arrive from a search, read the prices and then call. The page is working. Its blog posts, however, bounce without calls, so it adds a clear link to book a first lesson.",
+  "why": "Bounce rate can point to pages that are not giving visitors what they expected, are slow to load or lack a clear next step. Read alongside calls, form submissions and bookings, it helps you decide which pages to improve first.",
+  "tips": [
+   "Check which definition your analytics tool uses before comparing numbers.",
+   "Look at bounce rate page by page, not just for the whole site.",
+   "Give every important page one obvious next step."
+  ]
+ },
+ "Brand guide": {
+  "explain": [
+   "A brand guide, sometimes called brand guidelines or a style guide, is a short document that explains how your brand should look and sound. It usually covers your logo and how to use it, your colours with their exact codes, your fonts, the style of photos and graphics, and your tone of voice.",
+   "It also shows what not to do, such as stretching the logo or placing it on busy backgrounds. A brand guide for a small business can be just a few pages. Its job is to help anyone who creates something for you, whether staff, printers or freelancers, get it right the first time."
+  ],
+  "example": "A cleaning company hires a printer for new van signs and a freelancer for social posts in the same month. Both receive the brand guide. The van, the posts and the new leaflets all use the same green, the same font and the same logo layout without lengthy back and forth.",
+  "why": "Consistency helps people recognise and remember you, and builds trust over time. A brand guide saves you explaining your preferences repeatedly and reduces costly reprints when something comes back in the wrong colour or with a squashed logo.",
+  "tips": [
+   "Keep it short enough that people will actually read it.",
+   "Include exact colour codes for print and screen.",
+   "Share it with everyone who designs, prints or writes for you."
+  ]
+ },
+ "Brand kit": {
+  "explain": [
+   "A brand kit is the set of ready-to-use files that keep your business looking consistent. It typically includes your logo in several versions and formats, your colour codes, your fonts and templates for things like social posts, flyers, presentations and email signatures.",
+   "Where a brand guide explains the rules, the brand kit provides the materials. Logo files usually come as vector formats such as SVG or EPS, which scale without blurring, and as PNG files with transparent backgrounds for everyday use. Many design tools, such as Canva, let you store a brand kit so templates use your colours and fonts automatically."
+  ],
+  "example": "A personal trainer used to send a blurry logo screenshot whenever a gym or event asked for one. With a proper brand kit, the trainer now sends a crisp logo file in the right format, and the weekly social posts come from templates that already use the right colours and fonts.",
+  "why": "Having the right files to hand saves time and makes you look professional wherever your name appears. It also means you are not dependent on one designer to produce every small item.",
+  "tips": [
+   "Keep your brand kit in one shared folder that you control.",
+   "Ask for logo files in both vector and PNG formats, with transparent backgrounds.",
+   "Include a light and a dark version of your logo for different backgrounds."
+  ]
+ },
+ "Brand voice": {
+  "explain": [
+   "Brand voice is the consistent personality that comes through in how your business writes and speaks. It shows in your website, social posts, emails, signs and even how staff answer the phone. A voice might be friendly and down to earth, calm and reassuring, or crisp and expert.",
+   "Your voice stays the same, while your tone adjusts to the situation. You might be playful on social media and more careful when replying to a complaint. Many businesses describe their voice in three or four words with short examples of what to write and what to avoid."
+  ],
+  "example": "A children's dentist describes its voice as warm, reassuring and simple. Instead of 'Paediatric dental services available', the website says 'Gentle check-ups for little teeth'. Appointment reminders and social posts follow the same style, so parents feel the same welcome everywhere.",
+  "why": "A clear voice helps customers recognise you and feel they know who they are dealing with before they visit. It also makes writing easier for you and anyone who helps you, because decisions about wording are already made.",
+  "tips": [
+   "Pick three words that describe how you want to sound.",
+   "Write a few before-and-after examples to show the difference.",
+   "Read your copy aloud to check it sounds like a real person."
+  ]
+ },
+ "Call forwarding": {
+  "explain": [
+   "Call forwarding sends incoming calls from one phone number to another. You might forward your business line to your mobile when you are out, to a colleague, to an answering service or to an AI receptionist. It can be set to forward all calls or only some.",
+   "Common options include forwarding when the line is busy, when no one answers after a set number of rings, or outside business hours. How it is set up depends on your phone provider, and some providers charge for forwarded calls. Callers usually see your business number as normal and do not know their call was forwarded."
+  ],
+  "example": "A beauty salon forwards its landline to an AI receptionist whenever the front desk does not answer within a few rings. During busy afternoons, calls are still answered and bookings taken. Calls about allergic reactions are forwarded on again to the salon manager's mobile.",
+  "why": "Missed calls can mean missed customers. Call forwarding lets you keep one business number while making sure calls reach someone, wherever you are, and it helps keep your personal mobile number private.",
+  "tips": [
+   "Check with your provider whether forwarded calls cost extra.",
+   "Test your forwarding from another phone after any change.",
+   "Decide what should happen to calls outside your opening hours."
+  ]
+ },
+ "Call to action": {
+  "explain": [
+   "A call to action, often shortened to CTA, is a clear instruction telling someone what to do next. Examples include 'Call now', 'Book a visit', 'Get a quote' or 'Join our newsletter'. It can be a button, a link, a line in a social post or a sentence at the end of an email or video.",
+   "Good calls to action are specific, use action words and make the next step feel easy. They work best when there is one main action per page, post or email, so people are not torn between choices. Where you place them matters too, ideally where the reader has just been given a reason to act."
+  ],
+  "example": "An electrician's website ends every service page with 'Contact us'. They change it to 'Get a free quote in 24 hours' and add the phone number underneath. Visitors now know exactly what will happen when they get in touch, and enquiries become easier to follow up.",
+  "why": "People rarely take the next step unless you invite them to. A clear call to action turns interest into enquiries, bookings and sales, and it gives you something concrete to measure.",
+  "tips": [
+   "Choose one main action for each page, post or email.",
+   "Say what the person gets, not just what they should click.",
+   "Put your call to action where people can see it without searching."
+  ]
+ },
+ "Caption (video)": {
+  "explain": [
+   "Video captions are words on screen that show what is being said, and sometimes describe important sounds. They help people who are deaf or hard of hearing, and they help the many viewers who scroll with the sound off, in quiet offices, on public transport or late at night.",
+   "Captions can be closed, meaning viewers can switch them on or off, or burned in, meaning they are part of the picture. Most social platforms can generate captions automatically, though accuracy varies, especially with accents, names and background noise. Video captions are different from the written caption that sits under a post."
+  ],
+  "example": "A hair salon films a stylist explaining how to care for a new colour. With captions burned in, people watching silently on the bus can follow every step. The salon fixes the auto captions, which had misheard the name of a shampoo, before posting.",
+  "why": "If people cannot follow your video without sound, many will scroll past. Captions keep viewers watching, make your content accessible and help get your message across even in noisy or silent settings.",
+  "tips": [
+   "Always check auto-generated captions for mistakes before publishing.",
+   "Keep captions large, high contrast and away from on-screen buttons.",
+   "Break captions into short lines that are easy to read quickly."
+  ]
+ },
+ "Carousel": {
+  "explain": [
+   "A carousel is a social media post containing several images or slides that people swipe through. Instagram, Facebook, LinkedIn and TikTok all support some form of carousel, and each sets its own limit on how many slides you can include. A slide can usually be a photo, a graphic or, on some platforms, a short video.",
+   "Carousels suit content that unfolds in steps, such as a how-to guide, a before-and-after, a product range or a list of tips. The first slide works like a cover and needs to give people a reason to swipe. The last slide often holds a call to action."
+  ],
+  "example": "A kitchen fitter posts a carousel showing one project from start to finish. The first slide shows the finished kitchen with the words 'Six weeks, one dated kitchen'. Swiping reveals the old room, the work in progress and the details, ending with a slide inviting people to book a design visit.",
+  "why": "Carousels let you tell a fuller story in a single post, and people who swipe spend longer with your content. They are well suited to useful, save-worthy posts that keep working after the day they are published.",
+  "tips": [
+   "Make the first slide clear and intriguing enough to swipe.",
+   "Keep one idea per slide, with large readable text.",
+   "End with a slide that tells people what to do next."
+  ]
+ },
+ "Chatbot": {
+  "explain": [
+   "A chatbot is a program that replies to messages automatically, on a website, in a messaging app or on social media. Older chatbots follow fixed scripts and buttons, offering set choices such as 'Opening hours' or 'Track my order'. They are predictable but can only handle what they were built for.",
+   "Modern chatbots often use AI language models, so they can understand questions written in everyday language and reply in full sentences. These are more flexible but need clear information and limits to keep answers accurate. Many businesses combine both approaches, using buttons for common tasks and AI for open questions."
+  ],
+  "example": "An online tea shop adds a chatbot to its Facebook page. Buttons cover order tracking and delivery times. When someone types 'Which tea is good before bed?', the AI part suggests caffeine-free blends from the shop's own product list and links to them.",
+  "why": "A chatbot can answer routine questions any time of day, which reduces repetitive messages and stops simple enquiries going unanswered. It works best when customers can easily reach a person for anything the bot cannot handle.",
+  "tips": [
+   "List your most common customer questions before building anything.",
+   "Make it obvious how to reach a human.",
+   "Review conversations regularly and update answers that miss the mark."
+  ]
+ },
+ "Click-through rate": {
+  "explain": [
+   "Click-through rate, or CTR, is the share of people who clicked a link after seeing it. It is usually worked out by dividing clicks by impressions and showing the result as a percentage. You will see it in ad platforms, email reports and Google Search Console for your website.",
+   "What counts as a click and an impression varies between platforms, and email tools often report clicks against emails delivered or opened. A good CTR depends heavily on the channel, the industry and where the link appears, so comparing your own results over time is more useful than chasing general benchmarks."
+  ],
+  "example": "A furniture restorer runs two search ads. One headline says 'Furniture Restoration Services' and the other says 'Bring Your Grandmother's Chair Back to Life'. The second gets a noticeably higher click-through rate, so the restorer uses that warmer style in future ads and on the website.",
+  "why": "CTR shows whether your headline, image or subject line is persuading people to find out more. A low CTR suggests the message is not connecting, while a high CTR with few enquiries suggests the problem lies on the page people land on.",
+  "tips": [
+   "Compare CTR between versions of the same ad or email, not across channels.",
+   "Make sure the page people land on matches what the link promised.",
+   "Look at enquiries and sales alongside CTR before judging success."
+  ]
+ },
+ "CMS": {
+  "explain": [
+   "A CMS, or content management system, is software that lets you create and edit a website without writing code. You log in, change text, add photos, publish blog posts and update prices through an editor that looks a bit like a word processor. WordPress, Squarespace, Wix, Webflow and Shopify all include content management.",
+   "Some systems are hosted for you and handle updates and security, while others, such as self-hosted WordPress, give more freedom but need regular maintenance. The right choice depends on how often you update the site, what features you need and who will look after it."
+  ],
+  "example": "A dance school's timetable changes every term. With its old site, each change meant emailing a developer and waiting. After moving to a CMS, the office manager updates the timetable and adds new class photos in a few minutes, and the changes go live straight away.",
+  "why": "A website that is hard to update quickly goes out of date, and outdated hours or prices cost you trust. A CMS puts everyday changes in your hands and reduces how often you need to pay someone for small edits.",
+  "tips": [
+   "Choose a system your team will find easy to use.",
+   "Make sure you have your own admin login, not just your developer's.",
+   "Keep plugins and software updated if your CMS needs it."
+  ]
+ },
+ "Content calendar": {
+  "explain": [
+   "A content calendar is a schedule that shows what you plan to post, where and when. It might be a spreadsheet, a shared document or a planning tool, listing each post's date, platform, topic, caption, image or video and status, such as drafted, approved or scheduled.",
+   "It helps you plan around things that matter to your business, such as seasons, launches, events and holidays, instead of deciding what to post each morning. Most calendars cover a month at a time, with room to add timely posts when something unexpected happens. Scheduling tools can then publish the posts automatically."
+  ],
+  "example": "A florist plans its calendar in early January. Valentine's Day posts start two weeks ahead, Mother's Day pre-orders appear in plenty of time, and quieter weeks are filled with care tips and behind-the-scenes clips. The owner approves the whole month in one sitting and stops worrying about daily posts.",
+  "why": "Posting regularly is hard when you are busy running a business. A calendar turns social media from a daily scramble into a planned task, keeps your messages balanced and makes sure important dates are not missed.",
+  "tips": [
+   "Mark key dates for your business first, then fill the gaps.",
+   "Plan a month ahead but leave space for timely posts.",
+   "Note which posts did well so you can plan more like them."
+  ]
+ },
+ "Content pillar": {
+  "explain": [
+   "A content pillar is one of a small number of recurring themes that a business posts about. Most businesses settle on three to five. For a restaurant, pillars might be dishes, the people in the kitchen, local suppliers and events. For an accountant, they might be tax tips, deadlines, client questions and team news.",
+   "Pillars give your social media a clear shape. When planning posts, you rotate between them so your feed is varied but still clearly about your business. Each pillar should connect to something your customers care about and something you want to be known for."
+  ],
+  "example": "A bicycle shop chooses four pillars: repair tips, new arrivals, local rides and customer bikes. Each week it posts at least one from each. Followers start to expect the Friday ride suggestion, and the repair tips regularly get saved and shared in local cycling groups.",
+  "why": "Without pillars, it is easy to post only promotions or to run out of ideas. Pillars make planning quicker, help people understand what you offer and build a recognisable presence over time.",
+  "tips": [
+   "Base each pillar on questions customers already ask you.",
+   "Keep to three to five pillars so planning stays simple.",
+   "Review which pillars get the best response every few months."
+  ]
+ },
+ "Conversion": {
+  "explain": [
+   "A conversion happens when someone does what you hoped they would do. On a website, that might be submitting an enquiry form, calling from a mobile, booking an appointment, signing up for a newsletter or buying a product. You decide what counts as a conversion for your business.",
+   "Conversion rate is the share of visitors or clicks that lead to a conversion. Analytics and ad platforms can track conversions if they are set up to do so, though phone calls and in-person visits are harder to measure. Privacy settings and cookie choices also mean tracking is rarely complete."
+  ],
+  "example": "A physiotherapist decides that a booked first appointment is the main conversion. After setting up tracking, they see that visitors from a local search convert far more often than visitors from social media. They spend more effort on their Google Business Profile and local pages as a result.",
+  "why": "Conversions connect your marketing to actual results. Knowing which pages, ads and channels lead to enquiries helps you spend time and money on what works, rather than on what simply brings visitors.",
+  "tips": [
+   "Write down the two or three actions that matter most to your business.",
+   "Set up conversion tracking before spending money on ads.",
+   "Ask new customers how they found you to fill gaps in tracking."
+  ]
+ },
+ "Cookie": {
+  "explain": [
+   "A cookie is a small text file that a website stores in your browser to remember information. Some cookies are essential, such as those that keep items in a shopping basket or keep you logged in. Others remember preferences, measure visits or track people across sites for advertising.",
+   "Cookies set by your own site are called first-party cookies, and those set by other services, such as ad networks, are third-party cookies. In the UK, the EU and some other places, websites must ask permission before using cookies that are not strictly necessary. Rules differ by country, and browsers handle cookies in different ways."
+  ],
+  "example": "A gift shop's website uses cookies to remember baskets and to measure visits with an analytics tool. A cookie banner explains this and lets visitors accept or reject analytics cookies. The shop finds its visitor numbers look lower than before, because some people now say no.",
+  "why": "Cookies affect how your website works, what you can measure and what you must tell visitors. Getting consent right helps you respect customers' privacy and follow the rules where you operate, and understanding cookies explains gaps in your analytics.",
+  "tips": [
+   "Find out which cookies your website and its plugins actually set.",
+   "Use a consent banner that makes rejecting as easy as accepting.",
+   "Check local rules or take advice if you are unsure what applies."
+  ]
+ },
+ "Core Web Vitals": {
+  "explain": [
+   "Core Web Vitals are a set of measurements Google uses to judge how a web page feels to real visitors. Largest Contentful Paint measures how quickly the main content appears. Interaction to Next Paint measures how quickly the page responds when someone taps or clicks. Cumulative Layout Shift measures whether things jump around while the page loads.",
+   "Google collects much of this data from real Chrome users and shows it in tools such as PageSpeed Insights and Search Console. The measurements are one of many signals that can affect search ranking, though helpful content still matters more. Google has changed the metrics before and may do so again."
+  ],
+  "example": "A holiday cottage website has huge photos that load slowly on phones, and the booking button jumps down as images appear. After compressing the images and reserving space for them, the page loads faster and the button stays put, so visitors stop tapping the wrong thing.",
+  "why": "Slow or jumpy pages frustrate visitors, and many leave before the page finishes loading. Good Core Web Vitals usually mean a smoother experience, more enquiries and one less reason for search engines to favour a competitor.",
+  "tips": [
+   "Test your key pages in PageSpeed Insights on mobile.",
+   "Compress and resize images before uploading them.",
+   "Limit heavy plugins, pop-ups and third-party scripts."
+  ]
+ },
+ "CRM": {
+  "explain": [
+   "CRM stands for customer relationship management. A CRM is software that keeps track of your contacts, leads and customers in one place, along with your conversations, notes, quotes, tasks and follow-ups. Popular examples include HubSpot, Pipedrive and Zoho, and many booking or accounting tools include simple CRM features.",
+   "A CRM shows where each potential customer is in your sales process, such as new enquiry, quote sent or won. It can remind you to follow up and connect with email, forms and other tools through automations, so details are captured without copying them by hand."
+  ],
+  "example": "A wedding photographer used to track enquiries across emails, texts and notebooks, and sometimes forgot to follow up. Now every website enquiry goes straight into a CRM. The photographer sees which couples have received a brochure, which have booked a call and who needs a gentle reminder this week.",
+  "why": "Leads that are not followed up are lost. A CRM keeps your customer information organised, makes it easier for more than one person to help and shows where enquiries come from and which turn into paying work.",
+  "tips": [
+   "Start simple, with just a few stages that match how you actually sell.",
+   "Connect your website form so new enquiries arrive automatically.",
+   "Store only the personal information you genuinely need."
+  ]
+ },
+ "CTA button": {
+  "explain": [
+   "A CTA button is a button that carries a call to action, such as 'Get a quote', 'Book now' or 'Shop the range'. It is usually the most visible interactive element on a page, styled in a colour that stands out from the rest of the design.",
+   "Good CTA buttons are easy to spot, large enough to tap on a phone and labelled with words that say exactly what will happen. Many pages place the main button near the top and repeat it further down, so it is always close at hand. Secondary actions are usually shown less prominently, for example as plain links."
+  ],
+  "example": "A tutoring service has a small grey 'Submit' button at the bottom of a long page. They replace it with a bright, full-width button reading 'Book a free first lesson', place one near the top and another after the parent reviews. Parents on phones no longer have to hunt for it.",
+  "why": "Your CTA button is where interest turns into action. If it is hard to find, vague or too small to tap, people hesitate or leave, even when they wanted to get in touch.",
+  "tips": [
+   "Use specific labels instead of words like 'Submit' or 'Click here'.",
+   "Make buttons big enough to tap easily with a thumb.",
+   "Use one consistent colour for main buttons across your site."
+  ]
+ },
+ "Deliverability": {
+  "explain": [
+   "Deliverability is how reliably your emails reach the inbox rather than the spam folder or being blocked altogether. It is different from simply being delivered: an email can be accepted by the receiving server and still land in spam, where it is unlikely to be read.",
+   "Many things affect deliverability, including your domain's security records, how you collected your contacts, how often people open or mark your emails as spam, bounce rates and the content of your messages. Gmail, Outlook and other providers use their own filters and do not publish exactly how they decide."
+  ],
+  "example": "An estate agent notices that clients are not seeing property alerts. Investigation shows the domain had no proper authentication and the list included many old addresses. After the email records are fixed and the list is cleaned, clients start finding the alerts in their inboxes again.",
+  "why": "If your invoices, quotes, booking confirmations or newsletters end up in spam, customers miss them and may think you never replied. Good deliverability protects both your marketing and your everyday business emails.",
+  "tips": [
+   "Set up SPF, DKIM and DMARC for your domain.",
+   "Only email people who have agreed to hear from you.",
+   "Make unsubscribing easy, so people do not mark you as spam instead."
+  ]
+ },
+ "DKIM": {
+  "explain": [
+   "DKIM stands for DomainKeys Identified Mail. It is an email security method that adds a hidden digital signature to each message you send. The receiving server checks that signature against a public key published in your domain's DNS records, confirming the email really came from your domain and was not altered on the way.",
+   "Your email provider, such as Google Workspace or Microsoft 365, creates the signing keys, and you or your web person add the matching record to your DNS. Each service that sends email for your domain, like a newsletter platform, may need its own DKIM setup."
+  ],
+  "example": "A law firm's emails occasionally land in clients' spam folders. Checking the setup reveals that DKIM was never switched on in Google Workspace. Once the record is added and signing is enabled, emails pass the check and reach inboxes more reliably.",
+  "why": "Email providers increasingly expect DKIM, and Google and Yahoo require authentication for businesses sending large volumes. It helps your messages reach inboxes and makes it harder for scammers to send convincing fake emails in your name.",
+  "tips": [
+   "Enable DKIM in every service that sends email from your domain.",
+   "Use a free online checker to confirm your DKIM record works.",
+   "Keep a note of where your DNS records are managed."
+  ]
+ },
+ "DMARC": {
+  "explain": [
+   "DMARC stands for Domain-based Message Authentication, Reporting and Conformance. It is a record in your domain's DNS that tells receiving email servers what to do with messages that claim to be from you but fail SPF or DKIM checks. The options are to do nothing, send them to spam or reject them.",
+   "DMARC can also send you reports showing which services are sending email using your domain. Most businesses start with a monitoring-only setting, check the reports to make sure their genuine emails pass, then move gradually to stricter settings. Google and Yahoo now require DMARC for bulk senders."
+  ],
+  "example": "A small online retailer discovers that scammers have sent fake 'order problem' emails using its domain. After setting up SPF and DKIM properly, it adds a DMARC record. Once reports confirm its own emails pass, it changes the policy so fake messages are rejected.",
+  "why": "DMARC protects your customers from emails pretending to be you and protects your reputation. It also helps your genuine emails reach inboxes, because providers trust domains that are properly authenticated.",
+  "tips": [
+   "Set up SPF and DKIM before adding DMARC.",
+   "Start with a monitoring policy and read the reports.",
+   "Move to stricter settings slowly to avoid blocking your own emails."
+  ]
+ },
+ "DNS": {
+  "explain": [
+   "DNS stands for the Domain Name System. It works like the internet's address book, translating your domain name into the technical addresses computers use. When someone types your web address or sends you an email, DNS tells their device where to find your website and which servers receive your mail.",
+   "DNS settings are made up of records. A and CNAME records point to your website, MX records direct your email, and TXT records hold things like SPF, DKIM and DMARC. They are managed wherever your domain's DNS is hosted, which may be your registrar or another service. Changes can take minutes or up to a day or two to spread."
+  ],
+  "example": "A café moves to a new website platform. The new site is ready, but visitors still see the old one. Updating the DNS records at the domain registrar points the address to the new platform, while leaving the MX records alone keeps email working throughout the switch.",
+  "why": "DNS controls whether customers can reach your website and whether you receive email. A single wrong change can take both offline, so it is worth knowing where your DNS lives and who can edit it.",
+  "tips": [
+   "Write down where your domain and DNS are managed and who has access.",
+   "Take a screenshot of your DNS records before changing anything.",
+   "Leave MX records untouched unless you are changing email provider."
+  ]
+ },
+ "Domain name": {
+  "explain": [
+   "A domain name is your web address, such as yourbusiness.com or yourbusiness.co.uk. It is what people type to find your website, and it can also be used for professional email addresses, like hello@yourbusiness.com. You rent a domain from a registrar, usually by the year, and renew it to keep it.",
+   "Good domains are short, easy to spell and easy to say aloud. Country endings such as .co.uk can signal a local business, while .com is widely recognised. The domain should be registered in your own name or your company's name, with login details you control, even if someone else builds your website."
+  ],
+  "example": "A gardener's website was set up by a friend, who registered the domain in their own account. When the friend moved abroad and the renewal lapsed, the site and email stopped working. The gardener now holds the domain directly, with auto-renew on and a reminder in the calendar.",
+  "why": "Your domain is the foundation of your website and email. Owning and controlling it protects your business from losing its online address and lets you change web designers or hosts without starting again.",
+  "tips": [
+   "Register the domain in your own business's name and account.",
+   "Turn on auto-renew and keep your payment details current.",
+   "Consider registering common misspellings or other endings if affordable."
+  ]
+ },
+ "Double opt-in": {
+  "explain": [
+   "Double opt-in is a way of confirming new email subscribers. After someone enters their address on your sign-up form, they receive an email asking them to click a link to confirm. They are only added to your list once they click. Single opt-in, by contrast, adds people as soon as they submit the form.",
+   "Double opt-in proves the address is real and that its owner wants your emails. It filters out typos, fake addresses and people signed up by someone else. Some subscribers never click the confirmation, so lists grow a little more slowly. In some countries it is widely expected as good practice, and most email platforms offer it as a setting."
+  ],
+  "example": "A cookery school's sign-up form attracts lots of mistyped and fake addresses, and bounce rates creep up. After switching on double opt-in, every new subscriber confirms by email first. The list grows more slowly, but more people open the newsletters and bounces almost disappear.",
+  "why": "A smaller list of people who truly want your emails is worth more than a large list of uncertain addresses. Double opt-in protects your sender reputation and gives you a clear record that each subscriber agreed.",
+  "tips": [
+   "Make the confirmation email short, friendly and clearly branded.",
+   "Tell people on the form to check their inbox for a confirmation.",
+   "Send a welcome email straight after confirmation."
+  ]
+ },
+ "Engagement rate": {
+  "explain": [
+   "Engagement rate shows how many people interacted with your content compared with how many saw it or follow you. Interactions usually include likes, comments, shares and saves, and sometimes clicks or profile visits. It is normally shown as a percentage.",
+   "There is no single formula. Some tools divide engagements by reach, others by impressions and others by follower count, so the same post can show different rates in different places. Platforms also weigh interactions differently, and a thoughtful comment or a share often signals more interest than a quick like."
+  ],
+  "example": "A climbing gym compares two kinds of post. Polished photos get plenty of likes, but short clips of members cheering each other on get more comments and shares compared with the people who saw them. The gym starts filming more of those moments.",
+  "why": "Engagement rate helps you see which posts genuinely interest people, not just which reached the most. Posts that get people talking or sharing often lead to more visibility and, over time, more trust and enquiries. Treat it as a guide to interest rather than a measure of sales.",
+  "tips": [
+   "Use the same formula every time so comparisons are fair.",
+   "Pay more attention to comments, shares and saves than likes alone.",
+   "Reply to comments promptly to keep conversations going."
+  ]
+ },
+ "Evergreen content": {
+  "explain": [
+   "Evergreen content is material that stays useful for a long time, rather than being tied to a particular date, trend or event. Examples include how-to guides, answers to common questions, explanations of your services, checklists and buying advice. Like an evergreen tree, it stays fresh across seasons.",
+   "Evergreen content still needs occasional checking, because prices, rules and products change. It sits alongside timely content, such as news, offers and seasonal posts, which is valuable for a short period. A good content plan usually includes both, with evergreen pieces forming a lasting library."
+  ],
+  "example": "A boiler engineer writes a clear article explaining what to check before calling someone out when the heating stops. Years later it still brings visitors from search every winter, and the engineer only updates it when guidance or the services offered change.",
+  "why": "Evergreen pages keep attracting visitors and answering customer questions long after you write them, which makes them good value for a small business. They can also be shared again on social media and in newsletters.",
+  "tips": [
+   "Base evergreen topics on questions customers ask again and again.",
+   "Add a reminder to review each piece at least once a year.",
+   "Link evergreen articles from related service pages on your site."
+  ]
+ },
+ "Favicon": {
+  "explain": [
+   "A favicon is the small icon that represents a website in browser tabs, bookmarks, history and on phone home screens when someone saves your site. Google also shows favicons next to many search results. It is usually a simplified version of your logo, such as a symbol or a single letter.",
+   "Because it appears tiny, a detailed logo rarely works as a favicon. Websites typically provide it in several sizes and formats so it looks sharp on different devices. Most website builders have a simple setting for uploading one, while custom sites add it in the page code."
+  ],
+  "example": "A bookshop's website shows the default blank icon in browser tabs. Its full logo, a detailed illustration of a shop front, turns into a blur when shrunk. A designer creates a simple open-book symbol in the shop's colours, which stays clear even at the smallest size.",
+  "why": "A favicon is a small detail that makes your site look finished and trustworthy. It helps people find your tab among many and makes your business easier to recognise in search results and bookmarks.",
+  "tips": [
+   "Use a simple shape or letter rather than your full logo.",
+   "Check how it looks on both light and dark backgrounds.",
+   "Upload a high-resolution square version so it stays sharp."
+  ]
+ },
+ "Generative AI": {
+  "explain": [
+   "Generative AI is artificial intelligence that creates new content, such as text, images, audio or video, from instructions written in everyday language. Tools like ChatGPT, Claude and Gemini produce text, while others generate pictures, voiceovers or video clips. The instructions you give are often called prompts.",
+   "These tools learn patterns from large amounts of existing material and use them to produce something new. Results can be impressive but are not always accurate. Images may contain odd details, text may include errors and rules on copyright and ownership are still developing and differ between countries."
+  ],
+  "example": "A candle maker uses generative AI to try twenty background ideas for a product photo in an afternoon. The best three are refined, checked for strange details such as melted-looking labels and paired with real photos of the candles before being posted.",
+  "why": "Generative AI can help a small business produce drafts, images and ideas faster and more affordably. It works best as a starting point that a person checks, edits and brings into line with the brand, rather than as a finished product.",
+  "tips": [
+   "Always check AI output for errors before using it publicly.",
+   "Avoid generating images that could be mistaken for real customers or results.",
+   "Read each tool's terms on commercial use and data privacy."
+  ]
+ },
+ "Google Business Profile": {
+  "explain": [
+   "Google Business Profile is a free listing that shows your business on Google Search and Google Maps. It can display your address or service area, opening hours, phone number, website, photos, services, products and customer reviews. It was previously called Google My Business.",
+   "You claim and verify your profile through Google, which may ask for a video, a postcard, a phone call or another method, depending on your business. Once verified, you can update details, reply to reviews, answer questions and publish posts. Anyone can suggest edits, so it is worth checking your profile regularly."
+  ],
+  "example": "A newly opened bakery finds that Google shows the previous tenant's details. After claiming the profile, the owner updates the name, hours and phone number, uploads photos of the counter and replies to early reviews. Locals searching 'bakery near me' now find accurate information.",
+  "why": "For local businesses, the profile is often the first thing customers see, before they ever visit your website. Accurate, complete information and active review replies help people choose you and arrive at the right place at the right time.",
+  "tips": [
+   "Fill in every relevant field, including services and categories.",
+   "Update hours promptly for holidays and closures.",
+   "Add new photos regularly and reply to every review."
+  ]
+ },
+ "Hallucination": {
+  "explain": [
+   "A hallucination is when an AI model states something false as if it were true. It might invent a fact, a quotation, a statistic, a source or a policy, and present it with complete confidence. The term is borrowed loosely from psychology, but here it simply means confident mistakes.",
+   "Hallucinations happen because language models generate likely-sounding text rather than looking up verified facts. Giving the model your own accurate information, limiting what it may answer and asking it to say when it does not know all reduce the risk. No current method removes it entirely, so important answers still need checking."
+  ],
+  "example": "A gym's AI assistant is asked whether there is a student discount. The gym has none, but an early version of the assistant replies with a confident percentage. After the gym adds clear pricing information and an instruction to say 'I'm not sure' when unsure, the problem stops.",
+  "why": "If an AI tool gives customers wrong prices, policies or advice in your name, it can cause complaints, refunds or worse. Understanding hallucinations helps you set up AI tools with the right safeguards and checks.",
+  "tips": [
+   "Give AI tools accurate, up-to-date information about your business.",
+   "Tell assistants to admit uncertainty and hand over to a person.",
+   "Check any facts, figures or quotes before publishing AI-written content."
+  ]
+ },
+ "Hashtag": {
+  "explain": [
+   "A hashtag is a word or phrase that starts with the # symbol, such as #bristolcoffee or #weddingflowers. On social media it groups posts on the same topic, so people can search for or follow it. Hashtags are written without spaces, and capitalising each word can make them easier to read, for example #BristolCoffee.",
+   "How much hashtags help depends on the platform and changes over time. Some platforms now rely more on keywords in captions and on what the content shows. Platforms also set their own limits on how many hashtags a post can carry, and these limits change. Using a few relevant hashtags generally works better than many unrelated ones."
+  ],
+  "example": "A Cornish surf school adds two location hashtags and one about beginner lessons to its posts. Visitors planning holidays who search those tags start finding the school's videos. Generic tags like #fun had brought likes from overseas accounts but no bookings.",
+  "why": "Relevant hashtags can help the right people, such as locals or those interested in your niche, find your posts. They also let you join conversations around local events and causes without paying for ads.",
+  "tips": [
+   "Use a few specific, relevant hashtags rather than many popular ones.",
+   "Include location hashtags if you serve a local area.",
+   "Capitalise each word in multi-word hashtags for readability."
+  ]
+ },
+ "Hook": {
+  "explain": [
+   "A hook is the opening of a video or post, designed to make people stop scrolling and keep watching or reading. In short videos it is usually the first second or two. It can be a question, a bold statement, a surprising image, a quick result or a line that names a problem the viewer has.",
+   "Hooks matter because people decide very quickly whether to keep watching, and platforms often show content to more people when viewers stay. A good hook makes a promise that the rest of the video keeps. A misleading hook may get views but tends to leave viewers disappointed."
+  ],
+  "example": "A carpet cleaner's videos used to start with a logo and 'Hi, welcome to our channel'. Now each one opens on the dirtiest patch of carpet with the words 'Can this stain really come out?' Viewers stay to find out, and the before-and-after reveal does the rest.",
+  "why": "Without a strong hook, even useful videos go unseen because people scroll past before the good part. Better hooks help your content reach more of the right people without spending more on production.",
+  "tips": [
+   "Start with the most interesting moment, not your logo.",
+   "Use on-screen text in the first frame, as many watch without sound.",
+   "Make sure the video delivers what the hook promises."
+  ]
+ },
+ "Hosting": {
+  "explain": [
+   "Hosting is the service that stores your website's files and makes them available online, around the clock. When someone visits your site, their browser fetches the pages from the hosting company's servers. Hosting is separate from your domain name, although some companies sell both.",
+   "There are several kinds. Website builders like Squarespace and Wix include hosting in their plans. Shared hosting places many sites on one server and is usually the simplest option for self-managed sites. Managed and cloud hosting offer more speed, support and control. Good hosting includes security, backups and an SSL certificate for the padlock in the address bar."
+  ],
+  "example": "A guest house's website slows to a crawl every time a travel blog mentions it, and once it goes offline for a day. Moving to better hosting with daily backups and faster servers means pages load quickly, even when many people visit at once.",
+  "why": "Your hosting affects how fast your site loads, how often it goes down and how safe it is. A slow or unreliable site costs enquiries, so it is worth knowing who hosts your website and what is included.",
+  "tips": [
+   "Make sure the hosting account is in your name or you have full access.",
+   "Check that regular backups are included and that you can restore them.",
+   "Confirm your site uses HTTPS with a valid security certificate."
+  ]
+ },
+ "Human in the loop": {
+  "explain": [
+   "Human in the loop describes a setup where a person reviews, corrects or approves AI output before it is used. Instead of letting an AI tool act entirely on its own, the process includes checkpoints where someone looks at drafts, decisions or messages and says yes, no or edits them.",
+   "The amount of human involvement can vary. A person might check every customer email, or only those the AI is unsure about, or review a sample each week. The right level depends on the risk: the more harm a mistake could cause, the more closely a person should be involved."
+  ],
+  "example": "A recruitment agency uses AI to draft replies to candidates and summarise CVs. A consultant reads each reply before it is sent and checks the summaries against the original CVs. The AI saves time, while a person remains responsible for what candidates receive.",
+  "why": "AI tools can make mistakes or miss context that a person would catch. Keeping a human in the loop lets a small business enjoy the speed of AI while protecting customer relationships, accuracy and its reputation.",
+  "tips": [
+   "Decide which outputs must always be checked before going out.",
+   "Make approving or editing AI drafts quick and easy for your team.",
+   "Keep a simple record of corrections to improve the setup over time."
+  ]
+ },
+ "Impressions": {
+  "explain": [
+   "An impression is counted each time your post, ad or video appears on someone's screen. If one person scrolls past the same post three times, that can count as three impressions. This is why impressions are usually higher than reach, which counts each person only once.",
+   "An impression does not mean someone read, watched or even noticed your content. It only means it was displayed. Each platform has its own rules for what counts, such as how much of a post must be visible, so the numbers are not directly comparable between Instagram, TikTok, Facebook and YouTube."
+  ],
+  "example": "A bakery posts a photo of its new sourdough on Instagram. The insights show far more impressions than accounts reached. That tells the owner that some followers saw the post more than once, perhaps in their feed and again on the bakery's profile.",
+  "why": "Impressions give you a rough sense of how visible you are. Watching them over several weeks helps you spot which posting times and formats keep you in front of people. On their own they say little about sales, so read them alongside saves, shares, clicks and enquiries.",
+  "tips": [
+   "Compare impressions with reach to see how often the same people are seeing you.",
+   "Track trends over several weeks rather than reacting to a single post.",
+   "Pair impressions with an action, such as link clicks or messages, before judging a post."
+  ]
+ },
+ "Integration": {
+  "explain": [
+   "An integration links two pieces of software so information moves between them without you copying it by hand. For example, your booking system might pass new appointments to your calendar, or your online shop might send new customers to your email list.",
+   "Some integrations are built in, and you simply switch them on in an app's settings. Others are made with a separate automation tool or a small amount of custom code. Most work by connecting accounts and giving each app permission to read or change certain data, so it is worth knowing exactly what each connection can see."
+  ],
+  "example": "A dog groomer takes bookings through an online form. An integration adds each booking to the shared calendar, sends the customer a confirmation email and adds a row to a spreadsheet of clients. Nobody has to retype the details, and all three places always match.",
+  "why": "Copying information between apps takes time and invites mistakes, such as a wrong phone number or a missed booking. Good integrations save small amounts of time every day and keep your records consistent. They also make it easier to grow without piling on admin.",
+  "tips": [
+   "Check whether the apps you already use have built-in integrations before adding new tools.",
+   "Give each connection only the access it needs, and remove ones you no longer use.",
+   "Test a new integration with a few real examples and check the results by hand at first."
+  ]
+ },
+ "IVR": {
+  "explain": [
+   "IVR stands for interactive voice response. It is the automated phone menu that says things like press 1 for opening hours or press 2 to book. Callers choose by pressing keys on their phone or, on newer systems, by saying a word or short phrase.",
+   "A traditional IVR follows a fixed tree of options, so it can only handle what it was set up for. An AI receptionist can feel more like a conversation, understanding questions in the caller's own words. Many businesses use a mix: a short menu first, then a person or an AI agent for anything more complex."
+  ],
+  "example": "A dental practice gets many calls asking about opening times and parking. A short IVR menu offers that information straight away, and a separate option puts callers through to reception for bookings or urgent problems. Staff spend less time repeating the same answers.",
+  "why": "A clear phone menu can send calls to the right place and answer simple questions out of hours. A long or confusing one frustrates callers and can lose you customers. The aim is always to help people reach what they need quickly.",
+  "tips": [
+   "Keep the menu short, with the most common reasons for calling first.",
+   "Always give callers a clear way to reach a person or leave a message.",
+   "Ring your own number regularly to check the menu still matches your hours and services."
+  ]
+ },
+ "Keyword": {
+  "explain": [
+   "A keyword is the word or phrase someone types, or says, into a search engine. It might be a single word like florist, but more often it is a phrase such as wedding florist near me or how to keep cut flowers fresh. Longer, more specific phrases are often called long-tail keywords.",
+   "Search engines no longer match pages word for word. They try to understand the meaning behind a search, so a page about emergency plumbing can appear for a search about a burst pipe. Keywords are still useful, though, because they show you the language your customers actually use."
+  ],
+  "example": "A bike repair shop notices that customers ask about puncture repair rather than tube replacement. The owner changes the service page heading to use the customer's wording and writes a short guide on fixing a puncture at home. The page now speaks the way people search.",
+  "why": "If your website uses different words from your customers, they may not find you, or they may not realise you offer what they need. Understanding keywords helps you write pages and posts that answer real questions in plain language.",
+  "tips": [
+   "Write down the exact questions customers ask you by phone and email, as these often make good keywords.",
+   "Use the main phrase naturally in the page title and heading, never stuffed in over and over.",
+   "Focus each page on one main topic rather than trying to cover every keyword at once."
+  ]
+ },
+ "Knowledge base": {
+  "explain": [
+   "A knowledge base is the set of information an AI assistant is given to draw on when it answers. It might include your services, prices, opening hours, policies, frequently asked questions and directions. The assistant uses this material instead of guessing or relying only on general knowledge.",
+   "The quality of the answers depends heavily on the quality of the knowledge base. Out-of-date prices or vague policies lead to wrong or unhelpful replies. A good knowledge base is accurate, clearly written and kept current. It also says what the assistant should not discuss and when it should hand over to a person."
+  ],
+  "example": "A hair salon adds its price list, cancellation policy, stylist specialities and parking information to its assistant's knowledge base. When someone asks on the website whether they can bring a child to a colour appointment, the assistant answers from the salon's own policy rather than inventing one.",
+  "why": "Your assistant speaks for your business, so what it says needs to be correct. A well-kept knowledge base keeps answers consistent and reduces the chance of mistakes that cost you trust. It also gives you one place to update when things change.",
+  "tips": [
+   "Write entries in plain language, as if explaining things to a new member of staff.",
+   "Review prices, hours and policies in the knowledge base whenever they change.",
+   "Include clear instructions for when the assistant should pass a question to a person."
+  ]
+ },
+ "Landing page": {
+  "explain": [
+   "A landing page is a web page designed around a single goal, such as booking a consultation, claiming an offer or signing up for a newsletter. It usually has one clear message, one main button and very few distractions, such as menus or links leading elsewhere.",
+   "Landing pages are often where an ad, email or social post sends people. Because the visitor arrives with a specific interest, the page should match what the ad promised and make the next step obvious. Sending ad traffic to a general home page can leave people unsure where to go."
+  ],
+  "example": "A personal trainer runs an ad offering a free first session. Instead of linking to the home page, the ad leads to a page that repeats the offer, explains what happens in the session, shows a few genuine client reviews and has a short form to book.",
+  "why": "A focused landing page helps the people you have paid to reach take the action you want. It also makes results easier to measure, because you can see how many visitors to that page went on to book or enquire.",
+  "tips": [
+   "Make the headline match the wording of the ad or email that links to it.",
+   "Keep forms short, asking only for the details you genuinely need.",
+   "Check the page on a phone, as many visitors will arrive that way."
+  ]
+ },
+ "Large language model": {
+  "explain": [
+   "A large language model, often shortened to LLM, is a type of AI trained on very large amounts of text. From that training it learns patterns in language, which lets it answer questions, summarise documents, draft emails and hold a written conversation.",
+   "An LLM works by predicting likely words based on patterns, which means it can sound confident while being wrong. This is sometimes called a hallucination. For business use, LLMs work best when they are given your own reliable information and clear instructions, and when a person checks anything important."
+  ],
+  "example": "A small accountancy firm uses an LLM-based tool to draft replies to routine client emails about document deadlines. A member of staff reads each draft, corrects anything specific to the client and then sends it. The tool saves typing but does not make decisions.",
+  "why": "LLMs power many of the AI assistants, chatbots and writing tools now available to small businesses. Knowing their strengths and limits helps you use them for the right jobs and avoid relying on them where accuracy really matters.",
+  "tips": [
+   "Give the model your own facts rather than expecting it to know your business.",
+   "Check names, figures, dates and policies before anything goes to a customer.",
+   "Avoid pasting sensitive personal or financial information into a tool unless you know how the data is handled."
+  ]
+ },
+ "Lead": {
+  "explain": [
+   "A lead is someone who might become a customer and has shown some interest. That could mean calling to ask about prices, filling in a contact form, messaging you on social media or downloading a guide from your website. They have not bought yet, but they have raised their hand.",
+   "Not all leads are equally ready. Some want to book today, while others are only comparing options. Many businesses sort leads by how likely they are to buy and how soon, then follow up accordingly. Keeping a simple record of each lead, where they came from and what they asked helps make sure nobody is forgotten."
+  ],
+  "example": "A kitchen fitter receives enquiries by phone, email and a website form. Each new enquiry is added automatically to one list with the date, source and type of project. Every Monday the owner checks the list and follows up anyone who has not had a reply.",
+  "why": "Leads often arrive when you are busy, and slow or forgotten replies can send people to someone else. A clear process for capturing and following up leads helps you turn more of the interest you already have into paying work.",
+  "tips": [
+   "Collect all enquiries in one place, whichever channel they arrive through.",
+   "Reply as quickly as you reasonably can, even if only to say when you will be in touch.",
+   "Note where each lead came from so you can see which marketing is working."
+  ]
+ },
+ "Lead magnet": {
+  "explain": [
+   "A lead magnet is something useful you offer for free in return for a person's email address. Common examples include a checklist, a short guide, a discount code, a template or a mini email course. The aim is to start a relationship with people who are interested but not yet ready to buy.",
+   "A good lead magnet is specific, quick to use and closely linked to what you sell. It should solve one small problem well. When someone signs up, be clear that they are joining your email list, and follow the consent rules that apply where you and your subscribers are based."
+  ],
+  "example": "A garden centre offers a one-page seasonal planting checklist to anyone who joins its newsletter. The people who download it are already interested in gardening, so later emails about seasonal plants and workshops are relevant to them.",
+  "why": "Most website visitors leave without buying or getting in touch. A lead magnet gives them a reason to stay connected, so you can keep in touch with helpful emails. Over time this builds a list of people who know and trust your business.",
+  "tips": [
+   "Choose a topic your customers ask about often.",
+   "Keep it short and practical, something people can use the same day.",
+   "Say clearly on the sign-up form what people will receive and how often you will email."
+  ]
+ },
+ "Local SEO": {
+  "explain": [
+   "Local SEO means improving how your business appears when people nearby search for what you offer. It covers results on Google Maps, the local listings that appear near the top of search results, and searches that include a place name or phrases like near me.",
+   "The main ingredients are a complete and accurate Google Business Profile, consistent business details across other listings, genuine reviews, and a website that clearly says where you are and which areas you serve. Distance from the person searching also plays a large part, and that is something you cannot change."
+  ],
+  "example": "A locksmith serving several towns makes sure their Google Business Profile lists the correct service area, hours and phone number. Their website has a clear page for each area they cover, written for local customers rather than copied from page to page. They also ask happy customers for honest reviews.",
+  "why": "Many small businesses depend on customers within a short travelling distance. When someone nearby searches for a service urgently, the businesses that appear in the local results are the ones that get the call. Local SEO helps you be one of them.",
+  "tips": [
+   "Fill in every relevant section of your Google Business Profile and keep your hours up to date.",
+   "Use exactly the same business name, address and phone number everywhere you are listed.",
+   "Ask customers for reviews in a fair and consistent way, and reply to the reviews you receive."
+  ]
+ },
+ "Localisation": {
+  "explain": [
+   "Localisation goes further than translation. As well as changing the language, it adapts content so it feels natural to people in a particular place. That can mean changing date formats, currencies, units of measurement, spelling, examples, images and references that would not make sense elsewhere.",
+   "Even between countries that share a language, details differ. British and American English use different spellings and sometimes different words, and a date written as 03/04 means different things in different countries. Good localisation also considers local customs, holidays and the tone people expect from a business."
+  ],
+  "example": "A small online shop selling handmade candles starts shipping to Germany. As well as translating its product pages, it shows prices in euros, lists sizes in metric units, explains delivery and returns in a way that fits local expectations, and plans seasonal promotions around local holidays.",
+  "why": "Content that feels foreign or confusing can put customers off, even when the translation is correct. Localisation helps people trust you, understand exactly what they are buying and feel that your business is speaking to them.",
+  "tips": [
+   "Ask a native speaker from the target market to review your most important pages.",
+   "Check dates, prices, measurements and phone number formats, not just the words.",
+   "Remember that legal and delivery information may need checking locally, not only translating."
+  ]
+ },
+ "Lookalike audience": {
+  "explain": [
+   "A lookalike audience is a group of people an ad platform finds because they share traits with a group you provide, such as your customers, email subscribers or website visitors. The platform looks for patterns in that source group and then shows your ads to new people who seem similar.",
+   "Different platforms use different names for this feature, and the details vary. The result depends on the quality of your source group. A list of your best repeat customers usually gives a more useful starting point than everyone who ever clicked a link. If you upload customer details, you need the right permission to use them this way."
+  ],
+  "example": "A yoga studio uses the people who have booked a class through its website as the source group. The ad platform builds a lookalike audience from them, and the studio shows an introductory offer to similar people living within easy travelling distance.",
+  "why": "Finding new customers through ads can be costly if you target too broadly. Lookalike audiences let you reach people who are more likely to be interested, based on what you already know about your customers, without having to guess every detail yourself.",
+  "tips": [
+   "Use your most valuable customers or most engaged visitors as the source where possible.",
+   "Combine lookalikes with sensible location limits if you serve a local area.",
+   "Check privacy rules and your own privacy notice before uploading any customer list."
+  ]
+ },
+ "Meta description": {
+  "explain": [
+   "A meta description is a short summary of a web page that you write into the page's code. It does not appear on the page itself, but search engines may show it beneath the page title in their results, giving searchers a preview of what they will find.",
+   "Search engines do not always use your meta description. They sometimes pick other text from the page if they think it better matches the search. Meta descriptions are not thought to affect rankings directly, but a clear and accurate one can encourage the right people to click."
+  ],
+  "example": "A café's menu page has an automatic description that just repeats the address. The owner rewrites it to say the café serves breakfast all day, has vegan options and is a short walk from the station. That summary is far more useful to someone deciding where to eat.",
+  "why": "Your search listing is often the first thing people see of your business. A helpful description can make the difference between someone choosing your result or the next one. It also sets accurate expectations, so visitors are not disappointed when they arrive.",
+  "tips": [
+   "Write a unique description for each important page rather than reusing one everywhere.",
+   "Keep it brief enough that it is unlikely to be cut off, and put the key point first.",
+   "Describe what the page actually offers, in plain words a customer would use."
+  ]
+ },
+ "Mobile-first": {
+  "explain": [
+   "Mobile-first is an approach to designing websites where you plan the phone version first and then adapt it for tablets and computers. It forces you to decide what really matters, because a small screen only has room for the essentials.",
+   "The term is also used for how search engines look at websites. Google mainly uses the mobile version of a site when deciding how to index and rank it. So if important content or features are missing from your phone layout, that can affect how your site performs in search, not just how it looks."
+  ],
+  "example": "A plumber's old website had a wide menu and a phone number buried at the bottom of the page. The new mobile-first design puts a tap-to-call button and a short list of services at the top of the phone layout, with fuller details further down and on the desktop version.",
+  "why": "Many people find and contact local businesses from their phones, often while out and about. If your site is hard to read or use on a small screen, they may give up and try someone else. Designing for phones first makes the most common journeys quick and easy.",
+  "tips": [
+   "Test your website on your own phone by trying to book, call or buy something.",
+   "Make buttons large enough to tap easily and text large enough to read without zooming.",
+   "Keep the same important content on mobile and desktop, even if it is arranged differently."
+  ]
+ },
+ "MX record": {
+  "explain": [
+   "An MX record, short for mail exchanger record, is a setting in your domain's DNS. DNS works like the internet's address book. The MX record tells other mail servers where to deliver email sent to addresses at your domain, such as hello@ followed by your business name.",
+   "Your email provider tells you which MX records to add. There are often several, each with a priority number, so that if the main server cannot be reached, email goes to a backup. If the MX records are wrong or missing, incoming email can bounce or go astray, even though your website still works perfectly."
+  ],
+  "example": "A small architecture practice moves its email to a new provider. During the switch, someone updates the MX records at the domain registrar to point to the new provider. Once the change has spread across the internet, new emails start arriving in the new inboxes.",
+  "why": "Email is how many customers, suppliers and banks contact you. A small mistake in your MX records can mean missed enquiries without anyone noticing. Knowing what these records do helps you ask the right questions when changing email providers or website hosts.",
+  "tips": [
+   "Keep a note of who manages your domain and DNS, and how to log in.",
+   "When changing email providers, plan the switch for a quiet time and check incoming mail afterwards.",
+   "Remove old MX records from a previous provider unless your new provider tells you to keep them."
+  ]
+ },
+ "NAP consistency": {
+  "explain": [
+   "NAP stands for name, address and phone number. NAP consistency means these details are the same everywhere your business is listed: your website, your Google Business Profile, social media pages, directories, review sites and industry listings.",
+   "Minor formatting differences, such as Road and Rd, are usually understood. The real problems come from out-of-date or conflicting details, such as an old phone number or a previous address left on a directory you forgot about. Search engines use these listings to confirm who and where you are, and customers rely on them to find you."
+  ],
+  "example": "A physiotherapy clinic moves to a new building. As well as updating its website and Google Business Profile, it makes a list of every directory and social page where it appears and updates each one. That stops patients turning up at the old address.",
+  "why": "Accurate listings help people find and contact you, and help search engines trust your details. Inconsistent information can lead to lost calls, frustrated customers and weaker visibility in local search results.",
+  "tips": [
+   "Decide on one exact version of your business name, address and phone number and use it everywhere.",
+   "Keep a simple list of every site where your business is listed.",
+   "Review all your listings after any move, rebrand or change of phone number."
+  ]
+ },
+ "Newsletter": {
+  "explain": [
+   "A newsletter is an email you send regularly to people who have agreed to receive it. It might share news, tips, new products, upcoming events or special offers. Unlike a social media post, it arrives directly in each subscriber's inbox.",
+   "A newsletter works best when it has a predictable rhythm and a clear purpose. Some businesses send weekly, others monthly or seasonally. What matters is that each issue gives readers something worth opening, rather than only asking them to buy."
+  ],
+  "example": "An independent bookshop sends a monthly newsletter with staff picks, upcoming author events and a short note from the owner. Regular customers look forward to it, and it gives them a reason to visit the shop again.",
+  "why": "Your email list is yours in a way a social media following is not, since a following depends on each platform's rules and algorithms. A newsletter lets you stay in touch with people who already like your business, and keeping existing customers coming back is usually easier than finding new ones.",
+  "tips": [
+   "Pick a frequency you can keep up with, then stick to it.",
+   "Lead with something useful or interesting, not only promotions.",
+   "Only email people who have agreed to hear from you, and make unsubscribing easy."
+  ]
+ },
+ "No-code": {
+  "explain": [
+   "No-code tools let you build websites, forms, apps and automations using visual editors instead of writing programming code. You drag and drop elements, choose options from menus and connect steps together, a little like drawing a flowchart.",
+   "No-code makes many tasks possible for people without a technical background, and it can be quicker and cheaper than custom development. It does have limits. Complex needs may still require code, and you depend on the tool provider for features, pricing and how your data is stored. Some tools call themselves low-code, meaning they allow small bits of code where needed."
+  ],
+  "example": "A cleaning company owner builds a simple automation without writing any code. When a customer fills in the quote form, their details go into a spreadsheet, the owner gets a text alert and the customer receives an email saying when to expect a quote.",
+  "why": "No-code tools let small businesses solve everyday problems without hiring a developer for every change. Used well, they save time on repetitive work and let you test ideas quickly before investing more.",
+  "tips": [
+   "Start with one small, repetitive task rather than trying to automate everything.",
+   "Write down how each automation works so someone else can follow it.",
+   "Check where your data is stored and what happens if you stop paying for the tool."
+  ]
+ },
+ "Open rate": {
+  "explain": [
+   "Open rate is the share of people who opened an email out of those who received it. It is usually worked out by dividing the number of opens by the number of emails delivered. For many years it was the main way to judge whether a newsletter was being read.",
+   "Opens are normally tracked with a tiny invisible image in the email. When the image loads, an open is recorded. Some email apps now load images automatically for privacy reasons, which can record opens that never happened, while others block images and hide real opens. So open rates are now a rough guide rather than an exact measure."
+  ],
+  "example": "A florist notices the open rate on its newsletter jumped one month without any change in orders. Rather than celebrating, the owner looks at clicks on the order links and replies from customers, which give a clearer picture of whether people actually engaged.",
+  "why": "Open rate can still hint at whether your subject lines and sending times work, especially when you compare it over time on the same list. Relying on it alone can mislead you, so it is best read alongside other measures.",
+  "tips": [
+   "Compare open rates over time on your own list rather than with general benchmarks.",
+   "Give more weight to clicks, replies and bookings than to opens.",
+   "Try clear, specific subject lines that tell readers what is inside."
+  ]
+ },
+ "Organic reach": {
+  "explain": [
+   "Organic reach is the number of people who see your content without you paying to promote it. It includes followers who see your post in their feed and people who do not follow you but come across it through shares, hashtags, search or the platform's recommendations.",
+   "Each platform decides who sees what using its own algorithm, and those rules change over time. Organic reach can vary a lot from one post to the next. Content that people watch, save, comment on or share is often shown more widely, although no platform guarantees reach to anyone."
+  ],
+  "example": "A local fishmonger posts a short video showing how to fillet a fish. Several followers share it, and the platform suggests it to people nearby who do not follow the shop. More people see it than usual, without any money spent on ads.",
+  "why": "Organic reach is the free part of social media marketing. While you cannot control it, you can improve your chances by posting content people find useful or enjoyable. It also helps you learn which ideas connect with people before you spend money promoting them.",
+  "tips": [
+   "Focus on content that is genuinely useful, interesting or entertaining to your customers.",
+   "Look at which posts reached the most people and make more along those lines.",
+   "Consider paid promotion for posts that already do well organically."
+  ]
+ },
+ "Pixel": {
+  "explain": [
+   "A pixel, sometimes called a tracking pixel or tag, is a small piece of code an ad platform gives you to add to your website. When someone visits your site or takes an action, such as booking or buying, the code sends that information back to the platform.",
+   "The data helps the platform show your ads to people more likely to respond, measure which ads led to actions, and build audiences for retargeting. Because pixels collect information about visitors, privacy laws in many places require you to tell people and, in some cases, ask for consent before the code runs. Browser privacy settings can also limit what pixels record."
+  ],
+  "example": "An online pottery shop adds an ad platform's pixel to its order confirmation page. When someone buys after clicking an ad, the purchase is recorded, so the owner can see which ads are leading to sales rather than just clicks.",
+  "why": "Without some way to measure results, it is hard to know whether your ad spending is working. A pixel gives you that feedback. Setting it up properly, with privacy in mind, helps you make better decisions about where your budget goes.",
+  "tips": [
+   "Install pixels only for platforms you actually advertise on, and remove old ones.",
+   "Make sure your cookie notice and privacy policy cover the pixels you use.",
+   "Test that the pixel records the right actions, such as a booking or purchase, before running ads."
+  ]
+ },
+ "Prompt": {
+  "explain": [
+   "A prompt is the instruction you give an AI model to get a result. It can be a short question, a request, or a longer set of directions with background, examples and rules. In automations, prompts are often written once and reused every time the automation runs.",
+   "The clearer the prompt, the more useful the result tends to be. Good prompts explain the task, give the context the model needs, describe the format you want and say what to avoid. Even with a good prompt, AI output can contain mistakes, so important results still need a human check."
+  ],
+  "example": "A letting agent uses an AI tool to draft property descriptions. Instead of simply asking for a description of a flat, the prompt gives the room sizes, key features, area and the tone the agency uses, and asks for a short paragraph without exaggeration. The drafts need much less editing.",
+  "why": "Prompts are how you steer AI tools to work the way your business needs. A well-written prompt saves time, gives more consistent results and keeps the output closer to your brand and to the facts.",
+  "tips": [
+   "Include the facts you want used rather than expecting the AI to know them.",
+   "Say who the audience is and what tone to use.",
+   "Save prompts that work well so you and your team can reuse them."
+  ]
+ },
+ "Reel": {
+  "explain": [
+   "A Reel is a short vertical video on Instagram or Facebook. Reels fill the phone screen, can include music, text, captions and effects, and play in a dedicated feed where people swipe from one video to the next.",
+   "Reels can be shown to people who do not follow you, which makes them a useful way to reach new audiences. The first moments matter, because viewers decide quickly whether to keep watching. Some people watch with the sound off, so on-screen text and captions help get your message across."
+  ],
+  "example": "A barber films a quick before and after of a fade haircut, with captions explaining the style and a final shot of the shop sign. Filmed vertically on a phone, it is posted as a Reel and shared to the shop's Facebook page as well.",
+  "why": "Short video is one of the main ways people discover local businesses on social media. Reels give you a simple way to show your work, your space and your personality in a format built for discovery.",
+  "tips": [
+   "Show the most interesting moment in the first second or two.",
+   "Add captions or on-screen text so the video makes sense without sound.",
+   "Use music from the platform's own library to avoid copyright problems."
+  ]
+ },
+ "Repurposing": {
+  "explain": [
+   "Repurposing means taking one piece of content and turning it into several others for different places. A single video, talk or article can become short clips, quote graphics, an email, a blog post and social media captions.",
+   "It works because different people use different channels, and even your followers will not see everything you post. Repurposing is not just copying and pasting. Each version should suit its format, such as vertical framing for short video, a clear headline for a blog or a strong first line for an email."
+  ],
+  "example": "A nutritionist records a short talk answering common questions about meal planning. From it, they make three vertical clips, a blog post with the full answers, a newsletter section and a set of quote images. One recording gives them material for several weeks.",
+  "why": "Creating content takes time, which small business owners rarely have spare. Repurposing lets you get more value from each idea and stay consistent across channels without starting from scratch every time.",
+  "tips": [
+   "Plan longer pieces with repurposing in mind, noting good moments for clips as you go.",
+   "Adapt the length, framing and wording to each platform.",
+   "Keep a simple library of your content so you can find and reuse it later."
+  ]
+ },
+ "Responsive design": {
+  "explain": [
+   "Responsive design is a way of building websites so the layout adjusts to fit any screen, from a small phone to a large monitor. Text, images, menus and columns rearrange themselves automatically, so the same site works well on every device.",
+   "For example, three columns side by side on a computer might stack into one column on a phone, and a full menu might fold away behind a menu button. Responsive design is closely linked to mobile-first thinking, which plans the phone layout first, but the two are not quite the same thing."
+  ],
+  "example": "A small hotel's website shows a wide photo gallery and a booking bar across the top on a laptop. On a phone, the photos become a swipeable gallery, the booking bar becomes a single button and the text stays readable without zooming.",
+  "why": "Your customers visit your website on many different devices. A responsive site gives them all a good experience without you maintaining separate versions. It also avoids text that is too small to read or buttons that are impossible to tap.",
+  "tips": [
+   "Check your site on a phone, a tablet and a computer, in both portrait and landscape.",
+   "Make sure images resize properly and do not slow the page down on mobile data.",
+   "Ask a friend to try making a booking or enquiry on their own phone."
+  ]
+ },
+ "Retargeting": {
+  "explain": [
+   "Retargeting, also called remarketing, means showing ads to people who have already interacted with your business. That might be someone who visited your website, watched your video, added something to a basket or engaged with you on social media.",
+   "It works using tools such as pixels and saved audiences on ad platforms. Because these people already know you, retargeting ads can remind them of what they looked at or give them a reason to come back. Showing the same ad too often can annoy people, and privacy rules apply to how visitor data is collected and used."
+  ],
+  "example": "A furniture maker sees that many people view the dining table page but leave without enquiring. They set up a retargeting ad showing the table in a real home, with a short message about made-to-measure sizes, shown to recent visitors over the following weeks.",
+  "why": "Most people do not buy or book on their first visit. Retargeting keeps you in mind while they decide, and it focuses part of your ad budget on people who have already shown an interest rather than on complete strangers.",
+  "tips": [
+   "Limit how often the same person sees your ad so it stays helpful rather than irritating.",
+   "Match the ad to what people looked at, rather than showing a general message.",
+   "Exclude people who have already bought or booked."
+  ]
+ },
+ "Review gating": {
+  "explain": [
+   "Review gating means filtering who you ask for reviews so that only happy customers are invited to post publicly. A typical example is a message asking customers how their visit went, then sending only those who answer positively to a review site, while unhappy customers are directed to a private form.",
+   "Many review platforms, including Google, have policies against this practice, and in some places it can also raise consumer protection concerns because it gives a misleading picture. Asking for feedback privately is fine. The problem is selectively steering only positive customers towards public reviews."
+  ],
+  "example": "A restaurant used to send a survey and only show the review link to people who gave top marks. The owner changes the process so every customer receives the same invitation to leave an honest review, with a separate option to contact the manager directly about any problem.",
+  "why": "Breaking platform rules can lead to reviews being removed or other penalties, and a profile that looks too perfect can make people suspicious. A fair, consistent review process protects your reputation and gives you genuine feedback to learn from.",
+  "tips": [
+   "Send the same review request to every customer, whatever their experience.",
+   "Offer a separate, optional way to contact you privately about problems.",
+   "Read each platform's review policy before setting up automated requests."
+  ]
+ },
+ "Schema markup": {
+  "explain": [
+   "Schema markup, also called structured data, is extra code added to a web page that describes its content in a standard format search engines understand. It can label things like your business name, address, opening hours, prices, events, products, recipes or frequently asked questions.",
+   "Visitors do not see schema markup on the page. Search engines may use it to understand your page better and sometimes to show extra details in results, such as star ratings or event dates. Adding it does not guarantee these extras will appear, and the information must match what is visible on the page."
+  ],
+  "example": "A music venue adds event markup to each gig page, listing the date, time, venue and ticket link. When people search for the band, the search engine has clear, structured information about the upcoming show that it can use in results.",
+  "why": "Clear, structured information helps search engines represent your business accurately. For local businesses, markup for opening hours, location and contact details supports the information shown elsewhere, such as in your Google Business Profile.",
+  "tips": [
+   "Start with basic local business markup on your home or contact page.",
+   "Make sure the details in your markup match your page and your other listings exactly.",
+   "Check your markup with a structured data testing tool after adding or changing it."
+  ]
+ },
+ "Search intent": {
+  "explain": [
+   "Search intent is the reason behind a search: what the person actually wants to achieve. Someone typing how to fix a leaking tap wants to learn. Someone typing best plumbers in my area wants to compare. Someone typing emergency plumber now wants to call someone straight away.",
+   "Search engines try to show results that match the intent, not just the words. That is why some searches show guides, others show maps and business listings, and others show product pages. To appear for a search, your page needs to offer what the searcher is looking for at that moment."
+  ],
+  "example": "A wedding photographer wants to appear for searches about wedding photography prices. Searching the phrase, the owner sees that the top results explain typical costs and what affects them. So they write a clear pricing guide rather than only adding a contact form to the packages page.",
+  "why": "Writing content that matches intent helps the right people find you and makes your pages genuinely useful when they arrive. Content that answers the wrong question tends to be ignored, however well written it is.",
+  "tips": [
+   "Search for your target phrase and note what kind of pages currently appear.",
+   "Decide whether each page is meant to inform, compare or help someone act, and write accordingly.",
+   "Give clear next steps for visitors who are ready to book or buy."
+  ]
+ },
+ "Segment": {
+  "explain": [
+   "A segment is a smaller group within your email list, chosen because the people in it share something. You might segment by location, by what they have bought, by when they joined, by their interests or by how recently they opened or clicked your emails.",
+   "Segments let you send more relevant messages to each group instead of one email to everyone. Most email tools let you create segments from information you already hold, such as sign-up form answers or purchase history, or by adding simple tags. Only collect the information you will actually use."
+  ],
+  "example": "A pet shop splits its list into dog owners and cat owners, based on a question on its sign-up form. Each group receives offers and tips for their own pet, so cat owners are not sent emails about dog leads.",
+  "why": "People tend to ignore emails that have nothing to do with them, and may unsubscribe if it keeps happening. Segmenting helps your newsletters feel relevant and work harder without you sending more of them.",
+  "tips": [
+   "Start with one or two simple segments, such as new customers and regular customers.",
+   "Ask only for information that will change what you send.",
+   "Review segments regularly so people move between groups as their situation changes."
+  ]
+ },
+ "SEO": {
+  "explain": [
+   "SEO stands for search engine optimisation. It means improving your website and online presence so search engines can find, understand and show your pages to people searching for what you offer. It covers the words on your pages, how your site is built and how others refer to you.",
+   "SEO is often divided into three parts. On-page SEO is about content, titles and headings. Technical SEO covers speed, mobile use, security and how easily search engines can crawl your site. Off-page SEO includes links from other websites, reviews and listings. Results usually build gradually, and no one can honestly guarantee a top position."
+  ],
+  "example": "A family-run garage gives each service its own clear page, writes helpful answers to common car questions, fixes slow-loading images and completes its Google Business Profile. These changes give search engines a clearer picture of what the garage does and where it works.",
+  "why": "Search is one of the main ways people find local businesses and services. Good SEO helps you be visible when people are actively looking, which is often when they are most ready to get in touch.",
+  "tips": [
+   "Write for your customers first, answering their real questions clearly.",
+   "Make sure your site loads quickly and works well on phones.",
+   "Be wary of anyone who promises guaranteed rankings or instant results."
+  ]
+ },
+ "Shared inbox": {
+  "explain": [
+   "A shared inbox is one email address, such as info@, hello@ or support@, that several people can read and reply from. Instead of customers needing to know which person to email, they write to one address and whoever is available picks it up.",
+   "Shared inboxes can be set up in different ways. Some are a single account that several people log into, which is simple but makes it hard to see who did what. Others use group or shared mailbox features, where each person keeps their own login and messages can be assigned, labelled or marked as done."
+  ],
+  "example": "A small travel agency uses one bookings@ address for all customer enquiries. Each morning the team divides new messages between them, labels each one by type of trip and marks it as handled once answered, so nothing is replied to twice or forgotten.",
+  "why": "A shared inbox stops customer emails getting lost in one person's inbox, especially when someone is on holiday or leaves the business. It also gives customers a consistent address that stays the same as your team changes.",
+  "tips": [
+   "Give each person their own login rather than sharing one password.",
+   "Agree a simple system for who handles which messages and how to mark them as done.",
+   "Set an automatic reply that tells people when they can expect an answer."
+  ]
+ },
+ "Shorts": {
+  "explain": [
+   "Shorts are YouTube's short vertical videos, designed to be watched on a phone. They appear in a dedicated Shorts feed where viewers swipe from one video to the next, as well as on channel pages and in search results.",
+   "Shorts sit alongside regular YouTube videos on the same channel, so a Short can introduce viewers to your longer content. Like other short video formats, the opening needs to grab attention quickly. The length limits have changed over time, so check YouTube's current guidance before filming."
+  ],
+  "example": "A carpenter posts a Short showing the final reveal of a handmade bookcase, with captions explaining the wood used. At the end, an on-screen message points viewers to a longer video on the channel showing the whole build.",
+  "why": "YouTube is also a search engine, and people use it to find how-to videos, reviews and local services. Shorts give small businesses a relatively simple way to appear there, and the same vertical video can often be adapted for other platforms too.",
+  "tips": [
+   "Film vertically and keep the main subject in the centre of the frame.",
+   "Use a clear title and description so the Short can be found in search.",
+   "Point viewers from Shorts to related longer videos on your channel where it makes sense."
+  ]
+ },
+ "Sitemap": {
+  "explain": [
+   "A sitemap is a file that lists the pages on your website, helping search engines find them. The most common type is an XML sitemap, which is written for search engines rather than people. It can also show when each page was last updated.",
+   "Search engines can usually find pages by following links, so a sitemap is not essential for every small site. It is especially helpful for new sites, larger sites or pages that are not well linked from elsewhere. Many website builders create a sitemap automatically, and you can submit it through Google Search Console so Google knows where to find it."
+  ],
+  "example": "A new florist's website has a separate page for each type of arrangement, but few links point to those pages yet. The site builder creates a sitemap automatically, and the owner submits it in Google Search Console so Google knows about every page.",
+  "why": "If search engines cannot find a page, it cannot appear in results. A sitemap is a simple way to help make sure your important pages are known about, especially when your site is new or changing.",
+  "tips": [
+   "Check whether your website builder already creates a sitemap for you.",
+   "Include only pages you want people to find, not test or duplicate pages.",
+   "Keep linking related pages to each other, as a sitemap does not replace good internal links."
+  ]
+ },
+ "Social proof": {
+  "explain": [
+   "Social proof is evidence that other people trust and use your business. It includes genuine reviews and ratings, customer testimonials, photos of real work, case studies, clients who have agreed to be named, and the number of people who follow or recommend you.",
+   "People often look to others when deciding whether to buy, especially from a business they do not know. Social proof only works when it is honest. Fake reviews, invented testimonials or stock photos presented as your own work mislead customers, can breach platform rules and, in many places, can break consumer protection law."
+  ],
+  "example": "A roofing company adds a section to its website with photos of recent jobs, each labelled with the type of work and the town, and a few short quotes from customers who gave permission to be named. Visitors see real examples rather than just being told the work is good.",
+  "why": "Trust is often the deciding factor when customers choose between small businesses. Genuine social proof reassures people that you deliver what you promise, which can make it easier for them to choose you.",
+  "tips": [
+   "Ask customers for permission before using their words, names or photos.",
+   "Show recent, specific examples rather than vague praise.",
+   "Never create, buy or edit reviews to make them look better than they are."
+  ]
+ },
+ "SPF": {
+  "explain": [
+   "SPF stands for Sender Policy Framework. It is a text record in your domain's DNS that lists which mail servers are allowed to send email using your domain name. When a receiving server gets an email claiming to come from you, it can check this list.",
+   "If the email comes from a server that is not on the list, it may be marked as spam or rejected. SPF works alongside two other checks, DKIM and DMARC, which together help prove your emails are genuine. A domain should have only one SPF record, so if several services send email for you, they all need to be included in that one record."
+  ],
+  "example": "A consultancy sends everyday email through its business email provider and newsletters through a separate email marketing service. Its SPF record lists both, so emails from either service are recognised as legitimately coming from the consultancy's domain.",
+  "why": "Without a correct SPF record, your genuine emails are more likely to land in spam, and it is easier for scammers to send fake emails that appear to come from you. Setting it up properly protects your reputation and helps your messages reach customers.",
+  "tips": [
+   "List every service that sends email using your domain, including booking and invoicing tools.",
+   "Combine them into a single SPF record rather than adding separate ones.",
+   "Check your setup with an email authentication testing tool after any change."
+  ]
+ },
+ "SSL certificate": {
+  "explain": [
+   "An SSL certificate is a small data file that lets your website use an encrypted connection. When it is in place, your site loads over https rather than http, and browsers show a padlock or similar sign. Strictly speaking, modern sites use a newer technology called TLS, but the name SSL has stuck.",
+   "Encryption protects information as it travels between a visitor's browser and your website, such as contact form details or payment information. Browsers warn visitors when a page is not secure, which can put people off. Many hosting providers and website builders include a certificate and renew it automatically."
+  ],
+  "example": "A small tutoring business notices that its contact page shows a Not secure warning in the browser. The web host turns on a free certificate, the site switches to https and the warning disappears.",
+  "why": "Visitors expect a secure connection, especially when they share personal details. A missing or expired certificate can trigger warnings that make people leave, and a secure connection is now a basic expectation for any business website.",
+  "tips": [
+   "Check that your website address starts with https and shows no warnings.",
+   "Find out whether your certificate renews automatically, and who to contact if it fails.",
+   "Make sure the http version of your site redirects to the https version."
+  ]
+ },
+ "Stock footage": {
+  "explain": [
+   "Stock footage is pre-recorded video you can license for use in your own productions. It might show cityscapes, nature, people working, abstract backgrounds or everyday scenes. Libraries offer both free and paid clips, each with its own licence terms.",
+   "A licence sets out how you can use a clip, for example whether it can appear in ads, on social media or in client work, and whether you must credit the creator. Clips showing people or logos may have extra restrictions. Free does not always mean free for every use, so the terms matter."
+  ],
+  "example": "An estate agent making a video about moving to the area uses a licensed stock clip of the local coastline for the opening shot, then cuts to their own footage of properties and the team. The stock clip sets the scene, while the original footage shows the real business.",
+  "why": "Stock footage can fill gaps when you cannot film something yourself, saving time and money. Used too heavily, it can make your content feel generic. Mixing it with your own footage keeps videos polished while still showing who you really are.",
+  "tips": [
+   "Read and save the licence for every clip you use.",
+   "Never present stock footage of people as if they were your own staff or customers.",
+   "Use stock for setting the scene and your own footage for what makes you different."
+  ]
+ },
+ "Template": {
+  "explain": [
+   "A template is a reusable starting point for a design or document. It sets the layout, fonts, colours and structure, so you only change the content each time. Templates are common for social media posts, newsletters, presentations, invoices, quotes and emails.",
+   "Templates help you work faster and keep your brand looking consistent. A well-designed set covers your most common needs, such as an offer post, a review quote, an event announcement and a tip. They should be flexible enough to suit different content without the design falling apart."
+  ],
+  "example": "A café has three social media templates in its brand colours: one for the daily special, one for events and one for customer reviews. Staff drop in a new photo and a line of text, and the posts always look like they come from the same business.",
+  "why": "Consistency helps people recognise your business at a glance. Templates also save time and make it possible for different members of your team to create content without each needing design skills.",
+  "tips": [
+   "Create templates for the posts and documents you make most often.",
+   "Lock or clearly mark the elements that should not change, such as the logo.",
+   "Refresh your templates now and then so your content does not feel repetitive."
+  ]
+ },
+ "Text-to-speech": {
+  "explain": [
+   "Text-to-speech, often shortened to TTS, is technology that turns written text into spoken audio. Modern systems use AI to produce voices that sound far more natural than older robotic ones, with realistic pacing and emphasis and a range of accents and languages.",
+   "Text-to-speech is used in phone systems and AI receptionists to speak answers to callers, in videos for voiceovers, and in accessibility tools that read websites aloud. Results vary by voice and language, so it is worth listening carefully to how names, prices, addresses and unusual words are pronounced."
+  ],
+  "example": "A veterinary practice sets up an AI receptionist that uses text-to-speech to answer calls out of hours. Before going live, the team listens to how it reads the practice name, the street address and common treatment names, and adjusts the spellings in the script until each one sounds right.",
+  "why": "A clear, natural voice makes automated calls and videos easier to follow and more pleasant to listen to. Poor pronunciation of your name or address can confuse customers and make your business sound careless.",
+  "tips": [
+   "Listen to several voices and choose one that suits your brand.",
+   "Test how the voice reads your business name, local place names and numbers.",
+   "Be open with callers that they are speaking with an automated system."
+  ]
+ },
+ "Tone of voice": {
+  "explain": [
+   "Tone of voice is the personality that comes through in your writing. It covers the words you choose, how formal or casual you are, whether you use humour, how long your sentences are and how you address customers. Two businesses can say the same thing in very different ways.",
+   "A tone of voice is usually described in a few simple traits, such as friendly but professional, or warm and straightforward, with examples of what to do and avoid. The core personality should stay the same everywhere, though the tone can flex a little, for example lighter on social media and more careful when replying to a complaint."
+  ],
+  "example": "A children's party entertainer writes in a cheerful, playful way on social media, while keeping booking terms clear and simple. A solicitor's office, by contrast, uses calm, precise language that reassures clients. Each tone suits its customers.",
+  "why": "A consistent tone helps people recognise you and builds trust over time. It also makes writing easier for you and your team, because everyone knows how the business should sound.",
+  "tips": [
+   "Choose three words that describe how you want your business to sound.",
+   "Write a few short examples of good and bad wording to guide anyone writing for you.",
+   "Read your website, emails and posts side by side to check they sound like the same business."
+  ]
+ },
+ "Transcription": {
+  "explain": [
+   "Transcription is turning recorded speech into written text. It can be done by a person, by software, or by software and then checked by a person. Automatic transcription has improved a great deal and is now built into many video and meeting tools.",
+   "For video, transcripts are often turned into captions, which appear on screen in time with the speech. Automatic transcripts can still get names, technical terms and strong accents wrong, especially with background noise, so they usually need a quick review. Good captions make content accessible to people who are deaf or hard of hearing, and to anyone watching without sound."
+  ],
+  "example": "A physiotherapist records short videos explaining stretches. Software produces a transcript of each one, which is checked and corrected for muscle names. The corrected text becomes captions on the video and is also reused as a short written guide on the clinic's website.",
+  "why": "Transcription makes your videos and audio usable by more people and easier to find, because search engines and platforms can read text. It also gives you written material you can repurpose into posts, emails and articles.",
+  "tips": [
+   "Always proofread automatic transcripts, especially names and specialist terms.",
+   "Add captions to videos so they work with the sound off.",
+   "Keep transcripts of longer videos to reuse as blog posts or newsletter content."
+  ]
+ },
+ "Unsubscribe link": {
+  "explain": [
+   "An unsubscribe link lets someone stop receiving your marketing emails with a simple click. It is usually placed at the bottom of each email. Many countries have laws requiring a clear way to opt out of marketing messages, and major email providers also expect bulk senders to include one.",
+   "The process should be quick and easy, without forcing people to log in or answer lots of questions. You can offer choices, such as receiving fewer emails, but leaving must stay straightforward. Once someone unsubscribes, they should stop receiving marketing emails promptly. The exact legal requirements vary by country, so check the rules that apply to you."
+  ],
+  "example": "A clothing boutique's newsletter has an unsubscribe link at the bottom of every issue. When someone clicks it, they see a simple page confirming they have been removed, with an optional choice to receive only sale announcements instead.",
+  "why": "An easy unsubscribe protects your reputation and helps keep you within the rules. If people cannot leave easily, they may mark your emails as spam instead, which can affect whether your emails reach anyone's inbox.",
+  "tips": [
+   "Include a working unsubscribe link in every marketing email.",
+   "Test the link yourself from time to time to make sure it still works.",
+   "Never add people back to your list after they unsubscribe unless they choose to rejoin."
+  ]
+ },
+ "UTM parameters": {
+  "explain": [
+   "UTM parameters are short tags added to the end of a web link. They tell your analytics tool where a visitor came from, such as which website, which type of channel and which campaign. The most common tags are source, medium and campaign.",
+   "For example, a link in your newsletter might be tagged with newsletter as the source, email as the medium and spring offer as the campaign. When someone clicks it and visits your site, your analytics shows that visit under that campaign. The tags do not change the page people see. They only add information to the link."
+  ],
+  "example": "A café runs a spring promotion through an Instagram ad, a newsletter and a printed flyer with a QR code. Each link uses different UTM tags, so the owner can see which channel brought the most visitors to the online booking page.",
+  "why": "Without tags, many visits show up in analytics with unclear or general sources. UTM parameters help you see which marketing actually brings people to your website, so you can spend your time and money where it works.",
+  "tips": [
+   "Agree a simple, consistent naming style and use lower case throughout.",
+   "Keep a spreadsheet of the tagged links you create.",
+   "Do not add UTM tags to links between pages of your own website, as this can confuse your analytics."
+  ]
+ },
+ "Vector file": {
+  "explain": [
+   "A vector file stores an image as shapes, lines and curves described mathematically, rather than as a grid of coloured dots called pixels. Because of this, a vector image can be scaled to any size, from a business card to a shop sign, without becoming blurry or jagged.",
+   "Common vector formats include SVG, EPS and some PDF files. Photos are not vectors. They are raster images, saved as files such as JPG or PNG. Logos, icons and simple illustrations are usually created as vectors, and you can export raster versions from them whenever you need one for a website or social media."
+  ],
+  "example": "A coffee roaster wants its logo printed on a large van wrap. The printer asks for a vector file. Because the logo was originally designed as a vector, the business sends the file its designer supplied and the logo prints sharply at full size.",
+  "why": "If you only have a small, low-quality copy of your logo, you may struggle when you need signage, merchandise or printed materials. Keeping a vector version means your logo can look professional at any size.",
+  "tips": [
+   "Ask your designer for vector versions of your logo as well as JPG or PNG files.",
+   "Store master logo files somewhere safe and backed up.",
+   "Do not try to make a vector by renaming a JPG or PNG, as that does not change how the image is stored."
+  ]
+ },
+ "Voice agent": {
+  "explain": [
+   "A voice agent is an AI system that holds spoken conversations. It listens to what someone says, works out what they mean, decides how to respond and replies in a spoken voice. In a business, the most common use is answering phone calls.",
+   "Voice agents combine several technologies: speech recognition to turn the caller's words into text, a language model to understand and respond, and text-to-speech to speak the reply. They can answer questions, take messages, book appointments or pass calls to staff. They work best with clear information to draw on and a simple way to hand over to a person."
+  ],
+  "example": "A busy restaurant uses a voice agent to answer calls during service. It tells callers the opening hours, takes booking requests within agreed rules and passes large group or special requests to the manager to call back.",
+  "why": "Missed calls can mean missed bookings and lost customers. A voice agent can answer when you and your staff are busy or closed, freeing people to focus on the customers in front of them.",
+  "tips": [
+   "Tell callers at the start that they are speaking with an automated assistant.",
+   "Give the agent accurate, up-to-date information and clear limits on what it can agree to.",
+   "Review call summaries regularly to spot questions it handles poorly."
+  ]
+ },
+ "Webhook": {
+  "explain": [
+   "A webhook is a way for one app to send information to another the moment something happens. Instead of the second app checking again and again for updates, the first app pushes a message straight away, for example when a form is submitted, a payment is made or a booking is cancelled.",
+   "Technically, a webhook sends data to a specific web address set up to receive it. Many automation tools give you a webhook address to paste into another app's settings. Webhooks are fast and efficient, but the receiving address should be kept private, and your automation should handle errors or repeated messages sensibly."
+  ],
+  "example": "A yoga studio's booking system sends a webhook whenever a class is cancelled. The automation that receives it emails everyone booked on the class, updates the timetable on the website and posts a note in the staff chat.",
+  "why": "Webhooks let your tools react in real time, so customers get quick confirmations and your team sees changes as they happen. They are a common trigger behind everyday business automations.",
+  "tips": [
+   "Treat webhook addresses like passwords and do not share them publicly.",
+   "Test each webhook with a sample event before relying on it.",
+   "Set up an alert so you know if an automation stops receiving or processing messages."
+  ]
+ }
+}

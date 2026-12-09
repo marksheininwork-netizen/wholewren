@@ -1,0 +1,1274 @@
+{
+ "restaurants": {
+  "overview": [
+   "Running a restaurant or cafe leaves very little room for anything outside the kitchen and the floor. Prep starts early, service runs late, and the hours in between go on orders, rotas and suppliers. Posting every day on social media sounds simple, but it is hard to film a dish when you are the one plating it, and harder still to think of a caption at the end of a double shift.",
+   "The phone adds to the pressure. It rings most during the busiest part of service, when nobody can step away to take a booking or answer a question about parking or opening times. Meanwhile your menu, hours and holiday closures sit on several listings, and each one needs updating by hand when something changes. When a customer arrives at a closed door because a listing was out of date, you lose more than one meal.",
+   "We take these jobs off your list. We turn short clips and photos into posts, keep your listings accurate and set up a receptionist that answers the phone when you cannot. You stay in charge of what goes out, and nothing is published without your approval."
+  ],
+  "plan": [
+   {
+    "service": "social-media-videos",
+    "h": "Short food videos without stopping service",
+    "p": "We plan a batch of short vertical videos each month around your dishes, your team and the small moments that make your place feel welcoming. You can send quick phone clips from a quiet hour, or we can build videos from photos you already have. We write the scripts, edit the clips, add captions and music, and send the batch for your approval before anything is posted."
+   },
+   {
+    "service": "social-media-management",
+    "h": "A steady calendar you approve once a month",
+    "p": "We build a monthly calendar that mixes new dishes, specials, events, behind-the-scenes posts and reminders about bookings. We write the captions in your voice and schedule everything across your accounts. You review the whole month in one sitting, so you are not thinking about posts during service. If you want, we also watch comments and messages and pass on anything that needs you."
+   },
+   {
+    "service": "google-business-profile",
+    "h": "Menus and hours that stay accurate",
+    "p": "We tidy your business profile on search and maps, add good photos and make sure your menu link, hours and services are correct. When you change opening times for a holiday or launch a new menu, we update every listing we manage so the details match. We also post short updates about specials and events, which keeps your profile useful to people deciding where to eat."
+   },
+   {
+    "service": "ai-receptionist",
+    "h": "An AI receptionist for the dinner rush",
+    "p": "We set up an AI receptionist that answers your line in your restaurant's name, takes bookings or booking requests, and answers common questions about hours, location and parking using only the information you give us. For allergy questions it shares only what you have approved and suggests the caller speaks to your team. Large group bookings or complaints can be forwarded to you, and you get a summary of every call."
+   }
+  ],
+  "month": [
+   "Week 1: a call to learn your menu, your busiest times and how you like to sound, then a written plan for the month.",
+   "Week 2: listings tidied, the receptionist's script drafted and the first videos and posts sent to you for approval.",
+   "Week 3: approved posts scheduled, the receptionist tested with practice calls and any changes you asked for made.",
+   "Week 4: everything you have signed off is live, with a short check-in on what is working and what to adjust."
+  ],
+  "faqs": [
+   [
+    "Do I need to film anything myself?",
+    "No. Short phone clips help because they show your real food and space, but they are optional. We can make videos from photos you already have, and we can suggest simple shots to grab in a quiet moment if you want to."
+   ],
+   [
+    "Can the receptionist take bookings directly?",
+    "It can take booking requests or book into a system you already use, depending on how your bookings work. We agree the rules with you first, such as the largest group it can book without checking with you."
+   ],
+   [
+    "What happens when my hours change at short notice?",
+    "Tell us by message or email and we update the listings we manage and the receptionist's answers as soon as we can. We confirm once the changes are done."
+   ],
+   [
+    "Will customers know they are talking to an AI?",
+    "We set the receptionist to be open about being an automated assistant. Most callers just want a quick answer or a booking, and anyone who wants a person can leave a message for your team."
+   ]
+  ]
+ },
+ "salons-and-spas": {
+  "overview": [
+   "In a salon or spa, your hands are busy for most of the day. You are cutting, colouring, treating or massaging, and you cannot stop halfway to answer the phone. Calls go to voicemail, and many people do not leave a message. They simply try somewhere else, and a missed call can become an empty chair later in the week that someone would happily have filled.",
+   "Your work is also your best advertising. A great colour, a clean set of nails or a calm treatment room says more than any slogan. But taking good photos, writing a caption and posting means stepping away from clients, so it often gets left until the end of a long day. Reviews pile up too, and replying to each one feels like another job on a list that is already full.",
+   "We set things up so the phone is answered, your work is shown off regularly and your reviews get thoughtful replies. You approve what goes out, and you keep your attention on the people in your chair."
+  ],
+  "plan": [
+   {
+    "service": "ai-receptionist",
+    "h": "Bookings answered while you work",
+    "p": "We set up an AI receptionist that answers in your salon's name, explains your services and opening hours, and books or reschedules appointments in the booking system you already use where that is possible. It can offer the next free slots, take a message for anything unusual and forward urgent calls to you. After each call you get a short summary, so you can see what came in between clients."
+   },
+   {
+    "service": "social-media-videos",
+    "h": "Before-and-after videos that show your skill",
+    "p": "We turn your before-and-after photos and short clips into vertical videos with clear captions and music that suits your brand. We plan themes for the month, such as seasonal looks, new treatments or a day in the salon, and do all the editing. Clients who appear are always people who have agreed to be shown, and you approve every video before it goes out."
+   },
+   {
+    "service": "review-management",
+    "h": "Warm replies to every review",
+    "p": "We draft replies to new reviews in your voice, thanking happy clients and responding calmly to anything less positive. Anything that needs your judgement, such as a complaint about a treatment, is flagged to you rather than answered for you. We also set up a simple, honest way to ask clients for a review after their visit."
+   },
+   {
+    "service": "social-media-management",
+    "h": "A full calendar without stopping to post",
+    "p": "We plan a monthly calendar that mixes your work, your team, offers, gift ideas and reminders about booking. We write captions, pair them with images or videos, and schedule them across your accounts. You review the month in one go, so you can stay with your clients and still keep a regular presence online."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your services, booking system and the look and tone you want, then a simple plan.",
+   "Week 2: the receptionist's greeting and answers drafted, and the first videos and posts sent for your approval.",
+   "Week 3: practice calls to test the receptionist, approved content scheduled and review replies started.",
+   "Week 4: everything you signed off is running, with a short check-in to agree what to change next month."
+  ],
+  "faqs": [
+   [
+    "Can the receptionist book into my existing system?",
+    "Often, yes. Many booking systems can connect to it. Where a direct link is not possible, it takes the booking details and sends them to you to confirm. We check what works for your setup before we start."
+   ],
+   [
+    "Do I need client permission to post their photos?",
+    "Yes. We only use photos and clips of clients who have agreed to be shown. We can give you simple wording to use when asking, and we never post a client's image without your approval."
+   ],
+   [
+    "What if someone leaves an unfair review?",
+    "We draft a calm, polite reply and send it to you first. For anything serious, we flag it and leave the response to you. We never argue with reviewers or share private details about a client's visit."
+   ],
+   [
+    "Will my posts look like everyone else's?",
+    "No. We work from your colours, your style and your actual work. Templates help us stay consistent, but the content is built around what makes your salon or spa different."
+   ]
+  ]
+ },
+ "dental-practices": {
+  "overview": [
+   "A dental practice front desk handles a lot at once. Patients arrive and check out, the phone rings with the same questions about opening hours, parking, registration and what to bring, and someone still has to manage the diary. When the desk is overloaded, patients wait on hold, calls get missed and reminders that should go out simply do not.",
+   "Many people feel nervous about visiting a dentist, and they often look at your website before they call. If it does not answer their common worries, such as what happens at a first visit, how to register or what to do if they feel anxious, they may put off booking altogether. Reviews matter too. New patients read them closely, and unanswered reviews can make a practice look less caring than it is.",
+   "We help you take routine work off the desk and give patients clear information. We do not give dental or clinical advice. Assistants are limited to information you approve, you review every page and message before it goes live, and we follow the platform rules and the general rules on healthcare advertising that apply to your practice."
+  ],
+  "plan": [
+   {
+    "service": "websites",
+    "h": "A clear website that answers common worries",
+    "p": "We plan and write pages that explain your services in plain language, what happens at a first appointment, how to register and how to reach you. Any clinical wording is checked and approved by you or your team before anything goes live. The site loads quickly, works well on phones and makes booking or calling easy to find."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for routine questions",
+    "p": "We set up a chat assistant on your website that answers routine questions about opening hours, location, registration, payment options and what to bring. It works only from information you approve and does not give clinical advice. When someone asks about symptoms or treatment, it asks them to call the practice, and for urgent problems it points them to appropriate care. We review conversations with you to keep its answers accurate."
+   },
+   {
+    "service": "ai-receptionist",
+    "h": "Calls answered when the desk is busy",
+    "p": "An AI receptionist answers overflow or after-hours calls in your practice's name. It handles common questions, takes detailed messages and can book or move routine appointments if your system allows it. Calls that sound urgent are forwarded or flagged according to rules you set. Where your systems allow, it can also help with reminder calls, so fewer patients forget their visit."
+   },
+   {
+    "service": "review-management",
+    "h": "Review replies and honest requests",
+    "p": "We draft replies to new reviews in a warm, professional tone and send anything sensitive to you first. Replies never confirm that someone is a patient or mention treatment, because that information is private. We also set up a simple way to invite patients to leave a review after their visit, worded in line with each platform's rules."
+   }
+  ],
+  "month": [
+   "Week 1: a call to understand your practice, common patient questions and who approves content, then a written plan.",
+   "Week 2: website pages and assistant answers drafted from your approved information and sent to you for review.",
+   "Week 3: changes made from your feedback, and the assistant and receptionist tested with practice questions and calls.",
+   "Week 4: approved work goes live, followed by a check-in to review early conversations and adjust."
+  ],
+  "faqs": [
+   [
+    "Will the assistant give patients dental advice?",
+    "No. It answers practical questions using only the information you approve. If someone asks about symptoms, pain or treatment choices, it suggests they contact the practice, and for urgent problems it points them to appropriate care."
+   ],
+   [
+    "Who approves the content on our website?",
+    "You do. We write drafts in plain language, but any wording about treatments or clinical matters is reviewed and approved by you or a member of your clinical team before it is published."
+   ],
+   [
+    "How do you handle patient privacy in review replies?",
+    "Our replies never confirm that someone is a patient or mention any treatment. We keep them general and polite, and we flag anything sensitive so you can decide how to respond."
+   ],
+   [
+    "Can the receptionist work with our booking system?",
+    "That depends on the system. Some connect directly, so routine bookings can be made automatically. Where that is not possible, the receptionist takes the details and your team confirms the appointment."
+   ]
+  ]
+ },
+ "medical-clinics": {
+  "overview": [
+   "Medical clinics field a steady stream of simple questions every day. Are you open on Saturdays? Do I need a referral? Where do I park? What should I bring? Each one only takes a minute, but together they tie up the phone lines, and patients with more pressing needs end up waiting on hold.",
+   "Many clinics also serve patients who speak different languages. Information about appointments, preparation and clinic rules needs to be clear in each of them, and keeping several versions accurate is hard for a busy team. Your online details add another layer. Opening hours, services and phone numbers appear on your website and on several listings, and when one of them is wrong, patients get confused or arrive at the wrong time.",
+   "We help you give patients accurate, practical information without adding to your team's load. We never give medical advice. Assistants work only from information you approve, all patient-facing content is reviewed by you before it goes live, and we follow the platform rules and the general requirements for healthcare communication that apply to you."
+  ],
+  "plan": [
+   {
+    "service": "ai-assistants",
+    "h": "An assistant limited to approved information",
+    "p": "We set up a chat assistant on your website that answers practical questions about hours, locations, registration, what to bring and how to request an appointment. It works only from content you have approved and is set up to decline anything clinical. If someone describes symptoms or asks for medical guidance, it tells them to contact the clinic, and for emergencies it directs them to emergency services. We review conversations with you regularly."
+   },
+   {
+    "service": "translation",
+    "h": "Patient information in the languages you need",
+    "p": "We translate patient pages, preparation notes, guidance on forms and clinic notices into the languages your patients speak. AI translation gives us a fast first draft, and each version is then reviewed for accuracy, tone and plain wording. Clinical or safety wording should also be checked by a qualified reviewer on your side, and we build that step into the process."
+   },
+   {
+    "service": "websites",
+    "h": "A website patients can actually use",
+    "p": "We plan and build a clear website with simple navigation, readable text and good contrast, so patients of all ages can find what they need on a phone. We write practical pages about services, locations, appointments and what to expect, and you approve every page. Where you serve several language groups, we set up the site so each version is easy to find."
+   },
+   {
+    "service": "google-business-profile",
+    "h": "Accurate listings across search and maps",
+    "p": "We tidy your listings on search and maps so your hours, services, phone numbers and locations are correct and consistent. When something changes, such as holiday hours or a new location, we update the listings we manage. We also add clear photos of your entrance and building, which helps patients find you on the day."
+   }
+  ],
+  "month": [
+   "Week 1: a call to agree priorities, approved sources of information and who signs off content, then a plan.",
+   "Week 2: assistant answers, page drafts and first translations prepared and sent to you for review.",
+   "Week 3: changes made from your feedback, listings updated and the assistant tested with realistic patient questions.",
+   "Week 4: approved work goes live, with a check-in to review early questions and agree next steps."
+  ],
+  "faqs": [
+   [
+    "Can the assistant tell patients whether they need to see a doctor?",
+    "No. It is not designed to assess symptoms or give medical advice. It shares practical information you have approved and directs anyone with a health concern to contact the clinic or, in an emergency, emergency services."
+   ],
+   [
+    "How accurate are the translations?",
+    "We use AI for a first draft and then review each version for meaning, tone and clear wording. For clinical or safety information, we recommend that a qualified reviewer on your side checks the final text, and we leave time for that in the plan."
+   ],
+   [
+    "Who decides what the assistant can say?",
+    "You do. We draft its answers from your existing materials and you approve them. If your information changes, we update the assistant and you confirm the new answers."
+   ],
+   [
+    "Do you need access to patient records?",
+    "No. This work does not need patient records. The assistant is set up for general questions, and we agree with you how enquiries are passed to your team in line with your own policies."
+   ]
+  ]
+ },
+ "real-estate": {
+  "overview": [
+   "Every new listing starts a race. Photos arrive, the property needs to be shown off quickly, and buyers or renters expect to see it on social media, in ads and in your emails within days. Producing videos, graphics and descriptions for each property takes time you would rather spend with clients, at viewings or negotiating offers.",
+   "Leads do not keep office hours either. People browse listings late at night and at weekends, and a question left until morning can go cold or go to another agent. Feeds are also full of property content that looks much the same, so standing out takes thought and consistency. Housing ads come with rules about wording and who they are shown to, and getting those wrong can cause real problems.",
+   "We help you produce listing content quickly, capture leads around the clock and stay in touch with past clients. We do not give legal, financial or mortgage advice. Assistants share only the information you approve, you review content before it goes out, and ad creative is made to work within the platform rules for housing ads and the general fair housing rules that apply to you."
+  ],
+  "plan": [
+   {
+    "service": "social-media-videos",
+    "h": "Listing videos for every property",
+    "p": "We turn your listing photos and walkthrough clips into short vertical videos with clear captions, key features and a simple call to action. We can also make videos about the local area, market updates you have written or approved, and tips for buyers and sellers. Each video is sent to you for approval, and we check that property details match the listing."
+   },
+   {
+    "service": "ad-creative",
+    "h": "Ad creative within housing ad rules",
+    "p": "We produce sets of ad images, short videos and copy variations for each property or campaign, sized for each placement. Housing ads have special rules about wording and audiences, so we keep the creative focused on the property and avoid language that suggests who should or should not live there. If you run the ads yourself, you get ready-to-upload files."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant that captures leads around the clock",
+    "p": "We set up a chat assistant on your website that answers common questions about listings, viewings and how to get in touch, using only information you approve. It collects contact details and what the person is looking for, then passes the enquiry to you. It does not give legal, financial or mortgage advice, and it treats every enquiry in the same way."
+   },
+   {
+    "service": "newsletters",
+    "h": "A newsletter that keeps you in mind",
+    "p": "We write and send a regular newsletter with new listings, recent sales you are happy to share, local news and practical tips. It keeps you in touch with past clients and with people who are not ready to move yet. We set up sign-up forms and a short welcome email, and you approve each issue before it is sent."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your listings, your area and your brand, then a plan for content, ads and lead capture.",
+   "Week 2: first listing videos, ad sets and assistant answers drafted and sent to you for approval.",
+   "Week 3: changes made, the assistant tested with sample enquiries and the first newsletter drafted.",
+   "Week 4: approved content and the assistant go live, followed by a check-in on what to adjust next month."
+  ],
+  "faqs": [
+   [
+    "How quickly can you turn around content for a new listing?",
+    "We agree a turnaround with you at the start, based on how many listings you have and what each one needs. Sending photos and key details as soon as you have them helps us move faster."
+   ],
+   [
+    "Do you run the ads for me?",
+    "We produce the creative and hand over ready-to-upload files if you run ads yourself. If you want more help, we talk through what is involved in the first conversation."
+   ],
+   [
+    "How do you keep ads within housing rules?",
+    "We keep ad creative focused on the property and its features, and avoid wording or images that suggest who should live there. You review every ad before it is used, and you remain responsible for the targeting settings on your account."
+   ],
+   [
+    "Will the assistant answer questions about mortgages or legal matters?",
+    "No. It shares practical information you approve, such as listing details and how to book a viewing. For anything about finance or legal matters, it passes the person to you or suggests they speak to a qualified professional."
+   ]
+  ]
+ },
+ "law-firms": {
+  "overview": [
+   "For many law firms, intake is one of the biggest hidden costs. Calls come in from people who are worried and unsure where to start. Each conversation takes time, and many turn out to be outside your practice areas or missing the basic details you need. Over a week, intake can easily take hours away from client work.",
+   "Explaining what you do is harder than it looks. Legal services are often described in jargon that makes sense to lawyers but not to the people you want to help. A professional online presence also matters, because people look at your website, your articles and even your email address before they decide to get in touch. Many firms know their website is out of date but never find the time to fix it.",
+   "We help you present your services clearly and handle first contact consistently. We do not give legal advice, and nothing we produce is legal advice. The receptionist works only from information you approve, all content is reviewed by you before publishing, and we work within the platform rules and the general professional rules on advertising that apply to your firm."
+  ],
+  "plan": [
+   {
+    "service": "websites",
+    "h": "Plain-language pages for each practice area",
+    "p": "We plan and write website pages that explain each of your practice areas in plain English: who you help, what the process usually looks like and how to get in touch. You review and approve all wording, and we add any notices or disclaimers you need. The site works well on phones, loads quickly and makes it easy for people to contact you."
+   },
+   {
+    "service": "ai-receptionist",
+    "h": "Intake that collects the right details",
+    "p": "An AI receptionist answers calls in your firm's name, explains which areas you cover and collects the details you ask for, such as the type of matter and contact information. It does not give legal advice or assess anyone's case. It takes a clear message and sends you a summary, and calls that need urgent attention can be forwarded according to rules you set."
+   },
+   {
+    "service": "blog-content",
+    "h": "Careful articles reviewed before publishing",
+    "p": "We research the questions people commonly ask about your practice areas and write clear, general articles that answer them. Each article is written as general information, not advice, and is sent to you for review and approval before it goes live. This helps people understand their situation better and shows the care behind your firm."
+   },
+   {
+    "service": "business-email",
+    "h": "Professional, secure business email",
+    "p": "We set up email on your own domain with the security records configured properly, so your messages are less likely to land in spam and harder for others to imitate. We can move your old mail, set up shared inboxes for intake and add consistent signatures with any notices your firm uses."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your practice areas, intake questions and approval process, then a written plan.",
+   "Week 2: website page drafts and the receptionist's intake script sent to you for review.",
+   "Week 3: changes made from your feedback, email settings checked and the receptionist tested with sample calls.",
+   "Week 4: approved pages and intake go live, the first article is drafted for your review, and we agree next steps."
+  ],
+  "faqs": [
+   [
+    "Will the receptionist give callers legal advice?",
+    "No. It explains which areas you cover, collects the details you have asked for and takes a message. It does not assess cases or suggest what anyone should do. Your team handles all advice."
+   ],
+   [
+    "Who approves the website and articles?",
+    "You do. We write drafts in plain English, and every page and article is reviewed and approved by you before it is published. We add any disclaimers or notices you need."
+   ],
+   [
+    "How is confidential information handled during intake?",
+    "We agree with you exactly what the receptionist asks and where summaries are sent, in line with your own policies. We keep intake to the basic details you need to decide whether to follow up."
+   ],
+   [
+    "Can you move our existing email without losing anything?",
+    "In most cases, yes. We plan the move with you, copy your existing mail across and check that everything works before switching over. We talk through any risks for your setup before we start."
+   ]
+  ]
+ },
+ "accounting": {
+  "overview": [
+   "Accountants and bookkeepers spend a surprising amount of time chasing. Receipts, bank statements, signed forms and missing figures all need to arrive before work can start, and clients often need several reminders. Each reminder is a small task, but across a full client list it adds up to hours of emails and calls that nobody bills for.",
+   "Busy season makes everything harder. Deadlines take over, and marketing, client updates and the website are pushed aside for months at a time. Meanwhile the same client emails arrive again and again: what do you need from me, when is the deadline, how do I send documents safely. Answering each one by hand takes time that would be better spent on the work itself.",
+   "We help you automate the repetitive parts and keep in touch with clients all year. We do not give tax, accounting or financial advice. Content is written as general information and reviewed by you before it goes out, and we keep within the general rules on professional communication that apply to your practice."
+  ],
+  "plan": [
+   {
+    "service": "automation",
+    "h": "Document reminders that run on their own",
+    "p": "We map how documents and information move from your clients to you, then set up automated reminders that go out on a schedule you choose. Reminders can stop once a document arrives, and you can see what is still outstanding. Everything runs through the tools you already use where possible, and you stay in control of the wording and timing."
+   },
+   {
+    "service": "newsletters",
+    "h": "A simple newsletter for clients",
+    "p": "We write and send a short, regular newsletter with key dates, reminders about what to prepare and general updates you want to share. You approve each issue before it is sent. It keeps you in touch with clients during quieter months and reduces last-minute surprises when deadlines come round."
+   },
+   {
+    "service": "blog-content",
+    "h": "Articles that answer seasonal questions",
+    "p": "We write clear articles that answer the questions your clients ask every year, such as which records to keep or how your process works. Each piece is general information, not advice, and is reviewed and approved by you before publishing. You can then link to these articles in emails instead of writing the same answer again."
+   },
+   {
+    "service": "business-email",
+    "h": "Business email set up properly",
+    "p": "We set up email on your domain with the right security records, shared inboxes for documents or enquiries, and templates for common replies. This helps your messages reach clients' inboxes, makes your firm harder to impersonate and saves time on repeated emails."
+   }
+  ],
+  "month": [
+   "Week 1: a call to map your client process, deadlines and repeated emails, then a written plan.",
+   "Week 2: reminder workflows and email templates drafted and the first newsletter outlined, all sent for your approval.",
+   "Week 3: automations tested with sample clients, email settings checked and changes made from your feedback.",
+   "Week 4: approved workflows and the newsletter go live, with a check-in to adjust timing and wording."
+  ],
+  "faqs": [
+   [
+    "Can automated reminders work with the software we already use?",
+    "Often, yes. We look at your current tools first and connect what we can. Where a direct connection is not possible, we suggest a simple alternative and explain the trade-offs before building anything."
+   ],
+   [
+    "Will your articles give tax advice?",
+    "No. They are general information that explains common questions and your process. You review and approve each one before publishing, and you can add any notes you need."
+   ],
+   [
+    "Can we pause marketing during busy season?",
+    "Yes. We can prepare newsletters and articles ahead of time so they keep going while you focus on deadlines, or pause them entirely. You decide the schedule."
+   ],
+   [
+    "How do you handle client information in automations?",
+    "We keep automations to the details needed to send reminders and track what has arrived, and agree with you where that data is stored, in line with your own policies. We do not need access to client accounts or financial records."
+   ]
+  ]
+ },
+ "contractors": {
+  "overview": [
+   "When you run a building or trades business, most of the day is spent on site. Your hands are full, there is noise around you and you cannot always pick up the phone. A missed call might be a new customer with a good job who simply moves on to the next number.",
+   "Quoting brings its own problems. You visit, measure, price the job and send the quote, then everything goes quiet. Following up takes time, and it is easy to forget once the next job starts. Meanwhile the finished projects that prove your quality rarely make it online. Photos sit on your phone, and people looking at your website or social pages see very little of what you can do.",
+   "We set things up so calls are answered, quotes are followed up automatically and your best work is shown off. You approve what goes out, and we keep everything simple enough that it does not get in the way of the job."
+  ],
+  "plan": [
+   {
+    "service": "ai-receptionist",
+    "h": "Calls answered while you are on site",
+    "p": "An AI receptionist answers your line in your business name, asks the questions you would ask, such as the type of job, location and timing, and takes a clear message. It can book site visits into your calendar if you want, and forward urgent calls to you. You get a short summary of each call, so you can decide what to call back first."
+   },
+   {
+    "service": "automation",
+    "h": "Quote follow-ups that happen on their own",
+    "p": "We set up simple automations that send a friendly follow-up a few days after a quote goes out, and another later if there is no reply. The messages are written in your voice and you approve them. When a customer replies or accepts, the follow-ups stop. We can also log enquiries in one place so nothing is forgotten."
+   },
+   {
+    "service": "websites",
+    "h": "A website that shows your work",
+    "p": "We build a clear, fast website with your services, the areas you cover, a gallery of recent projects and an easy way to request a quote. It works well on phones, so people can find you wherever they are. You own the site and can add new projects with little effort."
+   },
+   {
+    "service": "social-media-images",
+    "h": "Project photos turned into posts",
+    "p": "Send us photos from your phone and we turn them into clean before-and-after posts, project carousels and simple graphics in your colours. We tidy the images, write short captions and check that addresses and other private details are not visible. Everything comes to you for approval before it is posted."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your services, the areas you cover and how you handle quotes, then a plan.",
+   "Week 2: the receptionist script and follow-up messages drafted, and the first project posts sent for approval.",
+   "Week 3: practice calls and test quotes run through the system, and website pages drafted for your review.",
+   "Week 4: approved work goes live, with a short check-in on what is working and what to change."
+  ],
+  "faqs": [
+   [
+    "Can the receptionist give prices over the phone?",
+    "Only if you want it to, and only the prices you approve, such as a call-out charge or a starting price. For most jobs it collects details and tells the caller you will be in touch with a quote."
+   ],
+   [
+    "What if I am not good at taking photos?",
+    "That is fine. We can send you a short list of simple shots to take at the end of a job. We tidy and crop the images, and we only use the ones that show your work well."
+   ],
+   [
+    "Will follow-ups annoy my customers?",
+    "We keep them short, polite and spaced out, and they stop as soon as the customer replies. You choose how many are sent and approve the wording."
+   ],
+   [
+    "Do I need a new website?",
+    "Not always. If your current site works, we can improve it with a project gallery, clearer service pages and a better quote form. We talk through the options in the first conversation."
+   ]
+  ]
+ },
+ "plumbers-and-hvac": {
+  "overview": [
+   "For plumbers, heating and cooling engineers and electricians, the phone never really stops. A burst pipe, a broken boiler or a power fault does not wait for business hours, and customers in a hurry call whoever answers first. If you are on a job, under a floor or driving between calls, it is hard to pick up every time.",
+   "Customers often contact several providers at once and go with whoever responds first and looks most trustworthy. They check your listing, your reviews and your website within minutes. If your details differ across directories, such as an old phone number or the wrong service area, people get confused or call someone else. Reviews carry a lot of weight in this work, and replies show that you stand behind what you do.",
+   "We make sure calls are answered, your listings are accurate and your reviews get thoughtful replies. You stay in control of which calls reach you straight away and what goes out under your name."
+  ],
+  "plan": [
+   {
+    "service": "ai-receptionist",
+    "h": "Every call answered, urgent ones forwarded",
+    "p": "An AI receptionist answers your line around the clock in your business name. It asks what the problem is, where the customer is and how urgent it is, using rules you set. Urgent calls can be forwarded to you or your on-call engineer, and routine jobs are booked or taken as detailed messages. For anything that sounds dangerous, it gives only the safety guidance you have approved and tells the caller to contact emergency services where needed."
+   },
+   {
+    "service": "google-business-profile",
+    "h": "Accurate local listings",
+    "p": "We tidy your business profile on search and maps, set your service areas and hours correctly, and add photos of your team, vans and work. We then make sure your name, phone number and details match across the other directories we manage. When something changes, we update them together so customers always reach the right number."
+   },
+   {
+    "service": "review-management",
+    "h": "Quick, thoughtful review replies",
+    "p": "We draft replies to new reviews in your voice, thanking customers for specific jobs where appropriate and responding calmly to complaints. Anything serious is flagged to you first. We also set up a simple message you can send after a job to invite customers to leave a review, in line with each platform's rules."
+   },
+   {
+    "service": "websites",
+    "h": "A website built for urgent searches",
+    "p": "We build a fast, simple website that shows your services, the areas you cover, how to reach you in an emergency and why people can trust you. The phone number is easy to tap on a mobile, and service pages are written in plain language. You own the site, and we can keep it updated for you."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your services, service area and how you handle urgent calls, then a plan.",
+   "Week 2: receptionist rules and script drafted, listings reviewed and first review replies sent for approval.",
+   "Week 3: test calls run, including urgent scenarios, listings corrected and website changes drafted.",
+   "Week 4: the approved setup goes live, with a check-in to review real calls and adjust the rules."
+  ],
+  "faqs": [
+   [
+    "How does the receptionist decide what is urgent?",
+    "You decide. We agree simple rules with you, such as no heating in winter, an active leak or no power, and those calls are forwarded straight away. Everything else is booked or taken as a message."
+   ],
+   [
+    "Can it handle calls at night?",
+    "Yes. It answers at any hour. You choose whether night calls are forwarded, kept as messages for the morning, or a mix depending on the problem."
+   ],
+   [
+    "Why do my listings need to match?",
+    "When your name, number and details are the same everywhere, customers are less likely to be confused and search engines find it easier to show the right information. We check and update the listings we manage so they stay consistent."
+   ],
+   [
+    "Can you ask for reviews without being pushy?",
+    "Yes. We write a short, friendly message you can send after a job, and we follow each platform's rules, for example by asking customers in the same way rather than picking only the happy ones."
+   ]
+  ]
+ },
+ "cleaning-services": {
+  "overview": [
+   "Running a cleaning business means a lot of coordination. Customers book, then need to move a date, add a room, change a time or check when the team is arriving. Each change means messages back and forth, updates to the schedule and a note to your staff. It is easy for something to slip, and a missed or late clean is hard to win back.",
+   "Trust is everything in this work. People are letting your team into their homes or workplaces, and new customers want reassurance before they book. Reviews from real customers do much of that work, but most happy customers forget to leave one unless they are asked. A regular social presence helps too, but posting is rarely a priority when the day is full of jobs.",
+   "We set up booking and reminders that run on their own, help you collect and reply to reviews and keep your social accounts ticking over. You approve everything that goes out, and the systems fit the way you already work."
+  ],
+  "plan": [
+   {
+    "service": "automation",
+    "h": "Online booking with reminders",
+    "p": "We set up or connect an online booking form, then automate confirmations, reminders before each visit and simple rescheduling requests. Bookings can flow into your calendar or job list, and your team can be told about changes. You choose the wording and timing, and we test everything with you before it goes live."
+   },
+   {
+    "service": "review-management",
+    "h": "Review requests after each job",
+    "p": "We set up a short, friendly message that goes out after a completed clean to invite customers to leave a review, sent to everyone in the same way in line with platform rules. We also draft replies to new reviews in your voice and flag anything that needs your attention, such as a complaint about a visit."
+   },
+   {
+    "service": "social-media-management",
+    "h": "Simple weekly posts",
+    "p": "We plan a small number of posts each week, such as cleaning tips, team introductions, before-and-after photos and seasonal reminders. We write the captions and schedule them across your accounts, and you approve the month in one go. Photos of homes are only used with the owner's permission and with personal details kept out of shot."
+   },
+   {
+    "service": "websites",
+    "h": "A website that builds trust",
+    "p": "We build a clear website that explains your services, the areas you cover, what is included in each clean and how booking works. We add reviews you are happy to show, information about your team and any checks or insurance you hold, once you confirm them. The booking form is easy to find and easy to use on a phone."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your services, booking process and common customer questions, then a plan.",
+   "Week 2: booking form, reminder messages and first posts drafted and sent for your approval.",
+   "Week 3: test bookings and reschedules run through the system, and review requests set up.",
+   "Week 4: approved systems and posts go live, with a check-in to adjust timings and wording."
+  ],
+  "faqs": [
+   [
+    "Can customers reschedule without calling us?",
+    "Yes, if you want them to. We can add a simple way to request a new time, with rules you set, such as how much notice is needed. You can still approve changes before they are confirmed."
+   ],
+   [
+    "Do we need a new booking system?",
+    "Not necessarily. We start with what you already use and connect it where possible. If something new would help, we explain the options and leave the choice to you."
+   ],
+   [
+    "How do you build trust without overpromising?",
+    "We only include facts you confirm, such as insurance, checks or training, and reviews from real customers. We do not add claims or badges you cannot back up."
+   ],
+   [
+    "What if we only want to post once a week?",
+    "That is fine. We plan the calendar around what you can keep up with, and a steady weekly post is often better than bursts of activity followed by silence."
+   ]
+  ]
+ },
+ "fitness-studios": {
+  "overview": [
+   "Gyms and fitness studios live by the timetable. Classes change, instructors swap, new sessions start and holiday hours come round, and members expect to know straight away. Answering the same questions about schedules, memberships and prices takes up a lot of front desk and instructor time.",
+   "Keeping members matters as much as finding new ones. People rarely cancel with a big announcement. They simply come less often, then stop, and regular, useful contact helps keep them engaged. Content is the other challenge. After a while, posts start to look the same: the same rooms, the same equipment, the same captions. Fresh ideas take time to plan and film.",
+   "We help you produce varied workout content, keep members informed and answer routine questions automatically. We do not give medical or personal health advice, and you approve everything before it is published."
+  ],
+  "plan": [
+   {
+    "service": "social-media-videos",
+    "h": "Short workout videos with variety",
+    "p": "We plan monthly themes, such as instructor introductions, move breakdowns, class previews and member milestones that people have agreed to share. You or your instructors film short clips, and we edit them into vertical videos with captions and music. We keep exercise content general and safe in tone, and you approve every video."
+   },
+   {
+    "service": "newsletters",
+    "h": "Newsletters that keep members engaged",
+    "p": "We write and send a regular newsletter with timetable updates, new classes, events, instructor news and simple tips. It gives members a reason to stay connected between visits and is a good place to share changes before they happen. You approve each issue, and we set up a welcome email for new members."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for schedule and membership questions",
+    "p": "We set up a chat assistant on your website that answers questions about class times, membership options, the prices you publish and how to book or cancel, using only information you approve. It can point people to your booking page or take a message for staff. It does not give medical or personal training advice."
+   },
+   {
+    "service": "ad-creative",
+    "h": "Ad creative to bring in new members",
+    "p": "We produce sets of ad images, short videos and copy variations for offers such as intro passes or new classes, sized for each placement. We avoid unrealistic promises about results or body changes, and keep the focus on your space, your classes and your community. You get ready-to-upload files if you run the ads yourself."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your timetable, membership options and what makes your studio different, then a plan.",
+   "Week 2: assistant answers drafted, first videos edited and a newsletter outline sent for approval.",
+   "Week 3: changes made, the assistant tested with real questions and ad sets prepared for review.",
+   "Week 4: approved content and the assistant go live, with a check-in to plan next month's themes."
+  ],
+  "faqs": [
+   [
+    "How do you keep the assistant up to date when the timetable changes?",
+    "We connect it to your published timetable where possible, or update its answers when you send changes. Either way, you confirm the information it uses."
+   ],
+   [
+    "Can you film at our studio?",
+    "We work mainly from footage you or your team send us and from photos you already have. We suggest simple shots that work well, so filming fits around classes."
+   ],
+   [
+    "Will the content include fitness advice?",
+    "We keep it general, such as demonstrating a move or introducing a class. We do not give personal health or medical advice, and you check exercise content before it goes out."
+   ],
+   [
+    "Do you make claims about results in ads?",
+    "No. We avoid promises about weight loss or body changes and focus on your classes, instructors and atmosphere. This keeps ads honest and in line with platform rules."
+   ]
+  ]
+ },
+ "retail-shops": {
+  "overview": [
+   "Independent shops move fast. New stock arrives, seasonal ranges change, and the best items can sell out before you have had a chance to tell anyone about them. Taking photos, designing a post and writing a caption for each delivery is hard when you are also serving customers, managing orders and keeping the shop looking good.",
+   "Getting local people through the door takes constant effort. Many shoppers check a shop online before they visit, looking at opening hours, photos and what you sell. If your listing shows old hours, or the website says something different from the sign on the door, people may not bother. Keeping online details in step with the shop itself is one more job that is easy to miss.",
+   "We help you show off new stock quickly, keep your local listings accurate and stay in touch with regular customers. You approve everything before it goes out, and we work around the pace of your shop."
+  ],
+  "plan": [
+   {
+    "service": "social-media-images",
+    "h": "Product graphics for new stock",
+    "p": "Send us quick photos of new arrivals and we turn them into clean product posts, carousels, story frames and simple sale graphics in your colours. We tidy backgrounds and lighting where needed and check prices and names against what you send. You approve each batch before it is posted."
+   },
+   {
+    "service": "google-business-profile",
+    "h": "Local listings that bring people in",
+    "p": "We tidy your business profile on search and maps with accurate hours, photos of your shop front and interior, and the kinds of products you stock. We post regular updates about new arrivals and events, and keep holiday hours correct. We also check that your details match across the other directories we manage."
+   },
+   {
+    "service": "newsletters",
+    "h": "A newsletter for regulars",
+    "p": "We write and send a regular newsletter with new arrivals, events, seasonal ideas and any offers you choose to share. Regular customers like hearing about new stock first. We set up ways to sign up in store and online, and you approve each issue before it is sent."
+   },
+   {
+    "service": "social-media-videos",
+    "h": "Short videos that bring products to life",
+    "p": "We create short vertical videos from your clips and photos, such as unpacking new deliveries, styling ideas, quick product demonstrations or a walk round the shop. We add captions and music and send each video for your approval. Video is a good way to show texture, size and detail that a single photo cannot."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your products, customers and busy periods, then a plan for posts, listings and email.",
+   "Week 2: listings tidied and the first product graphics and videos sent for your approval.",
+   "Week 3: approved posts scheduled, newsletter sign-up set up and the first issue drafted.",
+   "Week 4: the newsletter goes out once you approve it, with a check-in on what to focus on next month."
+  ],
+  "faqs": [
+   [
+    "How fast can you turn new stock into posts?",
+    "We agree a turnaround with you at the start. Sending clear photos and key details, such as prices and sizes, as soon as stock arrives helps us move quickly."
+   ],
+   [
+    "Do I need professional product photos?",
+    "No. Good phone photos in decent light are usually enough. We tidy and crop them, and we can suggest a simple setup in your shop for consistent results."
+   ],
+   [
+    "Can you keep listings updated when I change my hours?",
+    "Yes. Tell us about changes, including holidays and special events, and we update the listings we manage and confirm when it is done."
+   ],
+   [
+    "How do I build a newsletter list from scratch?",
+    "We set up simple ways to sign up online and in store, such as a form on your website and a sign at the till. We also write a short welcome email so new subscribers hear from you straight away."
+   ]
+  ]
+ },
+ "ecommerce": {
+  "overview": [
+   "Running an online store means a lot of writing. Every product needs a title, a description, key details and often several variations. When you have hundreds of products, keeping that copy clear, consistent and accurate is a big job, and older listings easily fall behind.",
+   "Paid advertising adds another demand. Ads work best when you can test several images, videos and messages, but producing enough creative to test properly takes time and skills that small teams may not have. Customer service brings the same questions again and again: where is my order, how long is delivery, how do I return something. Each answer is simple, but answering them all by hand takes hours.",
+   "We help you write product copy at scale, produce ad creative in batches and answer routine order questions automatically. You approve copy and creative before it is used, and the assistant only shares information you have given it."
+  ],
+  "plan": [
+   {
+    "service": "copywriting",
+    "h": "Product copy at scale",
+    "p": "We write and rewrite product titles, descriptions and key details in a consistent voice, working from your product information. AI helps us draft quickly, and every description is checked by hand for accuracy, clarity and tone. We avoid claims you cannot back up and send copy to you in batches for approval before it goes into your store."
+   },
+   {
+    "service": "ad-creative",
+    "h": "Batches of ad creative to test",
+    "p": "We produce sets of ad images, short videos and copy variations for your products and offers, sized for each placement. Each batch tries different angles, such as the problem a product solves, who it is for or how it looks in use. You get ready-to-upload files, and we shape future batches around what you tell us is working."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for order and shipping questions",
+    "p": "We set up a chat assistant on your store that answers questions about delivery times, returns, sizing and product details, using only your published policies and information you approve. Where your systems allow, it can help customers check an order's status. Anything it cannot handle is passed to your team with the conversation attached."
+   },
+   {
+    "service": "newsletters",
+    "h": "Newsletters that bring customers back",
+    "p": "We write and send regular emails about new products, restocks, guides and any offers you choose to run. We also set up simple automated emails, such as a welcome series for new subscribers. You approve each campaign before it goes out, and we keep the design clear and easy to read on phones."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your products, customers and current processes, then a plan for copy, ads and support.",
+   "Week 2: a first batch of product copy and the assistant's answers drafted and sent for your approval.",
+   "Week 3: changes made, the first ad batch produced and the assistant tested with real customer questions.",
+   "Week 4: approved copy and the assistant go live, the first newsletter is sent once approved, and we check in."
+  ],
+  "faqs": [
+   [
+    "Can you write descriptions for a large catalogue?",
+    "Yes. We work in batches, starting with your most important products, and agree a format so every description is consistent. You approve each batch before it goes live."
+   ],
+   [
+    "How do you avoid errors in product details?",
+    "We work from the product information you provide and check sizes, materials and other details against it. Anything unclear is flagged to you rather than guessed."
+   ],
+   [
+    "Can the assistant process refunds or change orders?",
+    "We usually keep it to answering questions and passing requests to your team. If you want it to do more, we talk through what is safe and practical for your setup."
+   ],
+   [
+    "Do you manage our ad accounts?",
+    "We focus on producing the creative and hand over ready-to-upload files. If you need more help than that, we can talk it through in the first conversation."
+   ]
+  ]
+ },
+ "nonprofits": {
+  "overview": [
+   "Most nonprofits do a lot with a small team. The same few people handle programmes, fundraising, volunteers, reporting and communications, and there is rarely anyone whose only job is marketing. Communications get squeezed into the gaps, even though they matter for keeping supporters engaged and reaching the people you serve.",
+   "Supporters want to know what their time and money make possible. Regular updates keep them connected, but writing a newsletter and keeping social accounts active takes time that could go to the mission itself. Many organisations also serve communities that speak several languages, and making information available to everyone is part of the work, not an extra.",
+   "We help you keep supporters updated, keep a steady social presence and reach people in the languages they speak, sized to the time your team actually has. You approve everything before it goes out, and we keep stories respectful of the people you work with."
+  ],
+  "plan": [
+   {
+    "service": "newsletters",
+    "h": "Regular supporter newsletters",
+    "p": "We write and send a regular newsletter with programme updates, stories you are happy to share, volunteer news and upcoming events. We work from short notes or voice memos, so your team does not need to write the first draft. You approve each issue, and we set up a simple welcome email for new supporters."
+   },
+   {
+    "service": "social-media-management",
+    "h": "Social content sized for a small team",
+    "p": "We plan a realistic monthly calendar with updates, event reminders, thank-yous and stories. We write the captions and schedule posts across your accounts, and you approve the month in one sitting. Stories about people you support only use names, images and details that those people have agreed to share."
+   },
+   {
+    "service": "translation",
+    "h": "Information in the languages your community speaks",
+    "p": "We translate newsletters, web pages, flyers and posts into the languages you need. AI translation gives a fast first draft, and each version is reviewed for meaning, tone and local wording. Where community members or volunteers can check translations, we build that review into the process."
+   },
+   {
+    "service": "social-media-images",
+    "h": "Graphics that keep your message clear",
+    "p": "We design social graphics, event posters, quote cards and simple infographics in your colours. Where you share figures, we use only the numbers you provide and check them carefully. Every design is sent to you for approval before it is used."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your mission, audiences, languages and how much time your team has, then a plan.",
+   "Week 2: a first newsletter draft, a month of posts and any translations sent for your approval.",
+   "Week 3: changes made from your feedback, approved posts scheduled and graphics finalised.",
+   "Week 4: the newsletter goes out once approved, with a check-in to agree what to keep and what to change."
+  ],
+  "faqs": [
+   [
+    "We have very little time. Can this still work?",
+    "Yes. We plan around the time you have, often a short monthly call and a quick approval of drafts. We can work from rough notes, photos and voice memos."
+   ],
+   [
+    "How do you handle stories about the people we serve?",
+    "We only use names, images and details that people have agreed to share, and we follow your organisation's own policies. When in doubt, we leave details out and check with you."
+   ],
+   [
+    "Can volunteers help check translations?",
+    "Yes. We can send translated drafts to a volunteer or community member you trust for a final check before they are published."
+   ],
+   [
+    "Can you help with other writing, such as funding applications?",
+    "This page covers newsletters, social content and translation. If you need help with other writing, mention it in the first conversation and we will tell you honestly whether it is something we can do."
+   ]
+  ]
+ },
+ "coaches-and-consultants": {
+  "overview": [
+   "As a coach or consultant, you are the product and the marketing team at the same time. Your days go on client sessions, preparation and delivery, and the work that brings in new clients has to fit around them. It is easy to go quiet online for weeks, then try to catch up all at once.",
+   "You have plenty of expertise, but turning it into regular content is a different skill. Ideas stay in your head or in session notes rather than becoming posts, videos or emails. When enquiries do come in, they arrive by email, social messages and forms, and replying promptly to each one is hard when you are fully booked. An enquiry that waits a week can easily go cold.",
+   "We help you turn your own ideas into regular content, keep in touch with your audience through a newsletter and follow up with enquiries automatically. Everything is built from what you know and approved by you before it is shared."
+  ],
+  "plan": [
+   {
+    "service": "social-media-videos",
+    "h": "Videos built from your own ideas",
+    "p": "We help you turn your ideas into short vertical videos. You can record quick talking clips on your phone, or send voice notes that we turn into scripts. We edit, add captions and create versions for each platform. We never invent views or claims on your behalf, and you approve every video before it goes out."
+   },
+   {
+    "service": "newsletters",
+    "h": "A newsletter that shows how you think",
+    "p": "We help you write and send a regular newsletter built from your own thinking, such as a lesson from your work, a question clients often ask or a simple framework you use. We draft from short notes or recordings, and you approve each issue. Over time, it becomes a place where people get to know you before they book."
+   },
+   {
+    "service": "automation",
+    "h": "Follow-ups so enquiries do not go cold",
+    "p": "We gather enquiries from your forms and inboxes into one place and set up automatic replies and follow-ups in your voice. People get a prompt response with next steps, such as a booking link, and gentle reminders if they do not reply. You can step in at any point, and follow-ups stop when someone responds."
+   },
+   {
+    "service": "copywriting",
+    "h": "Clear pages and offers",
+    "p": "We write or rewrite your website pages, service descriptions, sales emails and proposals so they explain clearly who you help and how you work. We avoid exaggerated promises and use only results and testimonials you can show are real. You approve every word before it is used."
+   }
+  ],
+  "month": [
+   "Week 1: a call to hear how you work, who you help and the ideas you keep coming back to, then a plan.",
+   "Week 2: scripts, a first newsletter and enquiry follow-up messages drafted from your notes and sent for approval.",
+   "Week 3: first videos edited, follow-ups tested and page copy drafted for your review.",
+   "Week 4: approved content and follow-ups go live, with a check-in to plan next month's topics."
+  ],
+  "faqs": [
+   [
+    "I do not like being on camera. Can I still use video?",
+    "Yes. We can make videos from voiceovers, text on screen, slides or simple visuals. Many people get more comfortable over time, but you set the pace."
+   ],
+   [
+    "Will the content sound like me?",
+    "That is the aim. We start from your own words, recordings and notes, and you can change anything that does not sound right. The more feedback you give early on, the closer we get."
+   ],
+   [
+    "How much of my time does this need?",
+    "Usually a short call or a few voice notes for ideas, plus time to review drafts. We agree a rhythm in the first month that fits your schedule."
+   ],
+   [
+    "Can you use client testimonials?",
+    "Only real ones that clients have agreed to share. We do not write or invent testimonials, and we check with you before using any quote."
+   ]
+  ]
+ },
+ "photographers": {
+  "overview": [
+   "Photographers and creatives often have striking work but a website that is hard to keep updated. Adding a new project means wrestling with a site builder, resizing images and rewriting pages, so the portfolio falls behind. Potential clients see older work, or a site that loads slowly because the images were never optimised.",
+   "Enquiries arrive from everywhere: email, social messages, contact forms and messaging apps. Keeping track of who asked what, when you replied and which dates are held can get messy, and a good lead can slip through. Writing is another gap. Captions, project descriptions and about pages take time, and many creatives would rather let the pictures speak.",
+   "We give you a clean portfolio that is easy to update, a single place for enquiries and captions written to suit your work. You keep full control over which images are shown and how your work is described."
+  ],
+  "plan": [
+   {
+    "service": "websites",
+    "h": "A clean portfolio website",
+    "p": "We design and build a fast portfolio website that puts your images first, with galleries that load quickly and look good on any screen. We optimise images carefully so they stay sharp, and write clear pages about your services and how to book. Adding new projects is kept simple, and you own the site."
+   },
+   {
+    "service": "automation",
+    "h": "A single enquiry flow",
+    "p": "We bring enquiries from your forms and inboxes into one place, with automatic replies that confirm receipt and set expectations. We can add simple steps, such as asking for the date, location and type of shoot, and reminders for you to follow up. You stay in control of every reply that matters."
+   },
+   {
+    "service": "social-media-management",
+    "h": "Captions written for your work",
+    "p": "We plan a monthly calendar around your projects and write captions that describe the work, the story behind it and how people can book. We schedule posts across your accounts and send the whole month to you for approval. We only post images you have the right to share and that clients have agreed to show."
+   },
+   {
+    "service": "branding",
+    "h": "A brand that frames your work",
+    "p": "We create or refresh your logo, choose colours and fonts that let your images stand out, and put together templates for social posts, price guides and documents. The aim is a quiet, consistent frame around your work. Final logo files are clean vector files that you own."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your work, your clients and how enquiries come in, then a plan.",
+   "Week 2: website structure, enquiry flow and brand directions drafted and sent for your feedback.",
+   "Week 3: gallery pages built, enquiry replies tested and the first month of captions sent for approval.",
+   "Week 4: approved work goes live, with a check-in on how enquiries are flowing and what to refine."
+  ],
+  "faqs": [
+   [
+    "Will my images lose quality on the website?",
+    "We size and compress images carefully so pages load quickly while still looking sharp. We test them on real screens and adjust anything that looks off to you."
+   ],
+   [
+    "Can I update the portfolio myself?",
+    "Yes. We set up the site so adding a new project is straightforward, and we show you how. If you prefer, we can make updates for you."
+   ],
+   [
+    "How do you handle client permission for images?",
+    "We only post images you confirm you have the right to share. If a client has asked for their images to stay private, we leave them out."
+   ],
+   [
+    "Do I need a new logo?",
+    "Not necessarily. If your current logo works, we can build a simple kit around it. If it is holding you back, we can explore new directions together."
+   ]
+  ]
+ },
+ "auto-repair": {
+  "overview": [
+   "In an auto repair shop, the phone rings at the worst moments. Your hands are under a car, a part is half fitted, and someone wants to know whether their vehicle is ready or whether you can fit them in tomorrow. Stopping to answer slows the job, but missed calls mean lost bookings and frustrated customers.",
+   "Explaining repairs is another challenge. Customers want to understand what is wrong, what it will cost and why, without technical language that leaves them confused or suspicious. Clear communication builds trust. Reviews matter too, because many drivers choose a garage based on what others say. When reviews pile up without replies, it can look as if nobody is listening.",
+   "We set up a receptionist that handles bookings and status questions, help you reply to reviews, keep your listings accurate and automate routine updates. You approve what goes out, and anything about specific repairs or prices comes from you."
+  ],
+  "plan": [
+   {
+    "service": "ai-receptionist",
+    "h": "Bookings and status questions answered",
+    "p": "An AI receptionist answers your line in your business name, books routine services into your diary where possible and answers common questions about hours, location and the services you offer. For status updates, it can share information your team has recorded, or take a message for a call back. It does not diagnose faults or quote for repairs, and you get a summary of every call."
+   },
+   {
+    "service": "review-management",
+    "h": "Replies to every review",
+    "p": "We draft replies to new reviews in your voice, thanking customers and responding calmly to complaints. Anything that involves a dispute about a repair or a price is flagged to you first. We also set up a simple message after each job that invites customers to leave a review."
+   },
+   {
+    "service": "google-business-profile",
+    "h": "Accurate local listings",
+    "p": "We tidy your business profile on search and maps with correct hours, services, photos of your workshop and team, and your booking details. We keep your information consistent across the other directories we manage, and update everything together when something changes."
+   },
+   {
+    "service": "automation",
+    "h": "Clear updates without extra calls",
+    "p": "We set up automated messages for common moments, such as booking confirmations, reminders before an appointment and a note when a vehicle is ready to collect. Explanations of work and quotes still come from your team, but we can create simple templates that help you explain repairs in plain language."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your services, booking process and the questions customers ask most, then a plan.",
+   "Week 2: receptionist script, message templates and listing updates drafted and sent for your approval.",
+   "Week 3: test calls and messages run, review replies started and listings corrected.",
+   "Week 4: the approved setup goes live, with a check-in to review real calls and adjust."
+  ],
+  "faqs": [
+   [
+    "Can the receptionist tell customers what is wrong with their car?",
+    "No. It handles bookings, general questions and messages. Any explanation of faults, repairs or prices comes from your team."
+   ],
+   [
+    "How does it answer status questions?",
+    "If your team records job status somewhere it can read, it can share that update. Otherwise it takes a message and lets the customer know someone will call back."
+   ],
+   [
+    "Can you help us explain quotes more clearly?",
+    "We can write plain-language templates for common repairs that your team fills in and adjusts. The technical details and prices always come from you."
+   ],
+   [
+    "What if a review accuses us of overcharging?",
+    "We draft a calm, factual reply and send it to you first. We never share private details about a customer's job, and the final decision on the reply is yours."
+   ]
+  ]
+ },
+ "veterinary": {
+  "overview": [
+   "Veterinary clinics take calls all day long. Many are routine: opening hours, booking a vaccination, repeat prescription requests, what to bring to an appointment. Each call takes time from a team that is also checking in pets, supporting worried owners and keeping the day running.",
+   "Reminders and follow-ups matter a great deal, from vaccination dates to check-ups after a procedure, but sending them by hand is easy to fall behind on. Tone matters in everything you send. Owners are often anxious, and every message, whether a reminder, a reply to a review or a social post, needs to feel caring and calm.",
+   "We help you handle routine calls, automate reminders and reply to reviews with warmth. We do not give veterinary advice. The receptionist works from information you approve, urgent calls are forwarded according to your rules, and you review content before it is published."
+  ],
+  "plan": [
+   {
+    "service": "ai-receptionist",
+    "h": "Routine calls handled, urgent ones forwarded",
+    "p": "An AI receptionist answers calls in your clinic's name, handles routine questions, books standard appointments where your system allows and takes repeat prescription requests as messages for your team. If a caller describes something that sounds urgent, it forwards the call or gives your emergency contact details, following rules you set. It does not give veterinary advice, and you get a summary of each call."
+   },
+   {
+    "service": "automation",
+    "h": "Reminders and follow-ups that run on their own",
+    "p": "We set up automated reminders for appointments, vaccinations and check-ups, and follow-up messages after visits, using wording you approve. Messages are timed to suit your clinic and can stop once an appointment is booked. Everything is tested with you before it goes live."
+   },
+   {
+    "service": "review-management",
+    "h": "Warm review replies",
+    "p": "We draft replies to new reviews in a caring, professional tone. Replies never share details of a pet's treatment. Reviews about difficult experiences, including the loss of a pet, are flagged to you so you can decide how to respond. We also set up a simple way to invite owners to share feedback."
+   },
+   {
+    "service": "social-media-management",
+    "h": "A caring presence online",
+    "p": "We plan a monthly calendar with team introductions, clinic news, seasonal reminders and photos of patients whose owners have agreed to share them. We write captions in a warm, calm voice and schedule posts across your accounts. Any health information is general and checked by your team before it goes out."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your clinic, common calls and your rules for urgent calls, then a plan.",
+   "Week 2: receptionist script, reminder wording and first posts drafted and sent for your approval.",
+   "Week 3: test calls including urgent scenarios, reminders tested and review replies started.",
+   "Week 4: the approved setup goes live, with a check-in to review real calls and refine the tone."
+  ],
+  "faqs": [
+   [
+    "Will the receptionist give advice about a pet's health?",
+    "No. It handles routine questions and bookings. If a caller describes symptoms or an emergency, it follows your rules, forwarding the call or giving your emergency contact details."
+   ],
+   [
+    "How do you make sure messages feel caring?",
+    "We agree a tone with you at the start and write every template to match it. You approve the wording, and we adjust it based on feedback from your team."
+   ],
+   [
+    "Can reminders work with our practice software?",
+    "Often, yes. We look at what you use and connect where possible. If a direct connection is not available, we suggest a simple alternative and explain it before building anything."
+   ],
+   [
+    "How do you handle reviews about a pet that has died?",
+    "With care. We flag these to you and, if you want, draft a gentle reply for you to adjust. We never mention treatment details in public replies."
+   ]
+  ]
+ },
+ "property-management": {
+  "overview": [
+   "Property managers deal with questions at all hours. Tenants want to know when rent is due, how to report a problem, what the rules are for bins or parking, and when someone will fix the heating. Many of these questions are routine, but they arrive in the evening and at weekends as often as during office hours.",
+   "Maintenance requests come in by phone, email, text and social messages, and pulling them into one place is a job in itself. Requests get missed or duplicated, and tenants may chase several times. Empty units add pressure, because every vacant week costs money and listings need clear photos and descriptions fast. Housing advertising also has rules about how units are described and who ads are shown to.",
+   "We help you answer routine questions, gather maintenance requests in one place and produce listing content quickly. We do not give legal or financial advice. Assistants share only information you approve, you review listings before they go live, and we keep to the platform rules and the general fair housing rules that apply to housing ads."
+  ],
+  "plan": [
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for tenant questions",
+    "p": "We set up a chat assistant that answers routine tenant questions, such as how to report a repair, rent payment options, building rules and contact details, using only information you approve. It treats every enquiry consistently. For emergencies such as a gas smell or flooding, it gives the emergency instructions and contacts you have set. Anything about disputes, leases or legal matters is passed to your team."
+   },
+   {
+    "service": "automation",
+    "h": "Maintenance requests in one place",
+    "p": "We set up a simple request form and connect your channels so maintenance requests arrive in one list with the details you need, such as the unit, the issue and photos. Tenants get an automatic confirmation, and your team or contractors can be notified based on rules you set. You keep control over who is sent where."
+   },
+   {
+    "service": "social-media-images",
+    "h": "Listing graphics that help fill units",
+    "p": "We turn your unit photos into clear listing graphics, carousels and announcement posts. Descriptions focus on the property and its features, and we avoid wording about who should or should not live there. Every listing is checked against the details you provide and approved by you before it is posted."
+   },
+   {
+    "service": "websites",
+    "h": "A website for tenants and applicants",
+    "p": "We build a clear website with available units, how to apply, tenant information and how to report a repair. It works well on phones and makes the most common tasks easy to find. You approve all content, and we can keep listings updated as units are let."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your properties, tenant questions and how maintenance currently works, then a plan.",
+   "Week 2: assistant answers, request form and first listing graphics drafted and sent for your approval.",
+   "Week 3: changes made, and the assistant and request flow tested with sample questions and requests.",
+   "Week 4: the approved setup goes live, with a check-in to review real requests and adjust the rules."
+  ],
+  "faqs": [
+   [
+    "Can the assistant handle emergencies?",
+    "It can recognise common emergency questions and give the instructions and contact numbers you approve. It does not replace your emergency process, and urgent issues are passed straight to the people you choose."
+   ],
+   [
+    "Will the assistant answer questions about leases or evictions?",
+    "No. Questions about leases, disputes or legal matters are passed to your team. The assistant sticks to practical information you have approved."
+   ],
+   [
+    "How do you keep listings within housing rules?",
+    "We describe the property and its features and avoid wording that refers to who should live there. You approve every listing, and you remain responsible for tenant screening and ad targeting settings."
+   ],
+   [
+    "Do we need new software for maintenance requests?",
+    "Not always. We start with what you use and connect it where possible. If a new tool would help, we explain the options and leave the decision to you."
+   ]
+  ]
+ },
+ "hotels-and-rentals": {
+  "overview": [
+   "Hotels and short-term rentals welcome guests from all over the world, and those guests have questions at every hour. How do I check in? Is there parking? What is the wifi password? Where can I eat nearby? Many questions arrive in languages other than your own, and answering them quickly makes a big difference to how a stay feels.",
+   "Reviews are spread across several platforms, and each one affects how many people book. Replying to every review takes time, especially when you want each reply to feel personal. Your listings also do much of the selling. Photos and descriptions need to show what makes the stay special, and they need to be accurate so guests arrive with the right expectations.",
+   "We help you answer guest questions in many languages, reply to reviews across platforms and write listing copy that sells the stay honestly. You approve everything, and assistants only share information you have given them."
+  ],
+  "plan": [
+   {
+    "service": "ai-assistants",
+    "h": "A multilingual guest assistant",
+    "p": "We set up a chat assistant that answers guest questions about check-in, facilities, house rules, local tips and directions, using information you approve. It can reply in the guest's language and pass anything it cannot handle to you or your team. Access codes and other private details are only shared in the way you decide is safe."
+   },
+   {
+    "service": "translation",
+    "h": "Guest information in many languages",
+    "p": "We translate welcome guides, house rules, check-in instructions, website pages and listing descriptions into the languages your guests speak. AI translation gives a fast first draft, and each version is reviewed for accuracy and natural wording, so instructions are clear when guests need them."
+   },
+   {
+    "service": "review-management",
+    "h": "Review replies across platforms",
+    "p": "We draft replies to new reviews across the platforms you use, in your voice and in the reviewer's language where helpful. We thank guests for the specific things they mention and respond calmly to complaints. Anything that needs a decision, such as a refund request, is flagged to you."
+   },
+   {
+    "service": "copywriting",
+    "h": "Listing copy that sells the stay",
+    "p": "We write and refresh listing descriptions, room details and website pages so they show what makes your place special, from the view to the cafes nearby. We stay accurate about sizes, facilities and location, so guests arrive with the right expectations. You approve every listing before it is updated."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your property, guests, platforms and languages, then a plan.",
+   "Week 2: assistant answers, listing copy and first translations drafted and sent for your approval.",
+   "Week 3: changes made, the assistant tested with sample guest questions and review replies started.",
+   "Week 4: the approved setup goes live, with a check-in to review guest conversations and adjust."
+  ],
+  "faqs": [
+   [
+    "Which languages can you cover?",
+    "We work in many common languages. We agree the list with you based on where your guests come from, and every translation is reviewed before it is used."
+   ],
+   [
+    "Can the assistant share door codes?",
+    "Only if you decide that is safe, and only in the way you choose. Many hosts prefer to send access details through their booking platform or directly, and we can set the assistant to point guests there."
+   ],
+   [
+    "Do you reply to reviews on every platform?",
+    "We draft replies for the platforms you use, then either send them to you to post or post them for you, depending on what you prefer and what each platform allows."
+   ],
+   [
+    "Will you change my listing photos?",
+    "We can suggest which photos to lead with and how to describe each room. We do not alter photos in ways that would misrepresent the property."
+   ]
+  ]
+ },
+ "event-planners": {
+  "overview": [
+   "Event planners work to hard deadlines. Every event needs announcing, promoting and reminding, and the content has to be ready well before the date. When you are running several events at once, keeping promotion on schedule while also handling venues, suppliers and clients is a real stretch.",
+   "Guests ask the same logistics questions every time: where to park, what to wear, when the doors open, whether there is step-free access. Answering each one by hand takes time in the busiest weeks. There is also the challenge of making each event look different. If every poster and video follows the same pattern, events start to blur together, and guests may not notice that something new is happening.",
+   "We help you promote each event on a schedule, answer logistics questions automatically and stay in touch with past guests. You approve everything before it goes out, and each event gets its own look."
+  ],
+  "plan": [
+   {
+    "service": "social-media-images",
+    "h": "Event graphics on a schedule",
+    "p": "We design announcement posts, countdown graphics, speaker or performer cards and reminder frames for each event, giving each one its own look while staying within your brand. We plan a posting schedule that runs up to the date and check every date, time and location against what you send. You approve each set before it is used."
+   },
+   {
+    "service": "social-media-videos",
+    "h": "Videos that build excitement",
+    "p": "We turn venue photos, clips from past events and supplier footage into short vertical videos for announcements, reminders and highlights. We add captions and music, and send each video for approval. Footage of guests is only used where they have agreed to appear."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for logistics questions",
+    "p": "We set up a chat assistant on your event pages that answers questions about times, location, parking, access, dress code and tickets, using only the details you approve for each event. It can pass unusual questions to you. When details change, we update its answers so guests get the latest information."
+   },
+   {
+    "service": "newsletters",
+    "h": "Newsletters for past guests",
+    "p": "We write and send newsletters to past guests and subscribers with upcoming events, highlights and early booking news. Keeping in touch makes it easier to fill the next event. We set up sign-up forms and a welcome email, and you approve each issue before it is sent."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your upcoming events, audiences and brand, then a promotion plan with dates.",
+   "Week 2: first graphics, videos and assistant answers drafted and sent for your approval.",
+   "Week 3: approved content scheduled, the assistant tested with sample questions and a newsletter drafted.",
+   "Week 4: everything you have approved is live, with a check-in to plan promotion for the next event."
+  ],
+  "faqs": [
+   [
+    "How far ahead do you need event details?",
+    "The earlier the better. We agree a timeline with you at the start, based on how long you want to promote each event and what content it needs."
+   ],
+   [
+    "Can each event have its own style?",
+    "Yes. We create a look for each event, such as colours, imagery and type, while keeping your logo and overall brand consistent."
+   ],
+   [
+    "What happens if event details change?",
+    "Tell us straight away and we update scheduled posts and the assistant's answers. We confirm once the changes are made."
+   ],
+   [
+    "Can you use photos from past events?",
+    "Yes, if you have the right to use them and the guests who appear have agreed. We can help you set up a simple consent note for future events."
+   ]
+  ]
+ },
+ "schools-and-tutors": {
+  "overview": [
+   "Schools, tutoring centres and independent tutors spend a lot of time on parent communication. Questions about schedules, fees, term dates, enrolment and what to bring come in constantly, often all at the same time of year. Answering each one by hand takes time away from teaching and planning, and the same answer often has to be given many times in a single week. Small teams and independent tutors feel this most, because there is no office to pass questions to.",
+   "Many families speak different languages at home, and important information needs to reach everyone clearly. Translating letters, forms and updates often falls to whoever has a spare moment. You also want to show what students achieve and what makes your teaching special, but sharing that well takes time and care, especially where children are involved.",
+   "We help you send clear parent newsletters, translate key information and answer routine questions automatically. You approve everything before it goes out, and we take extra care with anything involving children, following your own safeguarding and consent policies."
+  ],
+  "plan": [
+   {
+    "service": "newsletters",
+    "h": "Clear parent newsletters",
+    "p": "We write and send regular newsletters with term dates, upcoming events, reminders and news you want to share. We keep them short, easy to read on a phone and organised so key dates stand out. You approve each issue, and student names or photos are only used where you have consent."
+   },
+   {
+    "service": "translation",
+    "h": "Information in families' languages",
+    "p": "We translate newsletters, enrolment information, letters and web pages into the languages your families speak. AI translation gives a fast first draft, and each version is reviewed for accuracy and clear wording. Where staff or parent volunteers can check translations, we include that step."
+   },
+   {
+    "service": "ai-assistants",
+    "h": "An assistant for routine questions",
+    "p": "We set up a chat assistant on your website that answers routine questions about schedules, published fees, enrolment steps and term dates, using only information you approve. It can answer in several languages and pass anything else to your team. It does not discuss individual students, and anything about grades, behaviour or wellbeing goes straight to the right person on your team."
+   },
+   {
+    "service": "websites",
+    "h": "A website that helps families find answers",
+    "p": "We build or refresh a clear website with your programmes, schedules, fees, how to enrol and how to get in touch. We make key information easy to find on a phone and can set up pages in more than one language. You approve all content, and we can keep it updated each term."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your programmes, families, languages and consent policies, then a plan.",
+   "Week 2: a first newsletter, assistant answers and translations drafted and sent for your approval.",
+   "Week 3: changes made, the assistant tested with real parent questions and website updates drafted.",
+   "Week 4: approved work goes live, with a check-in to plan communication for the next term."
+  ],
+  "faqs": [
+   [
+    "How do you handle photos of children?",
+    "We only use images and names you confirm have consent, in line with your own policies. If there is any doubt, we leave them out."
+   ],
+   [
+    "Can the assistant answer questions about a specific child?",
+    "No. It handles general questions about schedules, fees and enrolment. Anything about an individual student is passed to your team."
+   ],
+   [
+    "Which languages can you translate into?",
+    "We work with many common languages and agree the list with you based on your families. Every translation is reviewed before it is sent or published."
+   ],
+   [
+    "Can you work around the school calendar?",
+    "Yes. We plan communication around your term dates and busy periods, and we can prepare content ahead of holidays."
+   ]
+  ]
+ },
+ "faith-communities": {
+  "overview": [
+   "Faith communities often run on the goodwill of volunteers. The same people help with services, events, outreach, childcare and administration, and communications tend to fall to whoever has a little time left. Keeping members informed about services, events and community news can feel like a task that never ends.",
+   "Many newcomers look online before they visit for the first time. They want to know when services are held, what to expect, whether families are welcome and how to find the building. If the website is out of date or hard to use, they may not come at all. In multilingual communities, sharing information in more than one language helps everyone feel included.",
+   "We help you share weekly news simply, welcome newcomers with a clear website and translate key information for your community. You approve everything before it goes out, and we keep the tone respectful of your traditions and values."
+  ],
+  "plan": [
+   {
+    "service": "newsletters",
+    "h": "Simple weekly newsletters",
+    "p": "We write and send a regular newsletter with service times, events, community news and anything else you want members to know. We work from short notes, so volunteers do not need to write the first draft. You approve each issue before it is sent, and we keep the layout simple and easy to read on any device."
+   },
+   {
+    "service": "social-media-management",
+    "h": "Simple weekly posts",
+    "p": "We plan a small, steady calendar of posts about services, events, volunteering and community life. We write captions in a tone that suits your community and schedule posts across your accounts. You approve the month in one go, and photos of members are only used where people have agreed."
+   },
+   {
+    "service": "websites",
+    "h": "A welcoming website",
+    "p": "We build or refresh a website that answers newcomers' questions: service times, location, parking, accessibility, what to expect and who to contact. It is easy to update and works well on phones. You approve all wording, and we take care to describe your community in your own words."
+   },
+   {
+    "service": "translation",
+    "h": "Information for multilingual communities",
+    "p": "We translate newsletters, web pages, event notices and welcome information into the languages your community speaks. AI translation gives a fast first draft, and each version is reviewed for accuracy and respectful wording. Where members can check translations, especially of religious terms, we build that into the process."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your community, services, languages and volunteers, then a plan.",
+   "Week 2: a first newsletter, a month of posts and website changes drafted and sent for your approval.",
+   "Week 3: changes made from your feedback, approved posts scheduled and translations reviewed.",
+   "Week 4: approved work goes live, with a check-in to agree a weekly rhythm that suits your volunteers."
+  ],
+  "faqs": [
+   [
+    "We rely on volunteers. Who approves content?",
+    "Whoever you choose. We can send drafts to one person or a small group, and we keep the approval step quick so it fits around other commitments."
+   ],
+   [
+    "Will you understand our traditions?",
+    "We ask questions, listen carefully and use your own words for your beliefs and practices. You review everything, and we correct anything that does not sound right."
+   ],
+   [
+    "How are religious terms handled in translation?",
+    "Carefully. We keep a list of the terms you prefer and ask a member of your community to check translations of religious language before they are published."
+   ],
+   [
+    "Can you include photos of members?",
+    "Only where people have agreed to be shown. We can suggest a simple way to ask for consent at events."
+   ]
+  ]
+ },
+ "startups": {
+  "overview": [
+   "Startups need to look credible early, often before the product is finished. Investors, first customers, partners and future hires judge you on your name, logo, website and even how your emails arrive. A polished presence helps people take you seriously, but building it can pull time away from the product itself.",
+   "Most early teams have no marketing hire. Founders write the website copy late at night, design the logo themselves and set up email in a hurry, sometimes without the security records that keep messages out of spam. You also need to learn quickly which messages connect with people, which means testing different angles in ads and on your site, and that takes creative work most small teams cannot spare.",
+   "We help you launch with a brand kit, a clear website, business email set up properly and ad creative to test early. You stay in control of the message, and we avoid claims about your product that you cannot back up."
+  ],
+  "plan": [
+   {
+    "service": "branding",
+    "h": "A brand kit ready for launch",
+    "p": "We design a logo and put together a practical brand kit with colours, fonts, logo files for every use and templates for slides, social posts and documents. AI helps us explore more directions early, and final logos are clean vector files you own. The aim is a look you can grow into, not one you will need to replace in a few months."
+   },
+   {
+    "service": "websites",
+    "h": "A launch website that explains what you do",
+    "p": "We plan, write and build a launch website that explains clearly what you do, who it is for and what to do next, whether that is joining a waiting list, booking a demo or buying. It loads quickly, works on phones and is easy to change as your message develops. You own the site and control the hosting."
+   },
+   {
+    "service": "business-email",
+    "h": "Business email set up properly",
+    "p": "We set up email on your domain with the security records configured properly, so your messages are more likely to reach inboxes and harder to imitate. We add shared addresses for things like general enquiries and support, plus signatures and basic filters, so you look professional from the first message."
+   },
+   {
+    "service": "ad-creative",
+    "h": "Ad creative to test messages early",
+    "p": "We produce small batches of ad images, short videos and copy variations, each testing a different angle, such as the problem you solve, who it is for or a key feature. Files are sized for each placement and ready to upload. You choose which to run, and we shape the next batch around what you learn."
+   }
+  ],
+  "month": [
+   "Week 1: a call about your product, audience and launch timeline, then a plan.",
+   "Week 2: brand directions, website structure and an email setup plan sent for your feedback.",
+   "Week 3: the chosen brand direction refined, website pages drafted and email configured and tested.",
+   "Week 4: the approved website and brand kit delivered, the first ad batch prepared, and a check-in on next steps."
+  ],
+  "faqs": [
+   [
+    "We might change our name or product. Is it too early for branding?",
+    "Not usually. A simple brand kit can be updated as you change. We focus on a flexible foundation rather than an expensive identity you might outgrow."
+   ],
+   [
+    "Can we edit the website ourselves?",
+    "Yes. We build it so your team can update text and pages easily, and we show you how. Your message will change as you learn, and the site should keep up."
+   ],
+   [
+    "Why does email setup matter?",
+    "Without the right security records, emails from a new domain are more likely to land in spam and easier for others to impersonate. Setting it up properly from the start avoids problems later."
+   ],
+   [
+    "Do you run the ads?",
+    "We produce the creative and hand over ready-to-upload files. If you need more than that, we can talk it through in the first conversation."
+   ]
+  ]
+ }
+}

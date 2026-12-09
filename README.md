@@ -13,6 +13,7 @@ All HTML is generated. Edit the data or templates in `tools/`, then run:
     cd tools && python3 site.py ..
 
 - `tools/data_services.py`, `data_more.py` (industries, careers), `data_guides.py`, `data_glossary.py`: content
+- `tools/deep/*.json`: the longer write-ups for guides, glossary terms, industries and careers. A page uses its entry when one exists and falls back to the short version otherwise
 - `tools/site.py`: page templates; `tools/pages_static.py`: about, pricing, contact, FAQ, legal, brand
 - `tools/base.css`, `extra_css.txt`, `site.css`: combined into `assets/style.css`
 - `assets/site.js`: hero illustration, cookie banner, contact form (opens email), copy button
