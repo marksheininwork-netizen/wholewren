@@ -209,3 +209,51 @@ h1,h2,h3{letter-spacing:-.01em}
 .logos img.wide{height:auto;width:100%;max-width:260px}
 .logos img.sq{height:96px;width:96px}
 .logos figcaption a{font-size:13px}
+
+/* Wholewren: warm, welcoming and unmistakably bird-led */
+:root{color-scheme:light;--bg:#fffdf8;--ink:#29251f;--soft:#72685d;--moss:#303b31;--moss2:#43523f;--moss3:#a05635;--brown:#a05635;--brown2:#46523f;--berry:#a05635;--panel:#f7f2e8;--line:#e6ddce;--ph:#f3e8d6;--phink:#6b3520}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+body{font-size:16px;line-height:1.68}
+.wrap{max-width:1320px}
+nav.top{background:#303b31;padding-block:14px;box-shadow:0 6px 24px rgba(34,39,30,.12)}
+nav.top .wrap{gap:26px}
+nav.top .links{gap:8px}
+nav.top .links a{padding:10px 12px;border-radius:999px;opacity:1;color:#f8f3e8;font-size:14px}
+nav.top .links a:hover,nav.top .links a[aria-current=page]{background:rgba(255,255,255,.12);text-decoration:none}
+.mark.logo img{height:34px}
+.tel{background:#c46f49;color:#fff;box-shadow:0 5px 14px rgba(91,50,32,.18)}
+.tel:hover{background:#a05635}
+.hero{background:#f4ead9;color:#29251f;padding-top:clamp(54px,8vw,104px);position:relative;overflow:hidden}
+.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:30px 7vw;align-items:center;position:relative;z-index:1}
+.hero h1{max-width:11ch;font-size:clamp(50px,7.6vw,98px);line-height:.98;letter-spacing:-.055em}
+.hero h1 em{color:#a05635;font-style:normal}
+.hero .kicker{color:#86502f;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.hero .lede{color:#65594d;font-size:clamp(17px,1.5vw,20px);line-height:1.65;max-width:39em}
+.hero .scene{height:clamp(280px,38vw,480px);margin:32px auto 0;max-width:1100px;border-radius:26px 26px 0 0;filter:drop-shadow(0 16px 18px rgba(66,40,27,.08))}
+.hero .cta{gap:14px;margin-top:30px}
+.hero .btn{border-color:#303b31;background:#303b31;color:#fff}
+.hero .btn:hover{background:#43523f}
+.hero .tel{min-height:52px}
+.band{padding-block:clamp(56px,7vw,100px)}
+.head{align-items:end}
+.head h2,.band .wrap>h2{max-width:20ch}
+.grid3{gap:18px;margin-top:30px}
+.card{border-radius:20px;background:#fff;border-color:#eee5d8;padding:26px;box-shadow:0 5px 22px rgba(45,38,29,.035)}
+.card.link:hover{border-color:#c46f49;transform:translateY(-4px);box-shadow:0 14px 34px rgba(69,54,37,.11)}
+.card h3{line-height:1.2}
+.card .go{color:#a05635}
+.kicker2{margin:0 0 10px;color:#a05635;text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:700}
+.steps{background:#46523f}
+.steps li{border-color:rgba(255,255,255,.42)}
+.chip{background:#fff;border-color:#e8dfd2;transition:all .18s ease}
+.chip:hover{background:#f4ead9;border-color:#bd7a54}
+.page-hero{background:#303b31}
+.crumbs{background:#faf7f0}
+.closing{background:#f4ead9}
+.closing .btn.ghost{border-color:#303b31;color:#303b31}
+footer{background:#303b31}
+.cookie{box-shadow:0 18px 48px rgba(26,30,24,.24)}
+.menu summary{border-color:rgba(255,255,255,.55)}
+@media(max-width:1020px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.hero h1{max-width:13ch}.hero .scene{height:340px}}
+@media(max-width:600px){.hero .scene{height:250px;border-radius:18px 18px 0 0}.hero h1{font-size:clamp(48px,14vw,72px)}}
+@media(prefers-reduced-motion:reduce){.chip{transition:none}}
