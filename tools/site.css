@@ -105,3 +105,14 @@ h1,h2,h3{letter-spacing:-.01em}
 .logos img.wide{height:auto;width:100%;max-width:260px}
 .logos img.sq{height:96px;width:96px}
 .logos figcaption a{font-size:13px}
+
+.howto.deep li{grid-template-columns:48px minmax(0,1fr)}
+.howto.deep li>p,.howto.deep li>h3{grid-column:2}
+.howto.deep li>p+p{margin-top:10px}
+.howto.deep h3{font-size:20px}
+.toc{margin-top:24px;position:sticky;top:96px}
+.toc .list{font-size:15px;color:var(--soft);gap:6px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:17px}
+.check li{position:relative;padding-left:34px}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:6px;border:2px solid var(--moss)}
+@media(max-width:860px){.toc{position:static}}
