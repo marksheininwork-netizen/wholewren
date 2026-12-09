@@ -18,6 +18,15 @@
     }
   });
 
+
+  if(location.pathname.startsWith('/careers/')){
+    const wrap=document.querySelector('.page-hero .wrap');
+    if(wrap&&!wrap.querySelector('a[href="/careers.html#apply"]')){
+      const row=document.createElement('div');row.className='cta';
+      row.innerHTML='<a class="btn" href="/careers.html#apply">Apply for this role →</a>';
+      wrap.append(row);
+    }
+  }
   const search=document.getElementById('feature-search');
   if(search){
     const cards=[...document.querySelectorAll('.feature-card')],count=document.getElementById('feature-count');
