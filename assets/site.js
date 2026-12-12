@@ -3,7 +3,7 @@
   const copy=document.getElementById('copy');
   if(copy)copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('+1 (917) 930-5128');copy.textContent='Copied'}catch(e){copy.textContent='+1 (917) 930-5128'}setTimeout(()=>copy.textContent='Copy number',2200)});
 
-  const newLinks=[['/features.html','Capabilities'],['/blog.html','Journal'],['/quote.html','Project planner'],['/partnerships.html','Partnerships'],['/reviews.html','Reviews'],['/newsletter.html','Newsletter'],['/support.html','Support']];
+  const newLinks=[['/features.html','Capabilities'],['/blog.html','Journal'],['/quote.html','Project planner'],['/partnerships.html','Partnerships']];
   document.querySelectorAll('nav.top .links').forEach(nav=>newLinks.forEach(([href,label])=>{
     if(!nav.querySelector('a[href="'+href+'"]')){const a=document.createElement('a');a.href=href;a.textContent=label;nav.append(a)}
   }));
@@ -13,7 +13,7 @@
   document.querySelectorAll('footer .fgrid').forEach(grid=>{
     if(!grid.querySelector('.nav-extra')){
       const box=document.createElement('div');box.className='nav-extra';
-      box.innerHTML='<h3>Explore</h3><ul><li><a href="/features.html">100 capabilities</a></li><li><a href="/blog.html">Journal</a></li><li><a href="/quote.html">Project planner</a></li><li><a href="/partnerships.html">Partnerships</a></li><li><a href="/careers.html#apply">Careers</a></li></ul>';
+      box.innerHTML='<h3>Explore</h3><ul><li><a href="/features.html">100 capabilities</a></li><li><a href="/blog.html">Journal</a></li><li><a href="/quote.html">Project planner</a></li><li><a href="/partnerships.html">Partnerships</a></li><li><a href="/reviews.html">Customer reviews</a></li><li><a href="/testimonials.html">Testimonials</a></li><li><a href="/newsletter.html">Newsletter</a></li><li><a href="/support.html">Support and feedback</a></li><li><a href="/careers.html#apply">Careers</a></li></ul>';
       grid.append(box);
     }
   });
