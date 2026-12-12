@@ -59,7 +59,12 @@
         if(control.type==='email'&&control.value&&!control.validity.valid){event.preventDefault();control.reportValidity();return}
       }
       if(status)status.textContent='Sending your message securely…';
-      if(button){button.disabled=true;button.setAttribute('aria-busy','true')}
+      if(button){
+        button.disabled=true;button.setAttribute('aria-busy','true');
+        window.setTimeout(()=>{
+          if(status&&document.contains(form))status.textContent='We could not confirm delivery. If this page has not changed, email support@wholewren.com and mention your form request.';
+        },30000);
+      }
     });
   });
 
@@ -74,7 +79,12 @@
         if(control.type==='email'&&control.value&&!control.validity.valid){event.preventDefault();control.reportValidity();return}
       }
       if(status)status.textContent='Sending your message securely…';
-      if(button){button.disabled=true;button.setAttribute('aria-busy','true')}
+      if(button){
+        button.disabled=true;button.setAttribute('aria-busy','true');
+        window.setTimeout(()=>{
+          if(status&&document.contains(form))status.textContent='We could not confirm delivery. If this page has not changed, email support@wholewren.com and mention your form request.';
+        },30000);
+      }
     });
   });
 
