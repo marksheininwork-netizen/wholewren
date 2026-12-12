@@ -1,0 +1,3 @@
+(function(){var s=document.currentScript,hub=s&&s.dataset.hub;if(!hub)return;
+var st=document.createElement('style');st.textContent='.wr-pill{position:fixed;left:12px;bottom:12px;z-index:99999;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.04em;background:rgba(10,10,10,.82);color:#fff;padding:9px 12px;border-radius:99px;text-decoration:none;backdrop-filter:blur(8px);opacity:.85}.wr-pill:hover{opacity:1}@media print{.wr-pill{display:none}}';
+document.head.appendChild(st);var a=document.createElement('a');a.className='wr-pill';a.href=hub;a.textContent='← All templates';document.body.appendChild(a)})();

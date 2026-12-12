@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home — Pourover</title>
+<meta name="description" content="Coffee roaster template with a scroll-driven SVG pour-over animation, bean shop, brew calculator.">
+<meta name="theme-color" content="#14100d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+<script src="assets/app.js" defer></script>
+</head>
+<body class="tpl-pourover page-home" data-page="home">
+<header class="top"><a class="logo" href="./">Pour<b>over</b></a><nav><a href="beans/">Beans</a><a href="brew/">Brew guide</a><a href="visit/">Visit</a><a class="pill" href="beans/">Shop beans</a></nav></header>
+<main id="main">
+
+<section class="intro wrap"><p class="eyebrow">Small-batch roasters — template</p>
+<h1>Slow coffee, <em>poured properly.</em></h1>
+<p>Scroll to pour a cup, start to finish. Swap the story, the beans and the brew timings for your own.</p>
+<div class="row"><a class="btn" href="beans/">Shop beans →</a><a class="btn ghost" href="brew/">Brew guide</a></div></section>
+<section class="build" aria-label="Pour-over animation"><div class="pin">
+ <div class="cap"><span class="eyebrow">Pour-over ritual</span><h2>Heat the <em>water</em></h2><p>Fresh water, just off the boil. Rinse the filter, warm the cup, tare the scale.</p>
+  <div class="readout"><div><small>Time</small><b id="t">0:00</b></div><div><small>Water</small><b id="ml">0 ml</b></div><div><small>Temp</small><b id="temp">96°C</b></div></div></div>
+ 
+<svg class="stage-svg" viewBox="0 0 800 600" role="img" aria-label="Coffee being poured into a cup through a dripper as you scroll">
+ <defs>
+  <radialGradient id="halo" cx="50%" cy="60%" r="55%"><stop offset="0" stop-color="#c88a4a" stop-opacity=".28"/><stop offset=".62" stop-color="#c88a4a" stop-opacity="0"/><stop offset="1" stop-color="#c88a4a" stop-opacity="0"/></radialGradient>
+  <clipPath id="cupclip"><path d="M370 410H550L535 520Q532 545 505 545H415Q388 545 385 520Z"/></clipPath>
+  <clipPath id="dripclip"><path d="M399 304H521L486 386H434Z"/></clipPath>
+  <linearGradient id="cof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4620"/><stop offset=".25" stop-color="#3b1f0e"/><stop offset="1" stop-color="#1e0e05"/></linearGradient>
+ </defs>
+ <rect class="glow" x="0" y="0" width="800" height="600"/>
+ <ellipse cx="460" cy="560" rx="170" ry="16" fill="rgba(0,0,0,.35)"/>
+ <ellipse cx="460" cy="550" rx="140" ry="13" fill="#efe3d0"/><ellipse cx="460" cy="546" rx="124" ry="8" fill="#d8c8b0"/>
+ <path d="M548 430C612 428 606 506 530 510" fill="none" stroke="#efe3d0" stroke-width="13" stroke-linecap="round"/>
+ <path d="M370 410H550L535 520Q532 545 505 545H415Q388 545 385 520Z" fill="#f4eadb"/>
+ <g clip-path="url(#cupclip)"><rect id="coffee" x="360" y="545" width="200" height="200" fill="url(#cof)"/><ellipse id="surf" cx="460" cy="545" rx="110" ry="7" fill="#b9793f" style="opacity:0"/>
+  <ellipse class="ripple" cx="460" cy="545" rx="46" ry="5" style="opacity:0"/><ellipse class="ripple r2" cx="460" cy="545" rx="46" ry="5" style="opacity:0"/></g>
+ <path d="M370 410H550" stroke="#e1d3bd" stroke-width="5"/>
+ <line id="dripline" class="drip" x1="460" y1="400" x2="460" y2="545" stroke="#6b3a18" stroke-width="3.5" stroke-linecap="round" style="opacity:0"/>
+ <g id="steam" class="steam" style="opacity:0"><path d="M430 400C410 370 450 350 430 322"/><path d="M462 396C442 366 482 346 462 316"/><path d="M494 400C474 370 514 350 494 322"/></g>
+ <g id="dripper">
+  <path d="M399 304H521L486 386H434Z" fill="rgba(243,230,211,.12)"/>
+  <g clip-path="url(#dripclip)"><rect id="slurry" x="380" y="388" width="160" height="12" fill="#3a2013"/></g>
+  <path d="M392 300H528L490 390H430Z" fill="none" stroke="#efe3d0" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="424" y="388" width="72" height="16" rx="5" fill="#efe3d0"/>
+  <path d="M428 404h64" stroke="rgba(0,0,0,.2)" stroke-width="2"/>
+ </g>
+ <line id="stream" class="flow" x1="462" y1="292" x2="462" y2="340" stroke="#a96a35" stroke-width="0" stroke-linecap="round" style="opacity:0"/>
+ <g id="kettle" transform="translate(300 220)">
+  <path d="M-66 -40C-92 -40 -94 6 -70 14" fill="none" stroke="#1d1712" stroke-width="12" stroke-linecap="round"/>
+  <path d="M-66 -40C-92 -40 -94 6 -70 14" fill="none" stroke="#3a2f26" stroke-width="7" stroke-linecap="round"/>
+  <path d="M42 8C80 -2 100 -30 124 -58L136 -66L128 -52C108 -22 82 6 52 26Z" fill="#2a221b"/>
+  <path d="M-72 -20C-72 -58 -40 -66 0 -66C40 -66 72 -58 72 -20L66 34C64 48 50 56 36 56H-36C-50 56 -64 48 -66 34Z" fill="#2a221b"/>
+  <path d="M-60 -10C-60 -40 -30 -50 0 -50" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="-22" y="-76" width="44" height="12" rx="6" fill="#3a2f26"/><circle cx="0" cy="-84" r="7" fill="#c88a4a"/>
+  <path d="M-66 34H66" stroke="#c88a4a" stroke-width="3"/>
+ </g>
+</svg>
+</div><script type="application/json" id="stages">[["Heat the <em>water</em>", "Fresh water, just off the boil. Rinse the filter, warm the cup, tare the scale."], ["The <em>bloom</em>", "A short first pour wets the grounds and lets the gas escape. Patience pays here."], ["The <em>pour</em>", "Slow concentric circles. Keep the bed level and the stream gentle."], ["Second <em>pour</em>", "Top up in pulses. The cup fills drop by drop \u2014 never rush the draw-down."], ["Draw-<em>down</em>", "The last water drains through. The bed should finish flat. Lift the dripper."], ["Take a <em>sip</em>", "Steam, aroma, crema. Replace this story with your own ritual."]]</script></section>
+<section class="sec wrap"><p class="eyebrow">This season</p><h2>Beans worth <em>slowing down</em> for.</h2><div class="beans"><article class="bean"><div class="ic" style="--c1:#c9824a;--c2:#6b3a1a"></div><p class="eyebrow">Ethiopia</p><h3>Yirgacheffe Morning</h3>
+<p class="notes">Jasmine, peach, bergamot</p><div class="roast">Roast <i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="price"><span>$19<small style="font:13px var(--sans);color:var(--dim)"> / 250 g</small></span><a href="#">Add</a></div></article><article class="bean"><div class="ic" style="--c1:#a4693a;--c2:#4d2812"></div><p class="eyebrow">Colombia</p><h3>Huila Honey</h3>
+<p class="notes">Red apple, caramel, cocoa nib</p><div class="roast">Roast <i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><div class="price"><span>$17<small style="font:13px var(--sans);color:var(--dim)"> / 250 g</small></span><a href="#">Add</a></div></article><article class="bean"><div class="ic" style="--c1:#8c5530;--c2:#3a1d0c"></div><p class="eyebrow">Brazil</p><h3>Cerrado Sunday</h3>
+<p class="notes">Hazelnut, milk chocolate, toast</p><div class="roast">Roast <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="price"><span>$16<small style="font:13px var(--sans);color:var(--dim)"> / 250 g</small></span><a href="#">Add</a></div></article></div>
+<p style="margin-top:34px"><a class="btn ghost" href="beans/">All beans →</a></p></section>
+<section class="wrap"><div class="band"><p class="eyebrow" style="color:#4d2f14">Subscription</p><h2>Fresh roasted, at your door.</h2><a class="btn" href="beans/">Start a subscription →</a></div></section>
+</main>
+<footer class="foot"><span>© Pourover Coffee Roasters — template</span><nav><a href="beans/">Beans</a><a href="brew/">Brew guide</a><a href="visit/">Visit</a></nav></footer>
+<script src="../assets/wr.js" data-hub="../" defer></script>
+</body>
+</html>

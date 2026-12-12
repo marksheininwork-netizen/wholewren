@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brew guide — Pourover</title>
+<meta name="description" content="Coffee roaster template with a scroll-driven SVG pour-over animation, bean shop, brew calculator.">
+<meta name="theme-color" content="#14100d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+
+<script src="../assets/app.js" defer></script>
+</head>
+<body class="tpl-pourover page-brew" data-page="brew">
+<header class="top"><a class="logo" href="../">Pour<b>over</b></a><nav><a href="../beans/">Beans</a><a href="../brew/">Brew guide</a><a href="../visit/">Visit</a><a class="pill" href="../beans/">Shop beans</a></nav></header>
+<main id="main">
+<section class="page-head wrap"><p class="eyebrow">Brew guide</p><h1>One recipe, done well.</h1><p>Use the calculator to scale water to your coffee.</p></section>
+<section class="wrap"><div class="calc"><div class="box"><label>Coffee<input id="cg" type="range" min="10" max="60" value="20"></label>
+<label>Ratio<select id="rt"><option value="15">1 : 15 (stronger)</option><option value="16" selected>1 : 16 (balanced)</option><option value="17">1 : 17 (lighter)</option></select></label></div>
+<div class="box"><p class="eyebrow">Your brew</p><p class="big" id="cgo">20 g</p><p class="big" id="wo" style="color:var(--cream)">320 ml</p><p class="notes" id="cups">1.3 cups</p></div></div>
+<div class="steps"><div><span><h3>Rinse &amp; warm</h3><p>Rinse the paper filter with hot water and discard it from the carafe.</p></span><time>0:00</time></div><div><span><h3>Add the grounds</h3><p>Medium-fine grind, level bed. Tare the scale.</p></span><time>0:20</time></div><div><span><h3>Bloom</h3><p>Pour twice the weight of coffee, wetting every ground. Wait.</p></span><time>0:45</time></div><div><span><h3>Main pour</h3><p>Slow spirals from the centre outwards, in two or three pulses.</p></span><time>2:00</time></div><div><span><h3>Draw-down</h3><p>Let it finish draining. Swirl, serve, enjoy.</p></span><time>3:30</time></div></div></section>
+</main>
+<footer class="foot"><span>© Pourover Coffee Roasters — template</span><nav><a href="../beans/">Beans</a><a href="../brew/">Brew guide</a><a href="../visit/">Visit</a></nav></footer>
+<script src="../../assets/wr.js" data-hub="../../" defer></script>
+</body>
+</html>
