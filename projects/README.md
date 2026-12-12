@@ -9,7 +9,7 @@ URL pattern: `/projects/<template-name>/<page>/`
 |---|---|---|
 | `pourover` | Coffee roaster. Scroll to pour a cup. | home, beans, brew, visit |
 | `framewell` | Home builder. A house builds itself as you scroll. | home, process, homes, contact |
-| `meridian-row` | Real-estate developer. Dark, mono, pinned manifesto. | home, projects, about, contact |
+| `vantry-row` | Real-estate developer. Dark, mono, pinned manifesto. | home, projects, about, contact |
 | `driftfile` | SaaS file browser with typed-search demo. | home, features, pricing, download |
 | `after-hours` | Community studio. Cream and serif, night-mode toggle. | home, studio, ventures, journal |
 | `northfold` | Brand, digital and motion studio. Filterable work. | home, work, studio, contact, work/<8 case studies> |
@@ -31,8 +31,12 @@ Each template folder is self-contained (`assets/style.css`, `assets/app.js`, one
 
 - Copy lives in each page's `index.html`. Colours and fonts are CSS variables at the top of `assets/style.css`.
 - To add a page: copy a folder such as `projects/pourover/visit/`, edit it, and add a nav link in each page's header.
-- Scroll animations (pourover, framewell, meridian-row): a tall `.build`/`.story` section holds a sticky `.pin`. `app.js` computes scroll progress 0 to 1 and drives SVG elements through `data-a`/`data-b` ranges (draw, fade, rise, drop, grow).
+- Scroll animations (pourover, framewell, vantry-row): a tall `.build`/`.story` section holds a sticky `.pin`. `app.js` computes scroll progress 0 to 1 and drives SVG elements through `data-a`/`data-b` ranges (draw, fade, rise, drop, grow).
 - Fonts load from Google Fonts, with system fallbacks if offline.
 - The "All templates" pill comes from `projects/assets/wr.js`. Remove the one `<script>` tag per page to drop it.
 - Forms are placeholders (`action="#"`). Wire them to your own backend.
 - All copy, names and artwork are placeholders.
+
+## Names and legal
+
+All business names, client names, people, addresses and copy are invented placeholders. There are no ©, ® or ™ marks and no real contact details (emails use example.com). A trademark search has not been run: before using a template for a real business, replace the name with your own and clear it yourself.

@@ -6,7 +6,7 @@ var list=$('#tasks');
 if(list){
  var tasks=[
   {t:'Book the dentist',c:'Home',k:'m',d:false,n:'Ask about Thursday afternoons.',s:['Find the number','Check insurance card']},
-  {t:'Send the Q3 plan to Priya',c:'Work',k:'',d:true,n:'Attach the final deck, not the draft.',s:['Export PDF','Write two-line summary']},
+  {t:'Send the Q3 plan to the team',c:'Work',k:'',d:true,n:'Attach the final deck, not the draft.',s:['Export PDF','Write two-line summary']},
   {t:'Plan Sunday dinner',c:'Family',k:'s',d:false,n:'Six people, one vegetarian.',s:['Pick a menu','Shopping list','Ask Sam to bring dessert']},
   {t:'Reply to the venue',c:'Work',k:'',d:false,n:'They need a headcount by Friday.',s:['Confirm numbers']},
   {t:'Water the plants',c:'Home',k:'m',d:true,n:'The fern is the dramatic one.',s:['Fern','Monstera']}];
