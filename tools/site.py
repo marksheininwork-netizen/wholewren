@@ -230,6 +230,10 @@ for k, v in pages.items():
     os.makedirs(os.path.dirname(os.path.join(OUT, k)) or OUT, exist_ok=True)
     open(os.path.join(OUT, k), 'w').write(re.sub(r'\n{3,}', '\n\n', v))
 css = open('base.css').read() + open('extra_css.txt').read() + open('site.css').read()
+# Keep the extra Wholewren brand layer that production uses between the
+# site-wide rules and operational form styles.
+brand_css = open('brand_css.txt').read()
+css = css.replace('/* Shared operational form styles */', '/* ' + brand_css[:-3] + '/* Shared operational form styles */', 1)
 open(os.path.join(OUT, 'assets/style.css'), 'w').write(css)
 idx = [k for k in pages if k not in ('404.html', 'brand.html', 'admin.html')]
 with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
