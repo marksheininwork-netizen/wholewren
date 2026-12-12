@@ -309,3 +309,14 @@ details[open]>summary{color:#a05635}
 @media(max-width:860px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-layout{grid-template-columns:minmax(0,1fr)}.quote-preview{position:static}}
 @media(max-width:600px){.feature-grid,.fgrid{grid-template-columns:minmax(0,1fr)!important}.hero::after{width:220px;height:220px;right:-80px}.feature-card{min-height:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.motion-ready .reveal{opacity:1;transform:none}}
+
+/* Shared operational form styles */
+.honey-wrap{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.ops-form fieldset{border:1px solid #d9cec3;border-radius:12px;padding:14px;margin:0 0 18px}
+.ops-form legend{font-weight:700;padding:0 6px}
+.rating-input{display:flex;gap:10px;flex-wrap:wrap}
+.rating-input label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.rating-input input{accent-color:#A05635}
+.form-status{min-height:1.4em;color:#315b3b}
+.ops-form [aria-busy="true"]{opacity:.72;cursor:wait}
+@media(max-width:640px){.ops-form{min-width:0}.rating-input{gap:6px}}

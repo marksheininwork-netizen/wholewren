@@ -3,7 +3,7 @@
   const copy=document.getElementById('copy');
   if(copy)copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('+1 (917) 930-5128');copy.textContent='Copied'}catch(e){copy.textContent='+1 (917) 930-5128'}setTimeout(()=>copy.textContent='Copy number',2200)});
 
-  const newLinks=[['/features.html','Capabilities'],['/blog.html','Journal'],['/quote.html','Project planner'],['/partnerships.html','Partnerships']];
+  const newLinks=[['/features.html','Capabilities'],['/blog.html','Journal'],['/quote.html','Project planner'],['/partnerships.html','Partnerships'],['/reviews.html','Reviews'],['/newsletter.html','Newsletter'],['/support.html','Support']];
   document.querySelectorAll('nav.top .links').forEach(nav=>newLinks.forEach(([href,label])=>{
     if(!nav.querySelector('a[href="'+href+'"]')){const a=document.createElement('a');a.href=href;a.textContent=label;nav.append(a)}
   }));
@@ -47,6 +47,36 @@
     service.addEventListener('change',update);size.addEventListener('change',update);update();
     quoteForm.addEventListener('submit',update);
   }
+
+  document.querySelectorAll('form[data-ops-form]').forEach(form=>{
+    const button=form.querySelector('[type=submit]'),status=form.querySelector('.form-status');
+    form.addEventListener('submit',event=>{
+      const honeypot=form.querySelector('[name=_honey]');
+      if(honeypot&&honeypot.value){event.preventDefault();return}
+      for(const control of form.querySelectorAll('input,textarea,select')){
+        if(control.type==='hidden'||control.name==='_honey')continue;
+        if(control.required&&!control.checkValidity()){event.preventDefault();control.reportValidity();return}
+        if(control.type==='email'&&control.value&&!control.validity.valid){event.preventDefault();control.reportValidity();return}
+      }
+      if(status)status.textContent='Sending your message securely…';
+      if(button){button.disabled=true;button.setAttribute('aria-busy','true')}
+    });
+  });
+
+  document.querySelectorAll('form[data-ops-form]').forEach(form=>{
+    const button=form.querySelector('[type=submit]'),status=form.querySelector('.form-status');
+    form.addEventListener('submit',event=>{
+      const trap=form.querySelector('[name=_honey]');
+      if(trap&&trap.value){event.preventDefault();return}
+      for(const control of form.querySelectorAll('input,textarea,select')){
+        if(control.type==='hidden'||control.name==='_honey')continue;
+        if(control.required&&!control.checkValidity()){event.preventDefault();control.reportValidity();return}
+        if(control.type==='email'&&control.value&&!control.validity.valid){event.preventDefault();control.reportValidity();return}
+      }
+      if(status)status.textContent='Sending your message securely…';
+      if(button){button.disabled=true;button.setAttribute('aria-busy','true')}
+    });
+  });
 
   if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     document.documentElement.classList.add('motion-ready');

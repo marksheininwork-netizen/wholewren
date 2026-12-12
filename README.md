@@ -18,3 +18,14 @@ All HTML is generated. Edit the data or templates in `tools/`, then run:
 - `assets/site.js`: hero illustration, cookie banner, contact form (opens email), copy button
 - Logos: `assets/brand/logos/` (from the Wholewren brand identity); favicons and `site.webmanifest` at the root
 - Brand colours: ink #191717, rust #A05635, ember #D9875F, bark #6B3520, clay #EBD9C8, cream #FAF5EC; fonts Poppins + Inter
+
+
+## Forms, reviews and publishing
+
+Public forms use the free FormSubmit endpoint and deliver submissions to `marksheininwork@gmail.com`. FormSubmit may require the mailbox owner to approve the first request before delivery begins. Forms include native required/email/length validation, a honeypot and FormSubmit CAPTCHA. Test messages should be labeled `TEST`.
+
+The journal is generated from `tools/blog_posts.json`. Each post has a unique slug, title, excerpt, category, read time, publication date, HTML body and `draft` or `published` status. Only published entries appear in the journal. A GitHub commit to `main` triggers the GitHub Pages deployment.
+
+Review and testimonial submissions are sent for manual review; nothing is automatically shown publicly. Newsletter subscriptions and unsubscribe requests are inbox workflows and must be processed manually. This GitHub Pages site has no secure admin backend or database. HubSpot sync and a private dashboard require a server-side integration with protected credentials; no HubSpot token or admin password belongs in public files.
+
+For a full static rebuild, run `cd tools && python3 site.py ..`. This uses `tools/supplemental.py` and `tools/blog_posts.json` to include these pages and journal content.

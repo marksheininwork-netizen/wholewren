@@ -39,14 +39,15 @@ pages['contact.html'] = page('contact.html', 'Contact | Wholewren', 'Contact Who
     <div class="callbox" style="margin-top:0"><span style="color:#E9DFD3">Call or text</span><a class="big num" href="{TELH}">+1 (917) 930-5128</a><div class="row"><a class="tel" href="{TELH}">Call now</a><button class="btn" id="copy" type="button">Copy number</button></div></div>
     <p class="note" style="margin-top:16px;font-size:16px">Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
-  <form id="f" novalidate>
-    <label for="n">Name<input id="n" name="n" autocomplete="name" required></label>
-    <label for="c">Phone or email<input id="c" name="c" autocomplete="email" required></label>
-    <label for="s">What do you need help with?<select id="s" name="s"><option>Not sure yet</option>{opts}</select></label>
-    <label for="m">Tell us a bit more<textarea id="m" name="m" required></textarea></label>
-    <button class="btn send" type="submit">Send message</button>
-    <p id="ok" role="status"></p>
-    <p class="note">The form opens your email app with your message filled in. You can also email or call us directly.</p>
+  <form id="contact-form" action="https://formsubmit.co/marksheininwork@gmail.com" method="POST" data-ops-form>
+    <input type="hidden" name="_subject" value="Wholewren contact enquiry"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="true"><input type="hidden" name="_next" value="https://wholewren.com/thanks.html"><input type="hidden" name="form_type" value="Contact enquiry"><label class="honey-wrap" aria-hidden="true">Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+    <label for="n">Name<input id="n" name="name" autocomplete="name" required maxlength="160"></label>
+    <label for="c">Email<input id="c" name="email" type="email" autocomplete="email" required maxlength="254"></label>
+    <label for="s">What do you need help with?<select id="s" name="service"><option>Not sure yet</option>{opts}</select></label>
+    <label for="m">Tell us a bit more<textarea id="m" name="message" minlength="15" maxlength="4000" required></textarea></label>
+    <label class="check"><input type="checkbox" name="contact_permission" value="yes" required> Wholewren may contact me about this enquiry.</label>
+    <button class="btn send" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p>
+    <p class="note">Your message is sent to Wholewren for review. Read our <a href="/privacy.html">privacy policy</a>.</p>
   </form>
 </div></section>''', cta=False, crumbs=[('/contact.html', 'Contact')])
 
@@ -63,9 +64,9 @@ pages['faq.html'] = page('faq.html', 'FAQ | Wholewren', 'Answers to common quest
 # Legal
 legal('privacy.html', 'Privacy policy', 'How Wholewren collects, uses and protects personal information.', [
  ('Who we are', [f'Wholewren ("we", "us") provides digital marketing, website and AI services. You can contact us about privacy at <a href="mailto:{EMAIL}">{EMAIL}</a> or +1 (917) 930-5128.']),
- ('Information we collect', ['Information you give us: your name, contact details and anything you tell us when you call, email or send a message through our contact form.', 'Information from your use of this website: our host and font provider receive technical information such as your IP address, browser type and the pages requested, as part of serving the site.', 'Client information: when we work for you, we handle the business information, files and account access you share with us.']),
+ ('Information we collect', ['Information you give us: your name, contact details and message when you use our forms. Form submissions are processed by FormSubmit and delivered to our business inbox for manual review.', 'Information from your use of this website: our host and font provider receive technical information such as your IP address, browser type and the pages requested, as part of serving the site.', 'Client information: when we work for you, we handle the business information, files and account access you share with us.']),
  ('How we use it', ['To reply to you, provide and improve our services, send invoices, keep records we are required to keep, and keep our website secure. We do not sell personal information.']),
- ('Service providers', ['We use trusted providers to run our business, including website hosting (GitHub Pages), fonts (Google Fonts), email and productivity tools, and AI tools used to deliver client work. They process information on our behalf and only as needed.']),
+ ('Service providers', ['We use website hosting (GitHub Pages), Google Fonts, Gmail and FormSubmit for form delivery, and AI tools used to deliver client work. Form providers receive the fields you submit. We review newsletter subscription and unsubscribe requests manually; we do not currently run automated newsletter campaigns.']),
  ('AI tools', ['When we use AI tools on client work, we choose tools and settings that do not use your information to train public models wherever that option exists. See <a href="/ai-policy.html">how we use AI</a>.']),
  ('Cookies', ['This website does not use advertising or tracking cookies. See our <a href="/cookies.html">cookie policy</a>.']),
  ('How long we keep it', ['We keep enquiries for as long as needed to respond and follow up, and client records for as long as needed for the work and for legal, tax and accounting purposes.']),

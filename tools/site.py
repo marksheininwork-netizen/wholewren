@@ -22,7 +22,7 @@ E = html.escape
 SV = {s['slug']: s for s in SERVICES}
 IN = {i[0]: i for i in INDUSTRIES}
 
-NAV = [('/services.html', 'Services'), ('/industries.html', 'Industries'), ('/guides.html', 'Guides'), ('/about.html', 'About'), ('/careers.html', 'Careers'), ('/contact.html', 'Contact')]
+NAV = [('/services.html', 'Services'), ('/industries.html', 'Industries'), ('/guides.html', 'Guides'), ('/blog.html', 'Journal'), ('/about.html', 'About'), ('/careers.html', 'Careers'), ('/contact.html', 'Contact')]
 pages = {}
 
 def footer():
@@ -32,7 +32,7 @@ def footer():
     <div class="fbrand"><img class="flogo" src="/assets/brand/logos/wholewren-wordmark-reversed.svg" alt="Wholewren" width="174" height="32"><p>Digital marketing, websites and AI tools for businesses, done for you.</p><p><a href="{TELH}">{TEL}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
     <div><h3>Services</h3><ul>{svc}<li><a href="/services.html">All services</a></li></ul></div>
     <div><h3>Company</h3><ul><li><a href="/about.html">About</a></li><li><a href="/how-it-works.html">How it works</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/industries.html">Industries</a></li><li><a href="/careers.html">Careers</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
-    <div><h3>Resources</h3><ul><li><a href="/guides.html">Guides</a></li><li><a href="/glossary.html">Glossary</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div>
+    <div><h3>Resources</h3><ul><li><a href="/guides.html">Guides</a></li><li><a href="/blog.html">Journal</a></li><li><a href="/reviews.html">Reviews</a></li><li><a href="/testimonials.html">Testimonials</a></li><li><a href="/newsletter.html">Newsletter</a></li><li><a href="/support.html">Support & feedback</a></li><li><a href="/glossary.html">Glossary</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div>
     <div><h3>Legal</h3><ul><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li><li><a href="/cookies.html">Cookie policy</a></li><li><a href="/ai-policy.html">How we use AI</a></li><li><a href="/acceptable-use.html">Acceptable use</a></li><li><a href="/accessibility.html">Accessibility</a></li><li><button type="button" class="linkbtn" data-cookie-open>Cookie settings</button></li></ul></div>
   </div>
   <div class="wrap fbase"><span>© <span id="yr">2026</span> Wholewren</span></div>
@@ -211,11 +211,16 @@ for slug, title, summ, do, helps in CAREERS:
 
 exec(open('pages_static.py').read())
 
+# Additional operational pages and blog posts live in this source module so a
+# normal site build keeps them in sync with the static production output.
+from supplemental import supplemental_pages
+pages.update(supplemental_pages(page, hero, SERVICES, pages))
+
 # ---------- Sitemap page + xml ----------
 def sec(title, items): return f'<div><h2>{title}</h2><ul class="list">' + ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in items) + '</ul></div>'
-core = [('/', 'Home'), ('/about.html', 'About'), ('/how-it-works.html', 'How it works'), ('/pricing.html', 'Pricing'), ('/contact.html', 'Contact'), ('/faq.html', 'FAQ'), ('/careers.html', 'Careers'), ('/brand.html', 'Brand')]
+core = [('/', 'Home'), ('/about.html', 'About'), ('/how-it-works.html', 'How it works'), ('/pricing.html', 'Pricing'), ('/contact.html', 'Contact'), ('/quote.html', 'Project planner'), ('/partnerships.html', 'Partnerships'), ('/faq.html', 'FAQ'), ('/careers.html', 'Careers'), ('/blog.html', 'Journal'), ('/reviews.html', 'Reviews'), ('/testimonials.html', 'Testimonials'), ('/newsletter.html', 'Newsletter'), ('/support.html', 'Support and feedback'), ('/brand.html', 'Brand')]
 legal = [('/privacy.html', 'Privacy policy'), ('/terms.html', 'Terms of service'), ('/cookies.html', 'Cookie policy'), ('/ai-policy.html', 'How we use AI'), ('/acceptable-use.html', 'Acceptable use'), ('/accessibility.html', 'Accessibility')]
-sm = '<div class="smap">' + sec('Company', core) + sec('Legal', legal) + sec('Services', [(f'/services/{s["slug"]}.html', s['name']) for s in SERVICES]) + sec('Industries', [(f'/industries/{i[0]}.html', i[1]) for i in INDUSTRIES]) + sec('Careers', [(f'/careers/{c[0]}.html', c[1]) for c in CAREERS]) + sec('Guides', [(f'/guides/{g[0]}.html', g[1]) for g in GUIDES]) + sec('Glossary', [(f'/glossary/{slugify(g[0])}.html', E(g[0])) for g in GLOSSARY]) + '</div>'
+sm = '<div class="smap">' + sec('Company', core) + sec('Legal', legal) + sec('Services', [(f'/services/{s["slug"]}.html', s['name']) for s in SERVICES]) + sec('Industries', [(f'/industries/{i[0]}.html', i[1]) for i in INDUSTRIES]) + sec('Careers', [(f'/careers/{c[0]}.html', c[1]) for c in CAREERS]) + sec('Guides', [(f'/guides/{g[0]}.html', g[1]) for g in GUIDES]) + sec('Journal', [(f'/journal/{x["slug"]}.html', E(x['title'])) for x in __import__('json').load(open(os.path.join(os.path.dirname(__file__), 'blog_posts.json'), encoding='utf-8')) if x.get('status') == 'published']) + sec('Glossary', [(f'/glossary/{slugify(g[0])}.html', E(g[0])) for g in GLOSSARY]) + '</div>'
 pages['sitemap.html'] = page('sitemap.html', 'Site map | Wholewren', 'Every page on the Wholewren website.', hero('Site map', 'Every page on this site, in one place.') + f'<section class="band"><div class="wrap">{sm}</div></section>', cta=False)
 
 # ---------- Write ----------
@@ -226,7 +231,7 @@ for k, v in pages.items():
     open(os.path.join(OUT, k), 'w').write(re.sub(r'\n{3,}', '\n\n', v))
 css = open('base.css').read() + open('extra_css.txt').read() + open('site.css').read()
 open(os.path.join(OUT, 'assets/style.css'), 'w').write(css)
-idx = [k for k in pages if k not in ('404.html', 'brand.html')]
+idx = [k for k in pages if k not in ('404.html', 'brand.html', 'admin.html')]
 with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     for k in idx: f.write(f'  <url><loc>https://wholewren.com/{"" if k == "index.html" else k}</loc></url>\n')
