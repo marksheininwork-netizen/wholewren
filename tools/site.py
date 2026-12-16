@@ -1,6 +1,8 @@
 """Builds the whole Wholewren site. Run: cd tools && python3 site.py .."""
 import os, sys, re, html, shutil
 from data_services import SERVICES
+from growth_services import GROWTH, expand_services
+expand_services(SERVICES)
 from data_more import INDUSTRIES, CAREERS
 from data_guides import GUIDES
 from data_glossary import GLOSSARY
@@ -120,18 +122,18 @@ for s in SERVICES:
 home_cards = cards([(f'/services/{s["slug"]}.html', s['name'], s['short']) for s in SERVICES[:9]])
 chips = ''.join(f'<a class="chip" href="/industries/{i[0]}.html">{i[1]}</a>' for i in INDUSTRIES)
 gl = ''.join(f'<a class="card link" href="/guides/{g[0]}.html"><h3>{g[1]}</h3><p>{g[2]}</p><span class="go">Read the guide</span></a>' for g in GUIDES[:3])
-pages['index.html'] = page('index.html', 'Wholewren | Digital marketing, websites and AI tools', 'Wholewren makes social media videos and posts, newsletters, websites, AI assistants, AI receptionists and business email for businesses. Call +1 (917) 930-5128.', f'''
+pages['index.html'] = page('index.html', 'Wholewren | Websites, marketing & automation for local businesses', 'Wholewren helps local service businesses get found, get booked and follow through with website redesign, local SEO, booking and lead automation.', f'''
 <header class="band hero">
   <div class="wrap">
-    <div><h1>Marketing, websites and AI tools, done for you</h1></div>
+    <div><p class="kicker">Websites, marketing and automation for local businesses</p><h1>Get found. Get booked. <em>Follow through.</em></h1></div>
     <div>
-      <p class="lede">Wholewren makes your social media videos and posts, newsletters and website, and sets up AI assistants, an AI receptionist and business email, so you can get on with running your business.</p>
+      <p class="lede">We redesign websites, improve local visibility and set up booking and follow-up for service businesses. Start with one fix and build from there.</p>
       <div class="cta"><a class="tel" href="{TELH}">Call {TEL}</a><a class="btn" href="/services.html">See services</a></div>
     </div>
   </div>
   {scene}
 </header>
-<section class="band"><div class="wrap"><div class="head"><h2>What we do</h2><a class="more" href="/services.html">All {len(SERVICES)} services</a></div>{home_cards}</div></section>
+<section class="band"><div class="wrap"><div class="head"><p class="kicker2">Three ways to start</p><h2>Fix the biggest gap first</h2><a class="more" href="/services.html">Explore all services →</a></div><div class="grid3"><a class="card link" href="/services/websites.html"><p class="kicker2">01 · Website refresh</p><h3>Make booking easier on mobile</h3><p>Refresh an outdated site and make the next step clear: book, call or request a quote.</p><span class="go">Website redesign & care</span></a><a class="card link" href="/services.html#find-choose"><p class="kicker2">02 · Local visibility</p><h3>Help nearby customers find you</h3><p>Improve local listings, service pages and the way you request and respond to reviews.</p><span class="go">Local SEO & reviews</span></a><a class="card link" href="/services/lead-follow-up.html"><p class="kicker2">03 · Lead recovery</p><h3>Follow up on more quotes</h3><p>Route new inquiries and keep track of which estimates are still waiting for a reply.</p><span class="go">Lead & quote follow-up</span></a></div></div></section>
 {steps_band()}
 <section class="band"><div class="wrap"><div class="split"><div><h2>Why use AI for this?</h2></div><div class="prose"><p>AI tools make drafts, edits, images, voiceovers and translations much faster. We use that speed to make more, try more ideas and respond faster, and we spend the time saved checking quality.</p><p>Every piece of work is reviewed before you see it, and nothing goes out without your approval. Read <a href="/ai-policy.html">how we use AI</a>.</p></div></div></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap"><div class="head"><h2>Who we work with</h2><a class="more" href="/industries.html">All industries</a></div><div class="chips">{chips}</div></div></section>
@@ -139,10 +141,14 @@ pages['index.html'] = page('index.html', 'Wholewren | Digital marketing, website
 <section class="band" style="background:var(--panel)"><div class="wrap"><div class="split"><div><h2>Common questions</h2><a class="more" href="/faq.html">All questions</a></div>{faq_block([("What does Wholewren do?","We make marketing content and set up digital tools for businesses: social media videos, images and posts, newsletters, websites, AI assistants, AI receptionists, business email and more."),("Do I have to approve everything?","Yes. Nothing is published or switched on without your approval."),("How much does it cost?","It depends on what you need. After a short call we send a written quote. See how pricing works."),("Do I keep ownership?","Yes. Your accounts, domain, website and content stay yours.")])}</div></div></section>''')
 
 # ---------- Services ----------
+growth_groups = list(dict.fromkeys(row[3] for row in GROWTH))
+growth_slugs = {row[0] for row in GROWTH}
 grouped = ''
-for g in groups:
-    grouped += f'<h2 class="grp">{g}</h2>' + cards([(f'/services/{s["slug"]}.html', s['name'], s['short']) for s in SERVICES if s['group'] == g])
-pages['services.html'] = page('services.html', 'Services | Wholewren', 'Social media videos, images and posts, newsletters, websites, AI assistants, AI receptionists, business email and more.', hero('Services', 'Everything we make and set up, grouped by what it helps with.') + f'<section class="band"><div class="wrap">{grouped}</div></section>', crumbs=[('/services.html', 'Services')])
+for g in growth_groups:
+    group_cards = [(f'/services/{slug}.html', title, short) for slug,title,short,group in GROWTH if g == group]
+    grouped += f'<section class="ww-service-group" id="{slugify(g)}"><div class="head"><h2>{E(g)}</h2></div>{cards(group_cards)}</section>'
+more = cards([(f'/services/{s["slug"]}.html',s["name"],s["short"]) for s in SERVICES if s["slug"] not in growth_slugs])
+pages['services.html'] = page('services.html', 'Services | Wholewren', 'Website redesign, local SEO, lead follow-up, booking, AI receptionists, CRM, email marketing, short-form video and social media management.', hero('Get found. Get booked. Follow through.', 'Website, marketing and operations help for local service businesses. Start with one bottleneck, then add support where it makes sense.', 'Wholewren services', '<div class="cta"><a class="btn" href="/quote.html">Request a written quote</a><a class="more" href="#find-choose">Explore services ↓</a></div>') + f'<div class="band"><div class="wrap">{grouped}<section class="ww-service-group" id="more-services"><div class="head"><h2>More ways we can help</h2></div>{more}</section></div></div>', crumbs=[('/services.html', 'Services')])
 for n, s in enumerate(SERVICES):
     inc = ''.join(f'<div class="inc">{icon(k)}<h3>{t}</h3><p>{d}</p></div>' for k, (t, d) in enumerate(s['includes']))
     gf = ''.join(f'<a class="chip" href="/industries/{i}.html">{IN[i][1]}</a>' for i in s['good_for'])
@@ -152,7 +158,7 @@ for n, s in enumerate(SERVICES):
     gd = [g for g in GUIDES if g[4] == s['slug']]
     gdh = ''.join(f'<li><a href="/guides/{g[0]}.html">{g[1]}</a></li>' for g in gd)
     learn = f'<section class="band"><div class="wrap split"><div><h2>Learn more</h2></div><div>{"<ul class=list>"+gdh+"</ul>" if gdh else ""}{"<div class=chips>"+glh+"</div>" if glh else ""}</div></div></section>' if (gdh or glh) else ''
-    body = hero(s['name'], s['lede'], s['group'], f'<div class="cta"><a class="tel" href="{TELH}">Call {TEL}</a><a class="btn" href="/contact.html">Ask for a quote</a></div>') + f'''
+    body = hero(s['name'], s['lede'], s['group'], f'<div class="cta"><a class="tel" href="{TELH}">Call {TEL}</a><a class="btn" href="/quote.html">Request a written quote</a></div>') + f'''
 <section class="band"><div class="wrap split"><div><h2>Overview</h2></div><div class="prose"><p>{s["intro"]}</p></div></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap"><h2>What's included</h2><div class="incs">{inc}</div></div></section>
 {steps_band()}
@@ -229,7 +235,7 @@ for d in ['services', 'industries', 'guides', 'glossary', 'careers', 'p']:
 for k, v in pages.items():
     os.makedirs(os.path.dirname(os.path.join(OUT, k)) or OUT, exist_ok=True)
     open(os.path.join(OUT, k), 'w').write(re.sub(r'\n{3,}', '\n\n', v))
-css = open('base.css').read() + open('extra_css.txt').read() + open('site.css').read()
+css = open('base.css').read() + open('extra_css.txt').read() + open('site.css').read() + open('growth.css').read()
 # Keep the extra Wholewren brand layer that production uses between the
 # site-wide rules and operational form styles.
 brand_css = open('brand_css.txt').read()

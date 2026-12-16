@@ -3,13 +3,6 @@
   const copy=document.getElementById('copy');
   if(copy)copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('+1 (917) 930-5128');copy.textContent='Copied'}catch(e){copy.textContent='+1 (917) 930-5128'}setTimeout(()=>copy.textContent='Copy number',2200)});
 
-  const newLinks=[['/features.html','Capabilities'],['/blog.html','Journal'],['/quote.html','Project planner'],['/partnerships.html','Partnerships']];
-  document.querySelectorAll('nav.top .links').forEach(nav=>newLinks.forEach(([href,label])=>{
-    if(!nav.querySelector('a[href="'+href+'"]')){const a=document.createElement('a');a.href=href;a.textContent=label;nav.append(a)}
-  }));
-  document.querySelectorAll('nav.top .menu-panel').forEach(menu=>newLinks.forEach(([href,label])=>{
-    if(!menu.querySelector('a[href="'+href+'"]')){const a=document.createElement('a');a.href=href;a.textContent=label;menu.append(a)}
-  }));
   document.querySelectorAll('footer .fgrid').forEach(grid=>{
     if(!grid.querySelector('.nav-extra')){
       const box=document.createElement('div');box.className='nav-extra';
@@ -97,4 +90,126 @@
   const get=()=>{try{return localStorage.getItem('ww-cookie')}catch(e){return 'x'}};
   if(ck){if(!get())ck.hidden=false;ck.addEventListener('click',e=>{const b=e.target.closest('[data-cookie]');if(!b)return;try{localStorage.setItem('ww-cookie',b.dataset.cookie)}catch(err){}ck.hidden=true});document.querySelectorAll('[data-cookie-open]').forEach(b=>b.addEventListener('click',()=>{ck.hidden=false;ck.querySelector('button').focus()}))}
   document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.menu[open]').forEach(d=>d.open=false)});
+}
+/* Replace the fallback nav only after the accessible disclosure controls are ready. */
+{
+  const top = document.querySelector('nav.top');
+  const shell = top?.querySelector('.wrap');
+  const brand = shell?.querySelector('.mark');
+  if (shell && brand) {
+    const S = (slug,label) => ['/services/'+slug+'.html',label];
+    const I = (slug,label) => ['/industries/'+slug+'.html',label];
+    const groups = [
+      ['Services', [
+        ['Web & local visibility', [S('websites','Website redesign & care'),S('google-business-profile','Local SEO & Google Business Profile'),S('review-management','Reviews & reputation'),S('business-email','Business email')]],
+        ['Bookings & operations', [S('lead-follow-up','Lead & quote follow-up'),S('booking-reminders','Booking & reminders'),S('ai-receptionist','AI receptionist'),S('crm-automation','CRM & workflow automation')]],
+        ['Content & marketing', [S('social-media-videos','Short-form video production'),S('email-reactivation','Email marketing & reactivation'),S('social-media-management','Social media management')]],
+        ['Explore', [['/services.html','All services'],['/features.html','Capabilities'],['/pricing.html','Pricing'],['/quote.html','Request a quote']]],
+      ]],
+      ['Industries', [
+        ['Home & field services',[I('plumbers-and-hvac','Plumbing & HVAC'),I('contractors','Contractors'),I('cleaning-services','Cleaning services')]],
+        ['Appointment businesses',[I('salons-and-spas','Salons & spas'),I('fitness-studios','Fitness studios'),I('auto-repair','Auto repair')]],
+        ['Explore',[I('retail-shops','Retail'),I('restaurants','Restaurants'),['/industries.html','All industries']]],
+      ]],
+      ['Resources', [
+        ['Learn',[['/guides.html','Guides'],['/blog.html','Journal'],['/glossary.html','Glossary']]],
+        ['Get help',[['/faq.html','FAQs'],['/support.html','Support & feedback'],['/how-it-works.html','How it works']]],
+      ]],
+      ['Company', [
+        ['Wholewren',[['/about.html','About'],['/contact.html','Contact'],['/partnerships.html','Partnerships']]],
+        ['Work with us',[['/careers.html','Careers'],['/sales-partner/','Sales partners'],['/quote.html','Request a quote']]],
+      ]],
+    ];
+    const el = (tag, cls, label) => {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (label) n.textContent = label;
+      return n;
+    };
+    const button = (cls,label,id) => {
+      const b = el('button',cls,label);
+      b.type = 'button';
+      b.setAttribute('aria-controls',id);
+      b.setAttribute('aria-expanded','false');
+      const arrow = el('span','ww-chevron');
+      arrow.setAttribute('aria-hidden','true');
+      b.append(arrow);
+      return b;
+    };
+    const primary = el('div','ww-primary');
+    primary.id = 'ww-primary-nav';
+    const toggle = button('ww-toggle','Menu',primary.id);
+    const quote = el('a','ww-quote','Get a quote');
+    quote.href = '/quote.html';
+    if (location.pathname === '/quote.html') quote.setAttribute('aria-current','page');
+    const mobile = matchMedia('(max-width: 810px)');
+    let active = null;
+    const closeSection = (focus = false) => {
+      if (!active) return;
+      const [b,p] = active;
+      if (focus) b.focus();
+      b.setAttribute('aria-expanded','false');
+      p.classList.remove('ww-open');
+      p.inert = true;
+      active = null;
+    };
+    const openMenu = open => {
+      primary.classList.toggle('ww-open',open);
+      primary.inert = mobile.matches && !open;
+      toggle.setAttribute('aria-expanded',String(open));
+      if (!open) closeSection();
+    };
+    groups.forEach(([label,sections],i) => {
+      const id = 'ww-nav-section-'+i;
+      const b = button('ww-trigger',label,id);
+      const p = el('div','ww-panel');
+      p.id = id;
+      p.inert = true;
+      sections.forEach(([heading,links]) => {
+        const group = el('section');
+        const h = el('h2','',heading);
+        const list = el('ul');
+        links.forEach(([href,title]) => {
+          const item = el('li');
+          const link = el('a','',title);
+          link.href = href;
+          if (location.pathname === href) link.setAttribute('aria-current','page');
+          item.append(link);
+          list.append(item);
+        });
+        group.append(h,list);
+        p.append(group);
+      });
+      b.addEventListener('click', () => {
+        const wasOpen = active?.[0] === b;
+        closeSection();
+        if (wasOpen) return;
+        active = [b,p];
+        p.inert = false;
+        b.setAttribute('aria-expanded','true');
+        p.classList.add('ww-open');
+      });
+      primary.append(b,p);
+    });
+    toggle.addEventListener('click',() => openMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+    mobile.addEventListener('change',() => {
+      if (mobile.matches && primary.contains(document.activeElement)) toggle.focus();
+      if (!mobile.matches && document.activeElement === toggle) primary.querySelector('button')?.focus();
+      openMenu(false);
+    });
+    document.addEventListener('click',e => { if (!top.contains(e.target)) openMenu(false); });
+    top.addEventListener('focusout',e => { if (e.relatedTarget && !top.contains(e.relatedTarget)) openMenu(false); });
+    top.addEventListener('keydown',e => {
+      if (e.key !== 'Escape') return;
+      if (active) { closeSection(true); e.preventDefault(); }
+      else if (mobile.matches && toggle.getAttribute('aria-expanded') === 'true') {
+        toggle.focus();
+        openMenu(false);
+        e.preventDefault();
+      }
+    });
+    shell.replaceChildren(brand,toggle,primary,quote);
+    top.classList.add('ww-nav');
+    openMenu(false);
+  }
 }
