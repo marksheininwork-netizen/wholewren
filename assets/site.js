@@ -12,6 +12,16 @@
   });
 
 
+  document.querySelectorAll('footer').forEach(footer=>{
+    if(footer.querySelector('a[href="/ui-guide.html"]'))return;
+    const resources=[...footer.querySelectorAll('h3')].find(h=>h.textContent.trim()==='Resources');
+    const list=resources?.parentElement?.querySelector('ul');
+    const link=document.createElement('a');link.href='/ui-guide.html';link.textContent='UI guide';
+    if(location.pathname==='/ui-guide.html')link.setAttribute('aria-current','page');
+    if(list){const li=document.createElement('li');li.append(link);list.append(li);}
+    else (footer.querySelector('.fbase,.flinks')||footer).append(link);
+  });
+
   if(location.pathname.startsWith('/careers/')){
     const wrap=document.querySelector('.page-hero .wrap');
     if(wrap&&!wrap.querySelector('a[href="/careers.html#apply"]')){
@@ -112,7 +122,7 @@
         ['Explore',[I('retail-shops','Retail'),I('restaurants','Restaurants'),['/industries.html','All industries']]],
       ]],
       ['Resources', [
-        ['Learn',[['/guides.html','Guides'],['/blog.html','Journal'],['/glossary.html','Glossary']]],
+        ['Learn',[['/guides.html','Guides'],['/blog.html','Journal'],['/glossary.html','Glossary'],['/ui-guide.html','UI guide']]],
         ['Get help',[['/faq.html','FAQs'],['/support.html','Support & feedback'],['/how-it-works.html','How it works']]],
       ]],
       ['Company', [

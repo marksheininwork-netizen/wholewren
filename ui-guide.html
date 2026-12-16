@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI Guide | Wholewren</title><meta name="description" content="Wholewren’s practical design standards for navigation, footers, premium buttons, forms and accessible web and app interfaces.">
+<link rel="canonical" href="https://wholewren.com/ui-guide.html"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/style.css">
+</head><body><a class="ui-skip" href="#ui-main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="mark logo" href="/" aria-label="Wholewren home"><img src="/assets/brand/logos/wholewren-wordmark-reversed.svg" alt="Wholewren" width="163" height="30"></a>
+    <div class="links"><a href="/services.html">Services</a><a href="/features.html">Capabilities</a><a href="/industries.html">Industries</a><a href="/blog.html">Journal</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></div>
+    <a class="tel" href="tel:+19179305128"><span class="num">+1 (917) 930-5128</span></a>
+    <details class="menu"><summary>Menu</summary><div class="menu-panel"><a href="/services.html">Services</a><a href="/features.html">100 capabilities</a><a href="/industries.html">Industries</a><a href="/guides.html">Guides</a><a href="/blog.html">Journal</a><a href="/pricing.html">Pricing</a><a href="/quote.html">Project planner</a><a href="/careers.html">Careers</a><a href="/partnerships.html">Partnerships</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></div></details>
+  </div>
+</nav>
+<main id="ui-main" class="ui-guide">
+<header class="band page-hero"><div class="wrap"><span class="ui-badge">Wholewren design system · v1</span><h1>UI guide</h1><p class="lede">Quiet surfaces, clear actions, and a navigation system people can use without thinking about it.</p><div class="cta"><a class="btn solid" href="#buttons">Explore buttons</a><a class="btn" href="#rollout">Apply this guide</a></div></div></header>
+<section class="band ui-band" aria-label="On this page"><div class="wrap"><h2>One system. Distinct brands.</h2><p class="ui-summary">Share spacing, curves, keyboard behavior, and interaction patterns. Keep each product’s logo, typography, and color voice.</p><nav class="ui-toc" aria-label="Guide sections"><a href="#navigation">Navigation</a><a href="#buttons">Buttons</a><a href="#footer">Footer</a><a href="#forms">Forms and status</a><a href="#rollout">Rollout checks</a></nav></div></section>
+<section class="band" id="navigation"><div class="wrap"><h2>Navigation</h2><div class="ui-grid">
+<article class="ui-card"><h3>Desktop</h3><p>Keep the logo as Home, group related links, and put one principal action at the right. Use disclosure buttons for grouped links and show the current page.</p></article>
+<article class="ui-card"><h3>Phone and apps</h3><p>Collapse the web menu into a labeled button. In a logged-in app, prefer the existing tab bar or sidebar to a marketing menu. Keep the active destination visible.</p></article>
+<details class="ui-card"><summary>Try a keyboard-friendly disclosure</summary><p>Tab to its label, then use Enter or Space to open it. Try Escape in the site’s top navigation to close an open menu.</p></details>
+<article class="ui-card"><h3>Motion</h3><p>Use short transitions for a change of state, not a delay before content appears. With reduced motion on, remove the movement and keep the state change.</p></article>
+</div></div></section>
+<section class="band ui-band" id="buttons"><div class="wrap"><h2>Premium buttons</h2><div class="ui-grid">
+<article class="ui-card"><h3>One clear next step</h3><p>Make the primary action a filled pill. Use an outline for the useful alternative, and links for supporting actions. Use verb labels that tell people what happens.</p><div class="ui-demos"><a class="btn solid" href="/quote.html">Request a quote</a><a class="btn ghost" href="/services.html">View services</a></div></article>
+<article class="ui-card"><h3>Shape and touch</h3><p>44 CSS px minimum height for button and menu targets. Keep enough space between controls. Use 22 px corners on panels and a full curve on buttons, not on every surface.</p><div class="ui-demos"><button type="button" class="btn solid" disabled>Unavailable</button><a class="btn ghost" href="#forms">See follow-through</a></div></article>
+</div></div></section>
+<section class="band" id="footer"><div class="wrap"><h2>A useful footer</h2><div class="ui-grid">
+<article class="ui-card"><h3>Public sites</h3><p>Start with the brand, then group Services, Company, Resources, and Legal. Keep real Support, Privacy, Accessibility and cookie controls discoverable. Use links people can actually open.</p></article>
+<article class="ui-card"><h3>Apps and examples</h3><p>Apps need Help, Privacy, and account actions where people expect them, not a long sitemap. Example sites should use only real routes and never include invented business policies or contacts.</p></article>
+</div></div></section>
+<section class="band ui-band" id="forms"><div class="wrap"><h2>Forms and feedback</h2><div class="ui-grid">
+<article class="ui-card"><h3>Be explicit</h3><p>Use visible labels, show what’s required, explain errors beside the affected field, and keep typed input on failure.</p></article>
+<article class="ui-card"><h3>Show what happened</h3><p>Distinguish saving from saved. Treat keyboard focus, success, errors, empty states, and reduced motion as part of the design. Never use color as the only signal.</p></article>
+</div></div></section>
+<section class="band" id="rollout"><div class="wrap"><h2>Apply it to a project</h2><div class="ui-grid">
+<article class="ui-card"><h3>Reusable tokens</h3><p><span class="ui-swatch ui-swatch-paper"></span>Paper · <span class="ui-swatch ui-swatch-ink"></span>Ink · <span class="ui-swatch ui-swatch-rust"></span>Rust</p><p>These colors are Wholewren’s. App themes can use their own palette while keeping the geometry and controls.</p><pre tabindex="0" aria-label="CSS design tokens"><code>--ww-target: 44px;
+--ww-pill: 999px;
+--ww-surface: 22px;
+--ww-speed: 180ms;
+--ww-ease: cubic-bezier(.2,.75,.3,1);</code></pre></article>
+<article class="ui-card"><h3>Before release</h3><ol class="ui-list"><li>Check at 320 px and desktop: no unwanted horizontal scrolling.</li><li>Use Tab, Enter, and Escape through every menu and action.</li><li>Verify contrast and visible focus in the intended color modes.</li><li>Check the existing forms, app actions, routes, and privacy gates.</li><li>Test the deployed URL on a real device before marking the rollout done.</li></ol></article>
+</div></div></section>
+</main>
+<footer>
+  <div class="wrap fgrid">
+    <div class="fbrand"><img class="flogo" src="/assets/brand/logos/wholewren-wordmark-reversed.svg" alt="Wholewren" width="174" height="32"><p>Digital marketing, websites and AI tools for businesses, done for you.</p><p><a href="tel:+19179305128"><span class="num">+1 (917) 930-5128</span></a><br><a href="mailto:support@wholewren.com">support@wholewren.com</a></p></div>
+    <div><h3>Services</h3><ul><li><a href="/services/social-media-videos.html">Social media videos</a></li><li><a href="/services/social-media-images.html">Social media images</a></li><li><a href="/services/social-media-management.html">Social posts and scheduling</a></li><li><a href="/services/newsletters.html">Email newsletters</a></li><li><a href="/services/websites.html">Websites</a></li><li><a href="/services/ai-assistants.html">AI assistants</a></li><li><a href="/services/ai-receptionist.html">AI receptionist</a></li><li><a href="/services/business-email.html">Business email</a></li><li><a href="/services/blog-content.html">Blog and SEO content</a></li><li><a href="/services.html">All services</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="/about.html">About</a></li><li><a href="/how-it-works.html">How it works</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/industries.html">Industries</a></li><li><a href="/careers.html">Careers</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
+    <div><h3>Resources</h3><ul><li><a href="/guides.html">Guides</a></li><li><a href="/glossary.html">Glossary</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div>
+    <div><h3>Legal</h3><ul><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li><li><a href="/cookies.html">Cookie policy</a></li><li><a href="/ai-policy.html">How we use AI</a></li><li><a href="/acceptable-use.html">Acceptable use</a></li><li><a href="/accessibility.html">Accessibility</a></li><li><button type="button" class="linkbtn" data-cookie-open>Cookie settings</button></li></ul></div>
+    <div class="nav-extra"><h3>Explore</h3><ul><li><a href="/features.html">100 capabilities</a></li><li><a href="/blog.html">Journal</a></li><li><a href="/quote.html">Project planner</a></li><li><a href="/partnerships.html">Partnerships</a></li><li><a href="/careers.html#apply">Careers</a></li></ul></div>
+  </div>
+  <div class="wrap fbase"><a href="#ui-main">Back to top</a><span>© <span id="yr">2026</span> Wholewren</span></div>
+</footer>
+<div class="cookie" id="cookie" role="dialog" aria-labelledby="ck-h" hidden>
+  <h2 id="ck-h">Cookies on this site</h2>
+  <p>We only use storage that the site needs to work, such as remembering this choice. We do not use advertising or tracking cookies. <a href="/cookies.html">Cookie policy</a></p>
+  <div class="row"><button type="button" class="btn solid" data-cookie="accept">Accept</button><button type="button" class="btn ghost" data-cookie="essential">Essential only</button></div>
+</div>
+
+<script src="/assets/site.js"></script></body></html>
