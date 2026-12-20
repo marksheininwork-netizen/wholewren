@@ -1,0 +1,20 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color:#172c27;background:#f7f5ee;font:100%/1.55 system-ui,sans-serif}
+body{margin:0} header,main,footer{width:min(100% - 2.25rem,68rem);margin-inline:auto}
+a{color:#194838;text-underline-offset:.2em}
+a:focus-visible,input:focus-visible{outline:3px solid #a44427;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:#fff;padding:.75rem}
+.skip:focus{transform:none} nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d8ddd0;gap:1rem;padding:1rem 0}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+.wordmark{font:700 1.6rem Georgia,serif;text-decoration:none}
+.intro{padding:clamp(2.5rem,9vw,7rem) 0 3rem}.eyebrow{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#87371f;font-weight:700}
+h1,h2{font-family:Georgia,serif;line-height:1.05}h1{font-size:clamp(2.4rem,8vw,6.4rem);margin:.25em 0;letter-spacing:-.053em}
+h2{font-size:clamp(1.45rem,4vw,2.35rem)}.lede{max-width:36rem;font-size:clamp(1rem,2.4vw,1.35rem)}
+.primary{display:inline-flex;align-items:center;min-height:44px;color:white;background:#194838;padding:.65rem 1.2rem;border-radius:999px;text-decoration:none;font-weight:700}
+.featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:0 0 3rem}
+.featured div{padding:1.1rem 1.3rem;background:#e8eddf;border:1px solid #d8ddd0;border-radius:1.3rem}
+.featured h2{margin-top:.32em}.featured p{margin-bottom:.3em}
+label{display:block;font-weight:700}input{width:min(100%,24rem);font:inherit;color:inherit;min-height:44px;padding:.55rem .8rem;border:1px solid #63756a;border-radius:.6rem;background:white}
+.reference-list{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.6rem}
+.reference-list a{display:flex;align-items:center;min-height:44px;border:1px solid #d1d9cc;background:#fffefa;border-radius:.65rem;padding:.4rem .8rem;overflow-wrap:anywhere}
+.reference-list a:hover{background:#e8eddf}footer{margin-top:3rem;border-top:1px solid #d8ddd0;padding:1rem 0 2rem}
