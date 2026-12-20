@@ -39,6 +39,45 @@
   });
   button.disabled=false;
 
+  let verification=null;
+  function cleanVerification(entry){
+    if(!entry)return;
+    clearTimeout(entry.timer);
+    if(entry.widget!==null)try{entry.cf?.remove(entry.widget);}catch{}
+    if(verification===entry)verification=null;
+  }
+  function prepareVerification(){
+    if(verification && !verification.failed && (!verification.issuedAt || Date.now()-verification.issuedAt<240000))return verification;
+    cleanVerification(verification);
+    const entry={cf:null,widget:null,timer:null,issuedAt:0,failed:false};
+    verification=entry;
+    entry.promise=(async()=>{
+      entry.cf=await Promise.race([turnstileReady,new Promise(resolve=>{entry.timer=setTimeout(()=>resolve(null),12000);})]);
+      clearTimeout(entry.timer);
+      if(!entry.cf)throw Error('Verification did not load.');
+      const token=await new Promise((resolve,reject)=>{
+        const failure=()=>reject(Error('Verification did not finish.'));
+        entry.timer=setTimeout(failure,90000);
+        entry.widget=entry.cf.render(challenge,{
+          sitekey:'0x4AAAAAAG5QMCdHiihB0rko',action:'ww_contact',appearance:'interaction-only',execution:'execute',
+          callback:value=>{entry.issuedAt=Date.now();resolve(value);},
+          'error-callback':failure,'expired-callback':()=>{entry.failed=true;failure();},'timeout-callback':failure
+        });
+        entry.cf.execute(entry.widget);
+      });
+      clearTimeout(entry.timer);
+      return token;
+    })().catch(()=>{
+      entry.failed=true;
+      cleanVerification(entry);
+      return null;
+    });
+    return entry;
+  }
+  // Start only once the visitor actually interacts with the form. Nothing
+  // typed into the form is sent until the visitor presses Send enquiry.
+  if(!test)form.addEventListener('focusin',()=>prepareVerification(),{once:true});
+
   async function sendCheck(event){
     event.preventDefault();
     if(button.disabled)return;
@@ -54,25 +93,17 @@
       body.inquiryId=retryRef;
     }
     const ref=body.inquiryId;
-    let widget=null,timer;
+    let entry=null;
     button.disabled=true;
     button.setAttribute('aria-busy','true');
-    status.textContent=test?'Checking this test…':'Checking for spam…';
+    status.textContent='Step 1 of 3: Verifying…';
     try {
-      const cf=await Promise.race([turnstileReady,new Promise(resolve=>{timer=setTimeout(()=>resolve(null),12000);})]);
-      clearTimeout(timer);
-      if(!cf)throw Error('Verification did not load.');
-      const turnstileToken=await new Promise((resolve,reject)=>{
-        const failure=()=>reject(Error('Verification did not finish.'));
-        timer=setTimeout(failure,90000);
-        widget=cf.render(challenge,{
-          sitekey:'0x4AAAAAAG5QMCdHiihB0rko',action:'ww_contact',appearance:'interaction-only',execution:'execute',
-          callback:resolve,'error-callback':failure,'expired-callback':failure,'timeout-callback':failure
-        });
-        cf.execute(widget);
-      });
-      clearTimeout(timer);
-      status.textContent=test?'Sending the fictional enquiry…':'Sending your enquiry…';
+      entry=prepareVerification();
+      const turnstileToken=await entry.promise;
+      if(!turnstileToken||entry.failed||Date.now()-entry.issuedAt>=240000)throw Error('Verification did not finish.');
+      // Tokens are single-use, even if the request times out.
+      if(verification===entry)verification=null;
+      status.textContent='Step 2 of 3: Saving and sending…';
       const endpoint='https://contact-relay-check.marksheininwork.workers.dev/'+(test?'contact':'live-contact');
       const response=await fetch(endpoint,{
         method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',
@@ -80,13 +111,12 @@
       });
       const receipt=await response.json().catch(()=>({code:'gateway_'+response.status}));
       if(!response.ok||receipt.ok!==true||receipt.inquiryId!==ref)throw Error('No confirmed receipt'+(receipt.code?' ('+receipt.code+')':'')+'.');
-      status.textContent=(test?'Test enquiry accepted.':'Your enquiry was received.')+' Reference: '+ref;
+      status.textContent='Step 3 of 3: '+(test?'Test enquiry accepted.':'Your enquiry was received.')+' Reference: '+ref;
       if(!test){form.reset();retryRef=null;retryFingerprint=null;}
     } catch (error) {
       status.textContent=test?(error instanceof Error?error.message:'No confirmed receipt.')+' This was only a test.':'We could not confirm delivery. Your message is still here. Try again, or email support@wholewren.com.';
     } finally {
-      clearTimeout(timer);
-      if(widget!==null)try{window.turnstile?.remove(widget);}catch{}
+      cleanVerification(entry);
       button.disabled=false;
       button.removeAttribute('aria-busy');
     }
