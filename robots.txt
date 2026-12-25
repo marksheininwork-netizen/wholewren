@@ -1,3 +1,9 @@
 User-agent: *
 Disallow: /brand.html
+
+# ChatGPT web search crawler
+User-agent: OAI-SearchBot
+Disallow: /brand.html
+Allow: /
+
 Sitemap: https://wholewren.com/sitemap.xml
