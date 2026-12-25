@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://wholewren.com/</loc></url>
+  <url><loc>https://wholewren.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wholewren.com/services.html</loc></url>
   <url><loc>https://wholewren.com/services/social-media-videos.html</loc></url>
   <url><loc>https://wholewren.com/services/social-media-images.html</loc></url>
   <url><loc>https://wholewren.com/services/social-media-management.html</loc></url>
   <url><loc>https://wholewren.com/services/newsletters.html</loc></url>
-  <url><loc>https://wholewren.com/services/websites.html</loc></url>
+  <url><loc>https://wholewren.com/services/websites.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wholewren.com/services/ai-assistants.html</loc></url>
-  <url><loc>https://wholewren.com/services/ai-receptionist.html</loc></url>
+  <url><loc>https://wholewren.com/services/ai-receptionist.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wholewren.com/services/business-email.html</loc></url>
   <url><loc>https://wholewren.com/services/blog-content.html</loc></url>
   <url><loc>https://wholewren.com/services/branding.html</loc></url>
@@ -27,7 +27,7 @@
   <url><loc>https://wholewren.com/industries/law-firms.html</loc></url>
   <url><loc>https://wholewren.com/industries/accounting.html</loc></url>
   <url><loc>https://wholewren.com/industries/contractors.html</loc></url>
-  <url><loc>https://wholewren.com/industries/plumbers-and-hvac.html</loc></url>
+  <url><loc>https://wholewren.com/industries/plumbers-and-hvac.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wholewren.com/industries/cleaning-services.html</loc></url>
   <url><loc>https://wholewren.com/industries/fitness-studios.html</loc></url>
   <url><loc>https://wholewren.com/industries/retail-shops.html</loc></url>
@@ -186,7 +186,7 @@
   <url><loc>https://wholewren.com/careers/social-media-manager.html</loc></url>
   <url><loc>https://wholewren.com/careers/client-success-manager.html</loc></url>
   <url><loc>https://wholewren.com/careers/automation-specialist.html</loc></url>
-  <url><loc>https://wholewren.com/about.html</loc></url>
+  <url><loc>https://wholewren.com/about.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://wholewren.com/how-it-works.html</loc></url>
   <url><loc>https://wholewren.com/pricing.html</loc></url>
   <url><loc>https://wholewren.com/contact.html</loc></url>
@@ -198,8 +198,11 @@
   <url><loc>https://wholewren.com/acceptable-use.html</loc></url>
   <url><loc>https://wholewren.com/accessibility.html</loc></url>
   <url><loc>https://wholewren.com/sitemap.html</loc></url>
-<url><loc>https://wholewren.com/features.html</loc></url><url><loc>https://wholewren.com/blog.html</loc></url><url><loc>https://wholewren.com/partnerships.html</loc></url><url><loc>https://wholewren.com/quote.html</loc></url><url><loc>https://wholewren.com/guides/enterprise-website-blueprint.html</loc></url>  <url><loc>https://wholewren.com/quote.html</loc></url>
+  <url><loc>https://wholewren.com/features.html</loc></url>
+  <url><loc>https://wholewren.com/blog.html</loc></url>
   <url><loc>https://wholewren.com/partnerships.html</loc></url>
+  <url><loc>https://wholewren.com/quote.html</loc></url>
+  <url><loc>https://wholewren.com/guides/enterprise-website-blueprint.html</loc></url>
   <url><loc>https://wholewren.com/reviews.html</loc></url>
   <url><loc>https://wholewren.com/testimonials.html</loc></url>
   <url><loc>https://wholewren.com/newsletter.html</loc></url>
