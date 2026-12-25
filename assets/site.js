@@ -183,7 +183,7 @@
         ['Get help',[['/faq.html','FAQs'],['/support.html','Support & feedback'],['/how-it-works.html','How it works']]],
       ]],
       ['Company', [
-        ['Wholewren',[['/about.html','About'],['/contact.html','Contact'],['/partnerships.html','Partnerships']]],
+        ['Wholewren',[['/about.html','About'],['/portfolio.html','Portfolio'],['/contact.html','Contact'],['/partnerships.html','Partnerships']]],
         ['Work with us',[['/careers.html','Careers'],['/sales-partner/','Sales partners'],['/quote.html','Request a quote']]],
       ]],
     ];
