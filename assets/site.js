@@ -179,11 +179,12 @@
         ['Explore',[I('retail-shops','Retail'),I('restaurants','Restaurants'),['/industries.html','All industries']]],
       ]],
       ['Resources', [
-        ['Learn',[['/guides.html','Guides'],['/blog.html','Journal'],['/glossary.html','Glossary'],['/ui-guide.html','UI guide']]],
+        ['Learn',[['/guides.html','Guides'],['/blog.html','Journal'],['/glossary.html','Glossary']]],
         ['Get help',[['/faq.html','FAQs'],['/support.html','Support & feedback'],['/how-it-works.html','How it works']]],
       ]],
       ['Company', [
-        ['Wholewren',[['/about.html','About'],['/portfolio.html','Portfolio'],['/contact.html','Contact'],['/partnerships.html','Partnerships']]],
+        ['Wholewren',[['/about.html','About'],['/contact.html','Contact'],['/partnerships.html','Partnerships']]],
+        ['Portfolio & design',[['/portfolio.html','Portfolio'],['/projects/','Interactive website examples'],['/ui-guide.html','UI kit'],['/ui-components.html','UI components'],['/designs/','Design reference library']]],
         ['Work with us',[['/careers.html','Careers'],['/sales-partner/','Sales partners'],['/quote.html','Request a quote']]],
       ]],
     ];

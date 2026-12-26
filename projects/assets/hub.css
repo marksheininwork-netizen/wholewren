@@ -21,3 +21,6 @@ header p{max-width:56ch;color:#4f4b43;font-size:19px}
 .pages a{font:500 12px ui-monospace,Menlo,monospace;border:1px solid rgba(0,0,0,.14);padding:.3em .7em;border-radius:99px}
 .pages a:hover{background:#141414;color:#fff}
 footer{padding:30px 0 60px;color:#6b665c;font-size:14px;border-top:1px solid rgba(0,0,0,.1)}
+
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.sitebar{flex-wrap:wrap;gap:8px}.sitebar span{flex-wrap:wrap}.sitebar a{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
