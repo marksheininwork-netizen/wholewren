@@ -63,7 +63,7 @@ jobs:
                       (root / f'{page}-{n}.jpg').write_bytes(base64.b64decode(data.split(',', 1)[1]))
               score, lcp, cls, tbt = map(statistics.median, zip(*results))
               lines.append(f'| {page} | {score:.0f} | {lcp:.0f} | {cls:.3f} | {tbt:.0f} |')
-              if score < 90:
+              if score < 90 or cls > 0.1:
                   failures.append(page)
           lines.extend(['', 'Screenshots represent the initial load, including any first-visit terms dialog.', 'A score is not a guarantee of real-world performance.'])
           summary = '\n'.join(lines) + '\n'
@@ -72,7 +72,7 @@ jobs:
               output.write(summary)
           print(summary)
           if failures:
-              raise SystemExit('Median below 90: ' + ', '.join(failures))
+              raise SystemExit('Median performance below 90 or CLS above 0.1: ' + ', '.join(failures))
           PY
       - name: Save raw reports and screenshots
         if: always()
