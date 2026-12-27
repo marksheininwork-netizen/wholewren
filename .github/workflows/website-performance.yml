@@ -1,0 +1,84 @@
+name: Wholewren website performance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/website-performance.yml'
+permissions:
+  contents: read
+concurrency:
+  group: wholewren-performance
+  cancel-in-progress: false
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    if: github.event.repository.private == false
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Lighthouse
+        run: npm install --global lighthouse@13.9.0
+      - name: Collect three fresh mobile runs per page
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p performance-reports
+          pages=(home websites portfolio)
+          urls=(https://wholewren.com/ https://wholewren.com/services/websites.html https://wholewren.com/portfolio.html)
+          for i in "${!pages[@]}"; do
+            for run in 1 2 3; do
+              lighthouse "${urls[$i]}" --chrome-flags="--headless --disable-dev-shm-usage --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output=html --output-path="performance-reports/${pages[$i]}-$run" --quiet
+            done
+          done
+      - name: Summarize medians and check performance target
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, statistics
+          from pathlib import Path
+          pages = {
+              'home': 'https://wholewren.com/',
+              'websites': 'https://wholewren.com/services/websites.html',
+              'portfolio': 'https://wholewren.com/portfolio.html'
+          }
+          root = Path('performance-reports')
+          lines = ['# Mobile Lighthouse results', '', 'Three runs per page; medians. Lab data, not field INP.', '', '| Page | Performance | LCP (ms) | CLS | TBT (ms) |', '|---|---:|---:|---:|---:|']
+          failures = []
+          for page, expected in pages.items():
+              results = []
+              for n in range(1, 4):
+                  report = json.loads((root / f'{page}-{n}.report.json').read_text())
+                  if report.get('runtimeError') or report.get('requestedUrl') != expected or report.get('finalDisplayedUrl', report.get('finalUrl')) != expected:
+                      raise SystemExit(f'Invalid or redirected audit for {page} run {n}; inspect report.')
+                  audits = report['audits']
+                  score = report['categories']['performance']['score']
+                  if score is None:
+                      raise SystemExit(f'Missing performance score: {page} run {n}')
+                  results.append((score * 100, audits['largest-contentful-paint']['numericValue'], audits['cumulative-layout-shift']['numericValue'], audits['total-blocking-time']['numericValue']))
+                  data = audits.get('final-screenshot', {}).get('details', {}).get('data', '')
+                  if data.startswith('data:image/jpeg;base64,'):
+                      (root / f'{page}-{n}.jpg').write_bytes(base64.b64decode(data.split(',', 1)[1]))
+              score, lcp, cls, tbt = map(statistics.median, zip(*results))
+              lines.append(f'| {page} | {score:.0f} | {lcp:.0f} | {cls:.3f} | {tbt:.0f} |')
+              if score < 90:
+                  failures.append(page)
+          lines.extend(['', 'Screenshots represent the initial load, including any first-visit terms dialog.', 'A score is not a guarantee of real-world performance.'])
+          summary = '\n'.join(lines) + '\n'
+          (root / 'summary.md').write_text(summary)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
+              output.write(summary)
+          print(summary)
+          if failures:
+              raise SystemExit('Median below 90: ' + ', '.join(failures))
+          PY
+      - name: Save raw reports and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wholewren-lighthouse-${{ github.run_id }}
+          path: performance-reports/
+          retention-days: 7
+          if-no-files-found: warn
