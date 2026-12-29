@@ -5,7 +5,7 @@ Static site for https://wholewren.com, served by GitHub Pages (deployed by `.git
 ## Pages (200)
 - Core: home, about, how it works, pricing, contact, FAQ, careers, site map, brand, 404
 - Legal: privacy, terms, cookies, how we use AI, acceptable use, accessibility
-- `services/` (20), `industries/` (24), `guides/` (40), `glossary/` (94), `careers/` (6)
+- `services/` (28), `industries/` (24), `guides/` (40), `glossary/` (94), `careers/` (6)
 
 ## Editing
 All HTML is generated. Edit the data or templates in `tools/`, then run:
@@ -19,6 +19,10 @@ All HTML is generated. Edit the data or templates in `tools/`, then run:
 - Logos: `assets/brand/logos/` (from the Wholewren brand identity); favicons and `site.webmanifest` at the root
 - Brand colours: ink #191717, rust #A05635, ember #D9875F, bark #6B3520, clay #EBD9C8, cream #FAF5EC; fonts Poppins + Inter
 
+
+## Advanced AI solutions
+
+The eight premium AI packages are maintained in `tools/advanced_ai_services.json`, with committed service pages, pricing, quote planner, navigation and sitemap links. Public prices are proposal anchors and negotiable through a written scope. The existing managed receptionist price is unchanged. Deployment publishes the committed HTML; do not run a full-site rebuild over the production tree without reviewing differences, since some live pages contain manually refined content.
 
 ## Forms, reviews and publishing
 
