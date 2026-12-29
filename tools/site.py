@@ -3,6 +3,10 @@ import os, sys, re, html, shutil
 from data_services import SERVICES
 from growth_services import GROWTH, expand_services
 expand_services(SERVICES)
+import json
+ADVANCED_AI = json.load(open(os.path.join(os.path.dirname(__file__), 'advanced_ai_services.json'), encoding='utf-8'))
+for p in ADVANCED_AI:
+    SERVICES.append(dict(slug=p['slug'], name=p['name'], group='Advanced AI solutions', short=p['short'], lede=p['lede'], intro=p['intro'], includes=p['includes'], good_for=p['good'], faqs=p['faqs'], related=p['related'], package=p))
 from data_more import INDUSTRIES, CAREERS
 from data_guides import GUIDES
 from data_glossary import GLOSSARY
@@ -147,7 +151,10 @@ grouped = ''
 for g in growth_groups:
     group_cards = [(f'/services/{slug}.html', title, short) for slug,title,short,group in GROWTH if g == group]
     grouped += f'<section class="ww-service-group" id="{slugify(g)}"><div class="head"><h2>{E(g)}</h2></div>{cards(group_cards)}</section>'
-more = cards([(f'/services/{s["slug"]}.html',s["name"],s["short"]) for s in SERVICES if s["slug"] not in growth_slugs])
+advanced_slugs = {p['slug'] for p in ADVANCED_AI}
+advanced_cards = cards([(f'/services/{p["slug"]}.html', p["name"], p["short"]) for p in ADVANCED_AI])
+grouped += f'<section class="ww-service-group" id="advanced-ai-solutions"><div class="head"><h2>Advanced AI solutions</h2><a class="more" href="/pricing.html#advanced-ai-pricing">Premium package pricing →</a></div>{advanced_cards}</section>'
+more = cards([(f'/services/{s["slug"]}.html',s["name"],s["short"]) for s in SERVICES if s["slug"] not in growth_slugs and s["slug"] not in advanced_slugs])
 pages['services.html'] = page('services.html', 'Services | Wholewren', 'Website redesign, local SEO, lead follow-up, booking, AI receptionists, CRM, email marketing, short-form video and social media management.', hero('Get found. Get booked. Follow through.', 'Website, marketing and operations help for local service businesses. Start with one bottleneck, then add support where it makes sense.', 'Wholewren services', '<div class="cta"><a class="btn" href="/quote.html">Request a written quote</a><a class="more" href="#find-choose">Explore services ↓</a></div>') + f'<div class="band"><div class="wrap">{grouped}<section class="ww-service-group" id="more-services"><div class="head"><h2>More ways we can help</h2></div>{more}</section></div></div>', crumbs=[('/services.html', 'Services')])
 for n, s in enumerate(SERVICES):
     inc = ''.join(f'<div class="inc">{icon(k)}<h3>{t}</h3><p>{d}</p></div>' for k, (t, d) in enumerate(s['includes']))
@@ -158,9 +165,14 @@ for n, s in enumerate(SERVICES):
     gd = [g for g in GUIDES if g[4] == s['slug']]
     gdh = ''.join(f'<li><a href="/guides/{g[0]}.html">{g[1]}</a></li>' for g in gd)
     learn = f'<section class="band"><div class="wrap split"><div><h2>Learn more</h2></div><div>{"<ul class=list>"+gdh+"</ul>" if gdh else ""}{"<div class=chips>"+glh+"</div>" if glh else ""}</div></div></section>' if (gdh or glh) else ''
+    price = ''
+    if 'package' in s:
+        p = s['package']
+        price = f'<section class="band" id="package-pricing"><div class="wrap split"><div><h2>Starting proposal · USD</h2></div><div class="prose"><p><strong>{E(p["setup"])} {"audit" if p["key"] == "audit" else "implementation"} · {E(p["monthly"])}</strong></p><p>{E(p["priceNote"])} Pricing is negotiable based on scope, volume and support. A written quote is required before launch.</p><p><a class="btn" href="/quote.html?service={E(p["key"])}">Discuss scope and pricing</a></p></div></div></section>'
     body = hero(s['name'], s['lede'], s['group'], f'<div class="cta"><a class="tel" href="{TELH}">Call {TEL}</a><a class="btn" href="/quote.html">Request a written quote</a></div>') + f'''
 <section class="band"><div class="wrap split"><div><h2>Overview</h2></div><div class="prose"><p>{s["intro"]}</p></div></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap"><h2>What's included</h2><div class="incs">{inc}</div></div></section>
+{price}
 {steps_band()}
 <section class="band"><div class="wrap split"><div><h2>Good for</h2></div><div class="chips">{gf}</div></div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap split"><div><h2>Common questions</h2></div>{faq_block(s["faqs"])}</div></section>

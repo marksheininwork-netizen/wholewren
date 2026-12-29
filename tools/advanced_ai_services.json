@@ -1,0 +1,459 @@
+[
+  {
+    "slug": "advanced-ai-voice",
+    "key": "voice",
+    "name": "Advanced AI voice agents",
+    "short": "Multi-step calls, lead qualification, booking, CRM updates and staff handoffs.",
+    "lede": "Move beyond answering calls to completing approved, multi-step workflows.",
+    "intro": "Build on a receptionist with a custom voice agent that can qualify inquiries, check appointment availability and record the next step. Start with a supervised test line and connect live calls only after approval.",
+    "setup": "$5,000",
+    "monthly": "$2,500/month",
+    "priceNote": "Advanced implementation and ongoing management are scoped separately from our existing managed receptionist. Phone, carrier, AI usage, SMS and integrations are separately disclosed.",
+    "includes": [
+      [
+        "Conversation design",
+        "Approved scripts, business knowledge, multi-turn qualification and clear fallback rules."
+      ],
+      [
+        "Booking and CRM",
+        "Connect supported calendars and CRM, validate entries and avoid duplicate bookings."
+      ],
+      [
+        "Staff handoff",
+        "Defined transfer, urgent-call and fallback paths, tested with your team."
+      ],
+      [
+        "Pilot and monitoring",
+        "Synthetic test calls, review of errors and handoffs, and an agreed monthly improvement process."
+      ]
+    ],
+    "good": [
+      "plumbers-and-hvac",
+      "contractors",
+      "auto-repair",
+      "salons-and-spas",
+      "real-estate"
+    ],
+    "faqs": [
+      [
+        "Can I keep my existing number?",
+        "We first confirm carrier and provider compatibility, then test routing on a non-live line."
+      ],
+      [
+        "Can it make outbound calls?",
+        "Only approved, permission-based reminders or follow-ups where supported; no unsolicited robocalling. Provider fees and applicable requirements are checked before activation."
+      ],
+      [
+        "Does it replace my staff?",
+        "No. It handles agreed routine workflows and sends uncertain, urgent or complex matters to staff."
+      ]
+    ],
+    "related": [
+      "ai-receptionist",
+      "booking-reminders",
+      "crm-automation"
+    ],
+    "timeline": "3–6 weeks",
+    "scope": "Conversation design, a test line, approved routing, booking or CRM validation and a controlled pilot."
+  },
+  {
+    "slug": "ai-sales-agent",
+    "key": "sdr",
+    "name": "AI sales development agents",
+    "short": "Research qualified prospects, personalize outreach and route interested replies to sales.",
+    "lede": "Give your sales team a more focused, measurable prospecting workflow.",
+    "intro": "A custom AI-assisted sales system for business-to-business companies. We design prospect criteria, research workflows, relevant draft messages, reply triage and meeting handoff. Outreach is enabled only on approved channels after a deliverability and permission review.",
+    "setup": "$8,000",
+    "monthly": "$2,000/month",
+    "priceNote": "Data subscriptions, sending infrastructure and volume-based providers are separate. No guaranteed meetings or sales.",
+    "includes": [
+      [
+        "Prospect qualification",
+        "Define target accounts, exclude unsuitable contacts, verify business context and deduplicate."
+      ],
+      [
+        "Personalized drafts",
+        "Ground messages in verified facts, review against your brand voice and avoid false claims."
+      ],
+      [
+        "Managed sequences",
+        "Configure approved channels with caps, suppression, opt-outs and stop-on-reply rules."
+      ],
+      [
+        "Meeting handoff and reports",
+        "Route interested replies to a human, track outcomes and improve based on reviewed metrics."
+      ]
+    ],
+    "good": [
+      "coaches-and-consultants",
+      "startups",
+      "accounting",
+      "property-management"
+    ],
+    "faqs": [
+      [
+        "Will you spam people?",
+        "No. Contact eligibility, channel rules, sender reputation, opt-outs and approval must be checked before sending."
+      ],
+      [
+        "Do you guarantee meetings?",
+        "No. We agree on the process, measurement and deliverables; outcomes depend on fit and the market."
+      ],
+      [
+        "Can I approve messages?",
+        "Yes. Start with review-required drafts and enable any eligible automation only after approval."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "email-reactivation",
+      "automation"
+    ],
+    "timeline": "3–6 weeks",
+    "scope": "Targeting rules, verified research, draft sequences, suppression controls and a reply handoff pilot."
+  },
+  {
+    "slug": "ai-lead-reactivation",
+    "key": "reactivation",
+    "name": "AI lead follow-up & reactivation",
+    "short": "Respond promptly to new inquiries and reconnect with eligible past leads.",
+    "lede": "Build a repeatable response and follow-up process, from first inquiry to next action.",
+    "intro": "Connect an approved lead source to an owned queue. Respond with approved messages, remind staff about stalled estimates and run relevant reactivation campaigns for eligible contacts in your existing database.",
+    "setup": "$3,000",
+    "monthly": "$400/month",
+    "priceNote": "Quotes depend on the number of sources, integrations, channels and campaign volume. Email, SMS and other provider charges may apply.",
+    "includes": [
+      [
+        "Lead intake",
+        "Capture agreed website, CRM or call events and assign a clear owner."
+      ],
+      [
+        "Prompt follow-up",
+        "Set approved templates, timing, channels and staff alerts."
+      ],
+      [
+        "Reactivation",
+        "Segment eligible past contacts and schedule relevant, approved campaigns."
+      ],
+      [
+        "Stop rules and reporting",
+        "Stop on reply, opt-out or completion; review response times and pending leads."
+      ]
+    ],
+    "good": [
+      "contractors",
+      "plumbers-and-hvac",
+      "cleaning-services",
+      "auto-repair",
+      "salons-and-spas"
+    ],
+    "faqs": [
+      [
+        "Can we use our current CRM?",
+        "We start with your existing tools and confirm supported integrations."
+      ],
+      [
+        "Can we message old contacts?",
+        "Only eligible contacts with appropriate permission and suppression checks. We review the list first."
+      ],
+      [
+        "Can we start with email?",
+        "Yes. SMS or other channels are optional and separately scoped."
+      ]
+    ],
+    "related": [
+      "lead-follow-up",
+      "email-reactivation",
+      "crm-automation"
+    ],
+    "timeline": "2–4 weeks",
+    "scope": "One lead source, segmentation, approved response and reactivation sequences, stop rules and reporting."
+  },
+  {
+    "slug": "ai-operations-team",
+    "key": "team",
+    "name": "Multi-agent AI operations teams",
+    "short": "Coordinate specialized agents for intake, follow-up, reviews and reporting.",
+    "lede": "Connect multiple workflows into one managed system, with clear ownership at every handoff.",
+    "intro": "A coordinated set of narrowly scoped AI assistants and automations. Choose the workflows that matter most: phone or web intake, follow-up, booking, review requests and weekly reporting. Each component has clear permissions and a human escalation path.",
+    "setup": "$10,000+",
+    "monthly": "$2,000+/month",
+    "priceNote": "Complexity, agents, locations, usage and integrations determine the final scope. Any voice plan or paid provider fees are separately identified.",
+    "includes": [
+      [
+        "Workflow map",
+        "Map roles, triggers, inputs, outputs, dependencies and ownership."
+      ],
+      [
+        "Shared state",
+        "Use agreed CRM or workflow records to avoid duplicate actions and conflicting status."
+      ],
+      [
+        "Human oversight",
+        "Approval points, escalation, audit logs, pause and rollback controls."
+      ],
+      [
+        "Controlled rollout",
+        "Test one workflow first, then test cross-agent handoffs before enabling additional components."
+      ]
+    ],
+    "good": [
+      "contractors",
+      "property-management",
+      "auto-repair",
+      "cleaning-services",
+      "startups"
+    ],
+    "faqs": [
+      [
+        "Do all agents run at once?",
+        "Not at first. We validate individual workflows and handoffs before expanding."
+      ],
+      [
+        "Can we start with two agents?",
+        "Yes. A focused scope can be proposed separately."
+      ],
+      [
+        "Are agents fully autonomous?",
+        "Only agreed, low-risk steps are automated. Sensitive or uncertain decisions go to staff."
+      ]
+    ],
+    "related": [
+      "advanced-ai-voice",
+      "ai-lead-reactivation",
+      "ai-automation-audit"
+    ],
+    "timeline": "4–8 weeks",
+    "scope": "Workflow architecture, scoped agent roles, shared records, handoffs, test cases and a staged rollout."
+  },
+  {
+    "slug": "ai-content-distribution",
+    "key": "distribution",
+    "name": "AI content & distribution systems",
+    "short": "Plan, produce, approve and schedule on-brand content across selected channels.",
+    "lede": "Build a consistent content process without starting from scratch every week.",
+    "intro": "Create a repeatable, AI-assisted editorial workflow for selected channels. We plan content, prepare assets from approved materials, organize reviews and schedule approved posts where your accounts and tools support it.",
+    "setup": "$4,000",
+    "monthly": "$800/month",
+    "priceNote": "Channel count, production volume, footage, licensing and scheduling tools determine the quote. Ad spend and paid media are separate.",
+    "includes": [
+      [
+        "Editorial system",
+        "Audience, content themes, brand rules and a reusable calendar."
+      ],
+      [
+        "Production workflow",
+        "Draft captions, graphics, short video concepts and reviewed assets from approved sources."
+      ],
+      [
+        "Approval and scheduling",
+        "Approval queue, account permissions and supported publishing integrations."
+      ],
+      [
+        "Performance review",
+        "Track available engagement metrics and recommend improvements for the next cycle."
+      ]
+    ],
+    "good": [
+      "restaurants",
+      "salons-and-spas",
+      "retail-shops",
+      "fitness-studios",
+      "real-estate",
+      "ecommerce"
+    ],
+    "faqs": [
+      [
+        "Do I need to appear on camera?",
+        "Not necessarily. We can work from approved photos, product shots, screen recordings or footage."
+      ],
+      [
+        "Is posting automatic?",
+        "Publication follows your approved workflow and platform permissions."
+      ],
+      [
+        "Are results guaranteed?",
+        "No. The service delivers a defined content process; reach and conversions vary."
+      ]
+    ],
+    "related": [
+      "social-media-videos",
+      "social-media-management",
+      "blog-content"
+    ],
+    "timeline": "2–5 weeks",
+    "scope": "Brand guidelines, an editorial calendar, approved content templates, publishing controls and review workflow."
+  },
+  {
+    "slug": "ai-reputation-agent",
+    "key": "reputation",
+    "name": "AI review & reputation agents",
+    "short": "Request honest customer reviews, monitor feedback and route issues to staff.",
+    "lede": "Make honest feedback easier to request, track and respond to.",
+    "intro": "Set up consistent follow-up after completed jobs or visits. Eligible customers receive the same opportunity to leave honest feedback, regardless of satisfaction. Staff can review response drafts and resolve issues privately without suppressing public feedback.",
+    "setup": "$2,000",
+    "monthly": "$250/month",
+    "priceNote": "Locations, review platforms, approved message channels and monitoring scope determine pricing. Provider and messaging charges may apply.",
+    "includes": [
+      [
+        "Review requests",
+        "Send consistent, approved requests to eligible customers after a completed service."
+      ],
+      [
+        "Review links",
+        "Create clear links or QR codes to supported review profiles."
+      ],
+      [
+        "Monitoring and replies",
+        "Flag new feedback, draft responses and route sensitive matters to staff."
+      ],
+      [
+        "Monthly reporting",
+        "Summarize review-request activity and recurring feedback themes without manipulating ratings."
+      ]
+    ],
+    "good": [
+      "auto-repair",
+      "contractors",
+      "restaurants",
+      "salons-and-spas",
+      "cleaning-services"
+    ],
+    "faqs": [
+      [
+        "Will you post reviews for customers?",
+        "No. Customers write their own reviews. We do not create fake reviews or incentives."
+      ],
+      [
+        "Can unhappy customers be prevented from reviewing?",
+        "No. All eligible customers have the same opportunity to review. Private issue resolution is offered in addition to, not instead of, public feedback."
+      ],
+      [
+        "Do you guarantee a higher rating?",
+        "No. We deliver an honest feedback and response process, not a rating outcome."
+      ]
+    ],
+    "related": [
+      "review-management",
+      "google-business-profile",
+      "ai-lead-reactivation"
+    ],
+    "timeline": "1–3 weeks",
+    "scope": "Review-request triggers, eligible customer rules, links, monitoring, response templates and escalation."
+  },
+  {
+    "slug": "industry-ai-packages",
+    "key": "vertical",
+    "name": "Industry-specific AI packages",
+    "short": "Tailored workflows for home services, appointment businesses and other industry needs.",
+    "lede": "Start with a workflow designed around the way your industry operates.",
+    "intro": "Combine voice, lead handling, scheduling and follow-up with the language and workflows of your business. Initial packages focus on home services and non-clinical appointment operations; other industries are assessed individually. Regulated or sensitive workflows require a separate suitability and privacy review.",
+    "setup": "$7,500+",
+    "monthly": "$1,500+/month",
+    "priceNote": "Quote varies by field, workflows, compliance requirements and integrations; advanced voice pricing and provider costs may be additional.",
+    "includes": [
+      [
+        "Home services package",
+        "Intake, service-area questions, job details, quote follow-up and staff handoff."
+      ],
+      [
+        "Appointment operations package",
+        "Routine availability, booking requests, reminders and escalation; no professional advice."
+      ],
+      [
+        "Industry knowledge",
+        "Approved terminology, questions and policies adapted to the client."
+      ],
+      [
+        "Fit and readiness review",
+        "Test edge cases, verify integrations and agree on data access, consent and escalation."
+      ]
+    ],
+    "good": [
+      "plumbers-and-hvac",
+      "contractors",
+      "cleaning-services",
+      "auto-repair",
+      "salons-and-spas",
+      "real-estate"
+    ],
+    "faqs": [
+      [
+        "Do you provide medical or legal advice?",
+        "No. Any administrative workflow for a regulated business requires a separate suitability review; professional decisions stay with qualified staff."
+      ],
+      [
+        "Do you have a ready-made package for every industry?",
+        "No. We start with the listed workflows, then scope other industries individually."
+      ],
+      [
+        "Can you use our current software?",
+        "Where compatible and approved. We verify access and integrations before committing to a rollout."
+      ]
+    ],
+    "related": [
+      "advanced-ai-voice",
+      "ai-operations-team",
+      "ai-lead-reactivation"
+    ],
+    "timeline": "3–7 weeks",
+    "scope": "Industry discovery, tailored workflows, approved language, compatibility checks and a supervised pilot."
+  },
+  {
+    "slug": "ai-automation-audit",
+    "key": "audit",
+    "name": "AI automation audits & retainers",
+    "short": "Diagnose existing tools, identify broken workflows and plan ongoing improvements.",
+    "lede": "Find what’s broken or underused, then decide which changes are worth making.",
+    "intro": "Review the systems you already have, map your real workflows, assess reliability and propose changes prioritized by business impact and implementation risk. Optional managed support covers an agreed list of monitoring and improvements.",
+    "setup": "$4,000",
+    "monthly": "$2,500/month optional",
+    "priceNote": "Audit and ongoing operations support are separately scoped. Implementation work beyond the agreed retainer and provider charges are quoted separately.",
+    "includes": [
+      [
+        "Process discovery",
+        "Document workflows, bottlenecks, current tools and ownership."
+      ],
+      [
+        "Reliability and access review",
+        "Inspect agreed logs, failure points, data flows and permission settings."
+      ],
+      [
+        "Prioritized roadmap",
+        "Provide findings, recommended fixes, effort estimates and a clear implementation order."
+      ],
+      [
+        "Optional managed operations",
+        "Monitor agreed workflows, triage failures and deliver reviewed improvements under a written scope."
+      ]
+    ],
+    "good": [
+      "startups",
+      "coaches-and-consultants",
+      "accounting",
+      "contractors",
+      "property-management"
+    ],
+    "faqs": [
+      [
+        "Do you need full admin access?",
+        "No by default. Start with read-only information, redacted examples or supervised access and request only what is needed."
+      ],
+      [
+        "Will you change production during the audit?",
+        "No production changes without a separate approved scope."
+      ],
+      [
+        "Is the retainer mandatory?",
+        "No. You can purchase an audit alone and decide whether to implement or retain support."
+      ]
+    ],
+    "related": [
+      "automation",
+      "crm-automation",
+      "ai-operations-team"
+    ],
+    "timeline": "2–4 weeks",
+    "scope": "Workflow inventory, review of approved evidence, prioritized findings and an optional remediation plan."
+  }
+]
