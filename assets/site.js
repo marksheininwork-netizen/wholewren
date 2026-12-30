@@ -292,6 +292,6 @@
   const script = document.createElement('script');
   script.id = 'wholewren-chat-loader';
   script.type = 'module';
-  script.src = '/assets/chat.js?v=20261230.1';
+  script.src = '/assets/chat.js?v=chat-20261230.2';
   document.head.append(script);
 })();

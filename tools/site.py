@@ -98,7 +98,7 @@ def page(path, title, desc, body, cta=True, noindex=False, crumbs=None):
 {closing}
 {footer()}
 {COOKIE}
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=chat-20261230.2"></script>
 </body>
 </html>
 '''

@@ -16,7 +16,7 @@ async function init() {
   const container = document.createElement('div');
   container.id = 'n8n-chat';
   try {
-    const styles = loadStylesheet(CDN + '/style.css').then(() => loadStylesheet('/assets/chat.css?v=20261230.1'));
+    const styles = loadStylesheet(CDN + '/style.css').then(() => loadStylesheet('/assets/chat.css?v=chat-20261230.2'));
     const [{ createChat }] = await Promise.all([
       import(/* @vite-ignore */ 'https://cdn.jsdelivr.net/npm/@n8n/chat@2.7.4/dist/chat.bundle.es.js'),
       styles
