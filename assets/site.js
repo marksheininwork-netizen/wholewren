@@ -283,3 +283,15 @@
     openMenu(false);
   }
 }
+
+
+/* Shared loader for the Wholewren website chat. */
+(() => {
+  if (/^\/admin(?:\.html)?\/?$/.test(window.location.pathname)) return;
+  if (document.getElementById('wholewren-chat-loader')) return;
+  const script = document.createElement('script');
+  script.id = 'wholewren-chat-loader';
+  script.type = 'module';
+  script.src = '/assets/chat.js?v=20261230.1';
+  document.head.append(script);
+})();
